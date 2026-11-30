@@ -1,106 +1,104 @@
 {
   "schema": "tilburg.news.v1",
-  "deliveryId": "0d08c4f9-2758-4be0-9f8e-d1c1c1fb6677",
-  "generatedAt": "2026-11-29T19:09:00+01:00",
+  "deliveryId": "1b400d43-529d-4ecb-a739-21a0c08cc84f",
+  "generatedAt": "2026-11-30T19:15:00+01:00",
   "timezone": "Europe/Amsterdam",
-  "source": "Grok verified permalinks 19:09 Amsterdam",
+  "source": "Grok verified permalinks 19:15 Amsterdam",
   "headline": {
-    "nl": "Zwaargewonde fietsster na aanrijding Spoorlaan; steekpartij in Tilburg",
-    "en": "Seriously injured cyclist after collision on Spoorlaan; stabbing in Tilburg",
-    "ru": "Тяжело раненая велосипедистка после столкновения на Spoorlaan; ножевое в Тилбурге"
+    "nl": "Wegwerkers springen opzij voor automobilist op N65 bij Udenhout; nieuwe bus naar Goirle",
+    "en": "Road workers jump aside for driver on N65 near Udenhout; new bus service to Goirle",
+    "ru": "Дорожники отпрыгивают от водителя на N65 у Уденхаута; новый автобус в Гойрле"
   },
   "headlineLangNote": "ui-translated",
   "itemCount": 8,
   "items": [
     {
-      "id": "omroep-brabant-2026-11-29-fietsster-spoorlaan",
+      "id": "omroep-tilburg-2026-11-30-wegwerkers-n65",
+      "sourceId": "omroep-tilburg",
+      "sourceName": "Omroep Tilburg",
+      "category": "incident",
+      "publishedAt": "2026-11-30T12:51:00+01:00",
+      "title": {
+        "nl": "Wegwerkers springen voor hun leven wanneer automobilist door afzetting N65 rijdt"
+      },
+      "teaser": {
+        "nl": "Een automobilist reed zondagmiddag met hoge snelheid door een afgesloten werkgebied op de N65 bij Udenhout. Meerdere wegwerkers moesten opzij springen; de bestuurder kwam uiteindelijk tot stilstand."
+      },
+      "langNote": "source-nl",
+      "url": "https://www.omroeptilburg.nl/regio/tilburg/berkel-enschot-udenhout/udenhout/wegwerkers-springen-voor-hun-leven-wanneer-automobilist-door-afzetting-n65-rijdt/",
+      "paywall": false,
+      "city": "Udenhout",
+      "tags": ["verkeer", "incident"]
+    },
+    {
+      "id": "omroep-tilburg-2026-11-30-bus-goirle",
+      "sourceId": "omroep-tilburg",
+      "sourceName": "Omroep Tilburg",
+      "category": "omroep",
+      "publishedAt": "2026-11-30T00:00:00+01:00",
+      "title": {
+        "nl": "Nieuwe busdienstregeling moet Goirle en Riel beter bereikbaar maken"
+      },
+      "teaser": {
+        "nl": "Vanaf 13 december kunnen inwoners van Goirle en Riel vaker en sneller met de bus naar Tilburg. HOV-lijn 1 vervangt buslijn 2 en de buurtbus krijgt een nieuwe route naar het ETZ."
+      },
+      "langNote": "source-nl",
+      "url": "https://www.omroeptilburg.nl/regio/goirle/nieuwe-busdienstregeling-moet-goirle-en-riel-beter-bereikbaar-maken/",
+      "paywall": false,
+      "city": "Goirle"
+    },
+    {
+      "id": "omroep-brabant-2026-11-30-bomen-erasmuslaan",
+      "sourceId": "omroep-brabant",
+      "sourceName": "Omroep Brabant",
+      "category": "gemeente",
+      "publishedAt": "2026-11-30T09:35:00+01:00",
+      "title": {
+        "nl": "Vergunning verleend voor het kappen van 19 bomen aan Erasmuslaan"
+      },
+      "teaser": {
+        "nl": "De gemeente Tilburg heeft een vergunning verleend voor het kappen van 19 bomen aan de Erasmuslaan in Berkel-Enschot. Het besluit is officieel vastgelegd."
+      },
+      "langNote": "source-nl",
+      "url": "https://www.omroepbrabant.nl/nieuws/6036711/vergunning-verleend-voor-het-kappen-van-19-bomen-aan-erasmuslaan",
+      "paywall": false,
+      "city": "Berkel-Enschot"
+    },
+    {
+      "id": "omroep-brabant-2026-11-30-waterstoring",
       "sourceId": "omroep-brabant",
       "sourceName": "Omroep Brabant",
       "category": "incident",
-      "publishedAt": "2026-11-29T06:44:00+01:00",
+      "publishedAt": "2026-11-30T08:39:00+01:00",
       "title": {
-        "nl": "Automobilist rijdt overstekende fietsster aan, slachtoffer zwaargewond",
-        "en": "Driver hits crossing cyclist, victim seriously injured",
-        "ru": "Водитель сбил переходящую велосипедистку, пострадавшая тяжело ранена"
+        "nl": "Waterstoring rond de Hendrik de Keijserstraat in Tilburg"
       },
       "teaser": {
-        "nl": "Een overstekende fietsster is zaterdagnacht zwaargewond geraakt bij een aanrijding in de Spoorlaan in Tilburg. De automobilist reed door en werd later aangehouden.",
-        "en": "A crossing cyclist was seriously injured overnight Saturday in a collision on Spoorlaan in Tilburg. The driver fled and was later arrested.",
-        "ru": "Переходящая велосипедистка получила тяжёлые травмы в ночь на субботу при столкновении на Spoorlaan в Тилбурге. Водитель скрылся и был позже задержан."
+        "nl": "De waterstoring in en rond de Hendrik de Keijserstraat in Tilburg is opgelost. Door een lekkage zaten bewoners maandagochtend tijdelijk zonder water of met lage druk."
       },
-      "langNote": "ui-translated",
-      "url": "https://www.omroepbrabant.nl/nieuws/6036646/automobilist-rijdt-overstekende-fietsster-aan-slachtoffer-zwaargewond",
+      "langNote": "source-nl",
+      "url": "https://www.omroepbrabant.nl/nieuws/6036696/waterstoring-rond-de-hendrik-de-keijserstraat-in-tilburg",
       "paywall": false,
       "city": "Tilburg",
-      "area": "Spoorlaan / Tivolistraat",
-      "tags": ["ongeval", "verkeer"]
+      "area": "Hendrik de Keijserstraat"
     },
     {
-      "id": "omroep-brabant-2026-11-29-steekpartij-berkelmansstraat",
-      "sourceId": "omroep-brabant",
-      "sourceName": "Omroep Brabant",
-      "category": "incident",
-      "publishedAt": "2026-11-29T07:28:00+01:00",
-      "title": {
-        "nl": "Man gewond bij steekpartij in huis in Tilburg",
-        "en": "Man injured in stabbing at home in Tilburg",
-        "ru": "Мужчина ранен при ножевом в доме в Тилбурге"
-      },
-      "teaser": {
-        "nl": "Een man is zaterdagnacht gewond geraakt bij een steekpartij in een huis aan de Wim Berkelmansstraat in Tilburg. Hij is naar het ziekenhuis gebracht.",
-        "en": "A man was injured overnight Saturday in a stabbing at a house on Wim Berkelmansstraat in Tilburg. He was taken to hospital.",
-        "ru": "Мужчина получил ранения в ночь на субботу при ножевом в доме на Wim Berkelmansstraat в Тилбурге. Его доставили в больницу."
-      },
-      "langNote": "ui-translated",
-      "url": "https://www.omroepbrabant.nl/nieuws/6036648/man-gewond-bij-steekpartij-in-huis-in-tilburg",
-      "paywall": false,
-      "city": "Tilburg",
-      "area": "Wim Berkelmansstraat",
-      "tags": ["incident", "politie"]
-    },
-    {
-      "id": "omroep-tilburg-2026-11-28-trappers-duisburg",
+      "id": "omroep-tilburg-2026-11-28-trappers",
       "sourceId": "omroep-tilburg",
       "sourceName": "Omroep Tilburg",
       "category": "omroep",
       "publishedAt": "2026-11-28T10:09:00+01:00",
       "title": {
-        "nl": "Trappers geeft koppositie uit handen na verlies in overtime tegen Duisburg",
-        "en": "Trappers lose top spot after overtime defeat to Duisburg",
-        "ru": "Trappers теряют лидерство после поражения в овертайме от Duisburg"
+        "nl": "Trappers geeft koppositie uit handen na verlies in overtime tegen Duisburg"
       },
       "teaser": {
-        "nl": "Füchse Duisburg versloeg Tilburg Trappers in overtime met 2-3. Trappers zakt naar de tweede plaats.",
-        "en": "Füchse Duisburg beat Tilburg Trappers 2-3 in overtime. Trappers drop to second place.",
-        "ru": "Füchse Duisburg победили Tilburg Trappers 2-3 в овертайме. Trappers опускаются на второе место."
+        "nl": "Tilburg Trappers verloor vrijdagavond in overtime met 2-3 van Füchse Duisburg en gaf daarmee de koppositie uit handen."
       },
-      "langNote": "ui-translated",
+      "langNote": "source-nl",
       "url": "https://www.omroeptilburg.nl/sport/trappers-geeft-koppositie-uit-handen-na-verlies-in-overtime-tegen-duisburg/",
       "paywall": false,
       "city": "Tilburg",
-      "tags": ["sport", "ijshockey", "Trappers"]
-    },
-    {
-      "id": "omroep-tilburg-2026-11-27-die-antwoord",
-      "sourceId": "omroep-tilburg",
-      "sourceName": "Omroep Tilburg",
-      "category": "cultuur",
-      "publishedAt": "2026-11-27T13:42:00+01:00",
-      "title": {
-        "nl": "Controversiële band Die Antwoord naar Live At Spoorpark",
-        "en": "Controversial band Die Antwoord to Live At Spoorpark",
-        "ru": "Скандальная группа Die Antwoord на Live At Spoorpark"
-      },
-      "teaser": {
-        "nl": "De Zuid-Afrikaanse band Die Antwoord staat op 26 juni 2027 op Live At Spoorpark in Tilburg. De band wordt al jaren beschuldigd van misbruik.",
-        "en": "South African band Die Antwoord is booked for Live At Spoorpark in Tilburg on 26 June 2027. The band has faced abuse allegations for years.",
-        "ru": "Южноафриканская группа Die Antwoord выступит на Live At Spoorpark в Тилбурге 26 июня 2027. Группа годами сталкивается с обвинениями в злоупотреблениях."
-      },
-      "langNote": "ui-translated",
-      "url": "https://www.omroeptilburg.nl/cultuur/controversiele-band-die-antwoord-naar-live-at-spoorpark-festival-moet-uitleggen-waarom-het-de-band-boekt/",
-      "paywall": false,
-      "city": "Tilburg",
-      "tags": ["cultuur", "festival"]
+      "tags": ["sport", "ijshockey"]
     },
     {
       "id": "gemeente-2026-11-26-groene-wellen",
@@ -109,88 +107,51 @@
       "category": "gemeente",
       "publishedAt": "2026-11-26T00:00:00+01:00",
       "title": {
-        "nl": "De Groene Wellen komende zomer nog niet open",
-        "en": "De Groene Wellen will not open next summer",
-        "ru": "De Groene Wellen не откроется следующим летом"
+        "nl": "De Groene Wellen komende zomer nog niet open"
       },
       "teaser": {
-        "nl": "Zwembad de Groene Wellen in Udenhout kan nog niet open in het komende zwemseizoen. Beschermde dieren vertragen de verbouwing.",
-        "en": "Swimming pool De Groene Wellen in Udenhout cannot open in the coming swimming season. Protected animals are delaying the renovation.",
-        "ru": "Бассейн De Groene Wellen в Udenhout не сможет открыться в предстоящем сезоне. Охраняемые животные задерживают ремонт."
+        "nl": "Zwembad de Groene Wellen in Udenhout kan nog niet open in het komende zwemseizoen. Beschermde dieren zoals vleermuizen, dassen en steenmarters vertragen de verbouwing."
       },
-      "langNote": "ui-translated",
+      "langNote": "source-nl",
       "url": "https://www.tilburg.nl/nieuws/item/de-groene-wellen-komende-zomer-nog-niet-open/",
       "paywall": false,
-      "city": "Udenhout",
-      "tags": ["zwembad", "bouw"]
+      "city": "Udenhout"
     },
     {
-      "id": "omroep-tilburg-2026-11-26-achtervolging",
+      "id": "omroep-tilburg-2026-11-27-die-antwoord",
       "sourceId": "omroep-tilburg",
       "sourceName": "Omroep Tilburg",
+      "category": "cultuur",
+      "publishedAt": "2026-11-27T13:42:00+01:00",
+      "title": {
+        "nl": "Controversiële band Die Antwoord naar Live At Spoorpark"
+      },
+      "teaser": {
+        "nl": "De Zuid-Afrikaanse band Die Antwoord staat op 26 juni 2027 op Live At Spoorpark in Tilburg. Media-ethicus Huub Evers vraagt om open kaart over de beschuldigingen tegen de band."
+      },
+      "langNote": "source-nl",
+      "url": "https://www.omroeptilburg.nl/cultuur/controversiele-band-die-antwoord-naar-live-at-spoorpark-festival-moet-uitleggen-waarom-het-de-band-boekt/",
+      "paywall": false,
+      "city": "Tilburg",
+      "tags": ["cultuur", "festival"]
+    },
+    {
+      "id": "omroep-brabant-2026-11-29-fietsster-spoorlaan",
+      "sourceId": "omroep-brabant",
+      "sourceName": "Omroep Brabant",
       "category": "incident",
-      "publishedAt": "2026-11-26T12:12:00+01:00",
+      "publishedAt": "2026-11-29T06:44:00+01:00",
       "title": {
-        "nl": "Wilde achtervolging door Tilburg eindigt met aanhouding",
-        "en": "Wild chase through Tilburg ends with arrest",
-        "ru": "Дикая погоня по Тилбургу заканчивается арестом"
+        "nl": "Automobilist rijdt overstekende fietsster aan, slachtoffer zwaargewond"
       },
       "teaser": {
-        "nl": "Een bestuurder sloeg op de vlucht voor de politie in Tilburg. Een politiewagen crashte tegen een verkeerslicht; de verdachte werd aangehouden.",
-        "en": "A driver fled from police in Tilburg. A police vehicle crashed into a traffic light; the suspect was arrested.",
-        "ru": "Водитель скрывался от полиции в Тилбурге. Полицейская машина врезалась в светофор; подозреваемый задержан."
+        "nl": "Een overstekende fietsster is zaterdagnacht zwaargewond geraakt bij een aanrijding in de Spoorlaan in Tilburg. De automobilist werd later aangehouden."
       },
-      "langNote": "ui-translated",
-      "url": "https://www.omroeptilburg.nl/regio/tilburg/wilde-achtervolging-door-tilburg-eindigt-met-aanhouding/",
+      "langNote": "source-nl",
+      "url": "https://www.omroepbrabant.nl/nieuws/6036646/automobilist-rijdt-overstekende-fietsster-aan-slachtoffer-zwaargewond",
       "paywall": false,
       "city": "Tilburg",
-      "area": "centrum / Schouwburgring",
-      "tags": ["politie", "achtervolging"]
-    },
-    {
-      "id": "gemeente-2026-11-19-noodsteunpunt",
-      "sourceId": "gemeente",
-      "sourceName": "Gemeente Tilburg",
-      "category": "gemeente",
-      "publishedAt": "2026-11-19T00:00:00+01:00",
-      "title": {
-        "nl": "Tilburg test noodsteunpunt",
-        "en": "Tilburg tests emergency support point",
-        "ru": "Тилбург тестирует пункт экстренной помощи"
-      },
-      "teaser": {
-        "nl": "De gemeente organiseerde een proef met een noodsteunpunt in wijkcentrum de Symfonie. Bewoners oefenden een scenario met langdurige stroomuitval.",
-        "en": "The municipality held a trial with an emergency support point at community centre De Symfonie. Residents practiced a prolonged power outage scenario.",
-        "ru": "Муниципалитет провёл пробный пункт экстренной помощи в центре De Symfonie. Жители отрабатывали сценарий длительного отключения электричества."
-      },
-      "langNote": "ui-translated",
-      "url": "https://www.tilburg.nl/nieuws/item/tilburg-test-noodsteunpunt/",
-      "paywall": false,
-      "city": "Tilburg",
-      "area": "Tilburg Noord",
-      "tags": ["noodhulp", "proef"]
-    },
-    {
-      "id": "gemeente-2026-11-18-burgerzaken",
-      "sourceId": "gemeente",
-      "sourceName": "Gemeente Tilburg",
-      "category": "gemeente",
-      "publishedAt": "2026-11-18T00:00:00+01:00",
-      "title": {
-        "nl": "Tilburg maakt dienstverlening burgerzaken makkelijker en digitaler",
-        "en": "Tilburg makes civil affairs services easier and more digital",
-        "ru": "Тилбург делает услуги по гражданским делам проще и цифровее"
-      },
-      "teaser": {
-        "nl": "Vanaf 24 november kunnen inwoners meer zaken digitaal regelen. De balies waren op 20 en 23 november gesloten voor de overstap.",
-        "en": "From 24 November residents can handle more matters digitally. Counters were closed on 20 and 23 November for the switchover.",
-        "ru": "С 24 ноября жители могут решать больше вопросов цифровым способом. Окна были закрыты 20 и 23 ноября для перехода."
-      },
-      "langNote": "ui-translated",
-      "url": "https://www.tilburg.nl/nieuws/item/paspoort-of-id-kaart-nodig-houd-rekening-met-20-en-23-november/",
-      "paywall": false,
-      "city": "Tilburg",
-      "tags": ["burgerzaken", "digitalisering"]
+      "area": "Spoorlaan"
     }
   ]
 }
