@@ -1,1 +1,159 @@
-PLACEHOLDER
+{
+  "schema": "tilburg.news.v1",
+  "deliveryId": "eb948797-b7ea-4bed-ab53-419626ff0c40",
+  "generatedAt": "2026-12-01T19:12:00+01:00",
+  "timezone": "Europe/Amsterdam",
+  "source": "Grok verified permalinks 19:12 Amsterdam",
+  "headline": {
+    "nl": "Café ’t Uilennest per direct dicht na rechteruitspraak; politie zoekt verdachte mishandeling conducteur",
+    "en": "Café ’t Uilennest closes immediately after court ruling; police seek suspect in conductor assault",
+    "ru": "Кафе ’t Uilennest немедленно закрывается после решения суда; полиция ищет подозреваемого в нападении на кондуктора"
+  },
+  "headlineLangNote": "ui-translated",
+  "itemCount": 8,
+  "items": [
+    {
+      "id": "omroep-tilburg-2026-12-01-uilennest",
+      "sourceId": "omroep-tilburg",
+      "sourceName": "Omroep Tilburg",
+      "category": "incident",
+      "publishedAt": "2026-12-01T16:57:00+01:00",
+      "title": {
+        "nl": "Café ’t Uilennest in Tilburg per direct dicht na uitspraak rechter"
+      },
+      "teaser": {
+        "nl": "De deuren van Café ’t Uilennest aan de Koestraat gaan met onmiddellijke ingang dicht. De rechtbank vindt dat de burgemeester de vergunningen terecht heeft ingetrokken vanwege bijeenkomsten van de verboden motorclub Satudarah."
+      },
+      "langNote": "source-nl",
+      "url": "https://www.omroeptilburg.nl/regio/tilburg/cafe-t-uilennest-in-tilburg-per-direct-dicht-na-uitspraak-rechter/",
+      "paywall": false,
+      "city": "Tilburg",
+      "area": "Koestraat",
+      "tags": ["incident", "horeca"]
+    },
+    {
+      "id": "omroep-brabant-2026-12-01-mishandeling-conducteur",
+      "sourceId": "omroep-brabant",
+      "sourceName": "Omroep Brabant",
+      "category": "incident",
+      "publishedAt": "2026-12-01T05:44:00+01:00",
+      "title": {
+        "nl": "Mishandeling conducteur: politie verspreidt herkenbare foto's van dader"
+      },
+      "teaser": {
+        "nl": "De politie heeft herkenbare foto's verspreid van een jongen die begin mei een conducteur mishandelde in de trein tussen Tilburg en Oisterwijk. De vermoedelijk minderjarige verdachte meldde zich niet."
+      },
+      "langNote": "source-nl",
+      "url": "https://www.omroepbrabant.nl/nieuws/6036838/mishandeling-conducteur-politie-verspreidt-herkenbare-fotos-van-dader",
+      "paywall": false,
+      "city": "Tilburg",
+      "tags": ["incident", "politie"]
+    },
+    {
+      "id": "omroep-tilburg-2026-12-01-green-saturday",
+      "sourceId": "omroep-tilburg",
+      "sourceName": "Omroep Tilburg",
+      "category": "cultuur",
+      "publishedAt": "2026-12-01T13:07:00+01:00",
+      "title": {
+        "nl": "Tilburgse Green Saturday Award voor project dat resttextiel een tweede leven geeft"
+      },
+      "teaser": {
+        "nl": "Green Bag Lady won de Tilburgse Green Saturday Award 2026 met tassen van gedoneerde stoffen. Het project combineert hergebruik met sociale betrokkenheid bij zorgorganisatie Amarant."
+      },
+      "langNote": "source-nl",
+      "url": "https://www.omroeptilburg.nl/regio/tilburg/tilburgse-green-saturday-award-voor-project-dat-resttextiel-een-tweede-leven-geeft/",
+      "paywall": false,
+      "city": "Tilburg",
+      "tags": ["cultuur", "duurzaam"]
+    },
+    {
+      "id": "omroep-tilburg-2026-12-01-warme-kerst",
+      "sourceId": "omroep-tilburg",
+      "sourceName": "Omroep Tilburg",
+      "category": "omroep",
+      "publishedAt": "2026-12-01T17:00:00+01:00",
+      "title": {
+        "nl": "Tilburgse ondernemers slaan handen ineen voor warme kerst"
+      },
+      "teaser": {
+        "nl": "Lokale ondernemers organiseren een kerstdiner voor dak- en thuisloze mensen. Met eten, persoonlijke aandacht en spullen willen zij iets betekenen tijdens de feestdagen."
+      },
+      "langNote": "source-nl",
+      "url": "https://www.omroeptilburg.nl/regio/tilburg/tilburgse-ondernemers-slaan-handen-ineen-voor-warme-kerst-het-is-een-kleine-moeite-om-iets-terug-te-doen/",
+      "paywall": false,
+      "city": "Tilburg",
+      "tags": ["gemeenschap"]
+    },
+    {
+      "id": "omroep-tilburg-2026-12-01-fan-campagne",
+      "sourceId": "omroep-tilburg",
+      "sourceName": "Omroep Tilburg",
+      "category": "omroep",
+      "publishedAt": "2026-12-01T17:17:00+01:00",
+      "title": {
+        "nl": "Tilburgse sportclubs maken van fatsoen weer de norm"
+      },
+      "teaser": {
+        "nl": "Veertien Tilburgse sportverenigingen starten de FAN-campagne: Fatsoen Als Norm. Het initiatief van gemeente en Sportbedrijf stimuleert positief gedrag langs de lijn."
+      },
+      "langNote": "source-nl",
+      "url": "https://www.omroeptilburg.nl/tv/tilbuzz/tilburgse-sportclubs-maken-van-fatsoen-weer-de-norm/",
+      "paywall": false,
+      "city": "Tilburg",
+      "tags": ["sport"]
+    },
+    {
+      "id": "omroep-tilburg-2026-11-30-wegwerkers-n65",
+      "sourceId": "omroep-tilburg",
+      "sourceName": "Omroep Tilburg",
+      "category": "incident",
+      "publishedAt": "2026-11-30T12:51:00+01:00",
+      "title": {
+        "nl": "Wegwerkers springen voor hun leven wanneer automobilist door afzetting N65 rijdt"
+      },
+      "teaser": {
+        "nl": "Een automobilist reed zondagmiddag met hoge snelheid door een afgesloten werkgebied op de N65 bij Udenhout. Meerdere wegwerkers moesten opzij springen; de bestuurder kwam uiteindelijk tot stilstand."
+      },
+      "langNote": "source-nl",
+      "url": "https://www.omroeptilburg.nl/regio/tilburg/berkel-enschot-udenhout/udenhout/wegwerkers-springen-voor-hun-leven-wanneer-automobilist-door-afzetting-n65-rijdt/",
+      "paywall": false,
+      "city": "Udenhout",
+      "tags": ["verkeer", "incident"]
+    },
+    {
+      "id": "gemeente-2026-11-26-groene-wellen",
+      "sourceId": "gemeente",
+      "sourceName": "Gemeente Tilburg",
+      "category": "gemeente",
+      "publishedAt": "2026-11-26T00:00:00+01:00",
+      "title": {
+        "nl": "De Groene Wellen komende zomer nog niet open"
+      },
+      "teaser": {
+        "nl": "Zwembad de Groene Wellen in Udenhout kan nog niet open in het komende zwemseizoen. Beschermde dieren zoals vleermuizen, dassen en steenmarters vertragen de verbouwing."
+      },
+      "langNote": "source-nl",
+      "url": "https://www.tilburg.nl/nieuws/item/de-groene-wellen-komende-zomer-nog-niet-open/",
+      "paywall": false,
+      "city": "Udenhout"
+    },
+    {
+      "id": "omroep-tilburg-2026-11-30-bus-goirle",
+      "sourceId": "omroep-tilburg",
+      "sourceName": "Omroep Tilburg",
+      "category": "omroep",
+      "publishedAt": "2026-11-30T00:00:00+01:00",
+      "title": {
+        "nl": "Nieuwe busdienstregeling moet Goirle en Riel beter bereikbaar maken"
+      },
+      "teaser": {
+        "nl": "Vanaf 13 december kunnen inwoners van Goirle en Riel vaker en sneller met de bus naar Tilburg. HOV-lijn 1 vervangt buslijn 2 en de buurtbus krijgt een nieuwe route naar het ETZ."
+      },
+      "langNote": "source-nl",
+      "url": "https://www.omroeptilburg.nl/regio/goirle/nieuwe-busdienstregeling-moet-goirle-en-riel-beter-bereikbaar-maken/",
+      "paywall": false,
+      "city": "Goirle"
+    }
+  ]
+}
