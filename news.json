@@ -1,17 +1,35 @@
 {
   "schema": "tilburg.news.v1",
-  "deliveryId": "eb948797-b7ea-4bed-ab53-419626ff0c40",
-  "generatedAt": "2026-12-01T19:12:00+01:00",
+  "deliveryId": "96b1b9a3-7952-4783-8549-38ba78bfece1",
+  "generatedAt": "2026-12-02T19:15:00+01:00",
   "timezone": "Europe/Amsterdam",
-  "source": "Grok verified permalinks 19:12 Amsterdam",
+  "source": "Grok verified permalinks 19:15 Amsterdam",
   "headline": {
-    "nl": "Café ’t Uilennest per direct dicht na rechteruitspraak; politie zoekt verdachte mishandeling conducteur",
-    "en": "Café ’t Uilennest closes immediately after court ruling; police seek suspect in conductor assault",
-    "ru": "Кафе ’t Uilennest немедленно закрывается после решения суда; полиция ищет подозреваемого в нападении на кондуктора"
+    "nl": "Beeldhouwer Tommy van der Loo wint Cultuurprijs 2026; Café ’t Uilennest blijft dicht",
+    "en": "Sculptor Tommy van der Loo wins Culture Prize 2026; Café ’t Uilennest remains closed",
+    "ru": "Скульптор Томми ван дер Лоо получает Культурную премию 2026; кафе ’t Uilennest остается закрытым"
   },
   "headlineLangNote": "ui-translated",
   "itemCount": 8,
   "items": [
+    {
+      "id": "omroep-tilburg-2026-12-02-tommy-cultuurprijs",
+      "sourceId": "omroep-tilburg",
+      "sourceName": "Omroep Tilburg",
+      "category": "cultuur",
+      "publishedAt": "2026-12-02T12:00:00+01:00",
+      "title": {
+        "nl": "Tilburgse beeldhouwer Tommy van der Loo ontvangt Cultuurprijs 2026"
+      },
+      "teaser": {
+        "nl": "De Tilburgse beeldhouwer Tommy van der Loo heeft de Cultuurprijs 2026 van het Cultuurfonds Noord-Brabant ontvangen. De jury prijst hem om de verhalende kracht en maatschappelijke betekenis van zijn sculpturen."
+      },
+      "langNote": "source-nl",
+      "url": "https://www.omroeptilburg.nl/cultuur/tilburgse-beeldhouwer-tommy-van-der-loo-ontvangt-cultuurprijs-2026/",
+      "paywall": false,
+      "city": "Tilburg",
+      "tags": ["cultuur"]
+    },
     {
       "id": "omroep-tilburg-2026-12-01-uilennest",
       "sourceId": "omroep-tilburg",
@@ -30,42 +48,6 @@
       "city": "Tilburg",
       "area": "Koestraat",
       "tags": ["incident", "horeca"]
-    },
-    {
-      "id": "omroep-brabant-2026-12-01-mishandeling-conducteur",
-      "sourceId": "omroep-brabant",
-      "sourceName": "Omroep Brabant",
-      "category": "incident",
-      "publishedAt": "2026-12-01T05:44:00+01:00",
-      "title": {
-        "nl": "Mishandeling conducteur: politie verspreidt herkenbare foto's van dader"
-      },
-      "teaser": {
-        "nl": "De politie heeft herkenbare foto's verspreid van een jongen die begin mei een conducteur mishandelde in de trein tussen Tilburg en Oisterwijk. De vermoedelijk minderjarige verdachte meldde zich niet."
-      },
-      "langNote": "source-nl",
-      "url": "https://www.omroepbrabant.nl/nieuws/6036838/mishandeling-conducteur-politie-verspreidt-herkenbare-fotos-van-dader",
-      "paywall": false,
-      "city": "Tilburg",
-      "tags": ["incident", "politie"]
-    },
-    {
-      "id": "omroep-tilburg-2026-12-01-green-saturday",
-      "sourceId": "omroep-tilburg",
-      "sourceName": "Omroep Tilburg",
-      "category": "cultuur",
-      "publishedAt": "2026-12-01T13:07:00+01:00",
-      "title": {
-        "nl": "Tilburgse Green Saturday Award voor project dat resttextiel een tweede leven geeft"
-      },
-      "teaser": {
-        "nl": "Green Bag Lady won de Tilburgse Green Saturday Award 2026 met tassen van gedoneerde stoffen. Het project combineert hergebruik met sociale betrokkenheid bij zorgorganisatie Amarant."
-      },
-      "langNote": "source-nl",
-      "url": "https://www.omroeptilburg.nl/regio/tilburg/tilburgse-green-saturday-award-voor-project-dat-resttextiel-een-tweede-leven-geeft/",
-      "paywall": false,
-      "city": "Tilburg",
-      "tags": ["cultuur", "duurzaam"]
     },
     {
       "id": "omroep-tilburg-2026-12-01-warme-kerst",
@@ -104,22 +86,39 @@
       "tags": ["sport"]
     },
     {
-      "id": "omroep-tilburg-2026-11-30-wegwerkers-n65",
+      "id": "omroep-tilburg-2026-12-01-green-saturday",
       "sourceId": "omroep-tilburg",
       "sourceName": "Omroep Tilburg",
-      "category": "incident",
-      "publishedAt": "2026-11-30T12:51:00+01:00",
+      "category": "cultuur",
+      "publishedAt": "2026-12-01T13:07:00+01:00",
       "title": {
-        "nl": "Wegwerkers springen voor hun leven wanneer automobilist door afzetting N65 rijdt"
+        "nl": "Tilburgse Green Saturday Award voor project dat resttextiel een tweede leven geeft"
       },
       "teaser": {
-        "nl": "Een automobilist reed zondagmiddag met hoge snelheid door een afgesloten werkgebied op de N65 bij Udenhout. Meerdere wegwerkers moesten opzij springen; de bestuurder kwam uiteindelijk tot stilstand."
+        "nl": "Green Bag Lady won de Tilburgse Green Saturday Award 2026 met tassen van gedoneerde stoffen. Het project combineert hergebruik met sociale betrokkenheid bij zorgorganisatie Amarant."
       },
       "langNote": "source-nl",
-      "url": "https://www.omroeptilburg.nl/regio/tilburg/berkel-enschot-udenhout/udenhout/wegwerkers-springen-voor-hun-leven-wanneer-automobilist-door-afzetting-n65-rijdt/",
+      "url": "https://www.omroeptilburg.nl/regio/tilburg/tilburgse-green-saturday-award-voor-project-dat-resttextiel-een-tweede-leven-geeft/",
       "paywall": false,
-      "city": "Udenhout",
-      "tags": ["verkeer", "incident"]
+      "city": "Tilburg",
+      "tags": ["cultuur", "duurzaam"]
+    },
+    {
+      "id": "omroep-tilburg-2026-11-30-bus-goirle",
+      "sourceId": "omroep-tilburg",
+      "sourceName": "Omroep Tilburg",
+      "category": "omroep",
+      "publishedAt": "2026-11-30T15:58:00+01:00",
+      "title": {
+        "nl": "Nieuwe busdienstregeling moet Goirle en Riel beter bereikbaar maken"
+      },
+      "teaser": {
+        "nl": "Vanaf 13 december kunnen inwoners van Goirle en Riel vaker en sneller met de bus naar Tilburg. HOV-lijn 1 vervangt buslijn 2 en de buurtbus krijgt een nieuwe route naar het ETZ."
+      },
+      "langNote": "source-nl",
+      "url": "https://www.omroeptilburg.nl/regio/goirle/nieuwe-busdienstregeling-moet-goirle-en-riel-beter-bereikbaar-maken/",
+      "paywall": false,
+      "city": "Goirle"
     },
     {
       "id": "gemeente-2026-11-26-groene-wellen",
@@ -139,21 +138,22 @@
       "city": "Udenhout"
     },
     {
-      "id": "omroep-tilburg-2026-11-30-bus-goirle",
-      "sourceId": "omroep-tilburg",
-      "sourceName": "Omroep Tilburg",
-      "category": "omroep",
-      "publishedAt": "2026-11-30T00:00:00+01:00",
+      "id": "gemeente-2026-11-19-noodsteunpunt",
+      "sourceId": "gemeente",
+      "sourceName": "Gemeente Tilburg",
+      "category": "gemeente",
+      "publishedAt": "2026-11-19T00:00:00+01:00",
       "title": {
-        "nl": "Nieuwe busdienstregeling moet Goirle en Riel beter bereikbaar maken"
+        "nl": "Tilburg test noodsteunpunt"
       },
       "teaser": {
-        "nl": "Vanaf 13 december kunnen inwoners van Goirle en Riel vaker en sneller met de bus naar Tilburg. HOV-lijn 1 vervangt buslijn 2 en de buurtbus krijgt een nieuwe route naar het ETZ."
+        "nl": "De gemeente organiseerde een proef met een noodsteunpunt in wijkcentrum de Symfonie. Bewoners van Tilburg Noord speelden een scenario van langdurige stroomuitval."
       },
       "langNote": "source-nl",
-      "url": "https://www.omroeptilburg.nl/regio/goirle/nieuwe-busdienstregeling-moet-goirle-en-riel-beter-bereikbaar-maken/",
+      "url": "https://www.tilburg.nl/nieuws/item/tilburg-test-noodsteunpunt/",
       "paywall": false,
-      "city": "Goirle"
+      "city": "Tilburg",
+      "area": "Tilburg Noord"
     }
   ]
 }
