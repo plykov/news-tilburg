@@ -1,124 +1,127 @@
 {
   "schema": "tilburg.news.v1",
-  "deliveryId": "96b1b9a3-7952-4783-8549-38ba78bfece1",
-  "generatedAt": "2026-12-02T19:15:00+01:00",
+  "deliveryId": "792c37a2-8a8a-44c0-a734-16a1b6b4b93d",
+  "generatedAt": "2026-12-03T19:16:00+01:00",
   "timezone": "Europe/Amsterdam",
-  "source": "Grok verified permalinks 19:15 Amsterdam",
+  "source": "Grok verified permalinks 19:16 Amsterdam",
   "headline": {
-    "nl": "Beeldhouwer Tommy van der Loo wint Cultuurprijs 2026; Café ’t Uilennest blijft dicht",
-    "en": "Sculptor Tommy van der Loo wins Culture Prize 2026; Café ’t Uilennest remains closed",
-    "ru": "Скульптор Томми ван дер Лоо получает Культурную премию 2026; кафе ’t Uilennest остается закрытым"
+    "nl": "Scooterrijder gewond op Veldhovenring, Groene Wellen blijft dicht",
+    "en": "Scooter rider injured on Veldhovenring, Groene Wellen remains closed",
+    "ru": "Скутерист ранен на Veldhovenring, бассейн Groene Wellen остаётся закрытым"
   },
   "headlineLangNote": "ui-translated",
   "itemCount": 8,
   "items": [
     {
-      "id": "omroep-tilburg-2026-12-02-tommy-cultuurprijs",
-      "sourceId": "omroep-tilburg",
-      "sourceName": "Omroep Tilburg",
-      "category": "cultuur",
-      "publishedAt": "2026-12-02T12:00:00+01:00",
-      "title": {
-        "nl": "Tilburgse beeldhouwer Tommy van der Loo ontvangt Cultuurprijs 2026"
-      },
-      "teaser": {
-        "nl": "De Tilburgse beeldhouwer Tommy van der Loo heeft de Cultuurprijs 2026 van het Cultuurfonds Noord-Brabant ontvangen. De jury prijst hem om de verhalende kracht en maatschappelijke betekenis van zijn sculpturen."
-      },
-      "langNote": "source-nl",
-      "url": "https://www.omroeptilburg.nl/cultuur/tilburgse-beeldhouwer-tommy-van-der-loo-ontvangt-cultuurprijs-2026/",
-      "paywall": false,
-      "city": "Tilburg",
-      "tags": ["cultuur"]
-    },
-    {
-      "id": "omroep-tilburg-2026-12-01-uilennest",
+      "id": "omroep-tilburg-2026-12-03-scooterrijder",
       "sourceId": "omroep-tilburg",
       "sourceName": "Omroep Tilburg",
       "category": "incident",
-      "publishedAt": "2026-12-01T16:57:00+01:00",
+      "publishedAt": "2026-12-03T15:25:00+01:00",
       "title": {
-        "nl": "Café ’t Uilennest in Tilburg per direct dicht na uitspraak rechter"
+        "nl": "Scooterrijder komt ten val na aanrijding op Veldhovenring in Tilburg",
+        "en": "Scooter rider falls after collision on Veldhovenring in Tilburg",
+        "ru": "Скутерист упал после столкновения на Veldhovenring в Тильбурге"
       },
       "teaser": {
-        "nl": "De deuren van Café ’t Uilennest aan de Koestraat gaan met onmiddellijke ingang dicht. De rechtbank vindt dat de burgemeester de vergunningen terecht heeft ingetrokken vanwege bijeenkomsten van de verboden motorclub Satudarah."
+        "nl": "Een oudere scooterrijder is donderdagmiddag gewond geraakt bij een aanrijding op de Veldhovenring in Tilburg. Het ongeluk gebeurde rond 15.25 uur. Volgens een omstander stak de bestuurder plotseling de weg over.",
+        "en": "An older scooter rider was injured Thursday afternoon in a collision on Veldhovenring in Tilburg. The accident occurred around 15:25. According to a bystander, the rider suddenly crossed the road.",
+        "ru": "Пожилой скутерист получил травмы в четверг днём при столкновении на Veldhovenring в Тильбурге. Авария произошла около 15:25. По словам свидетеля, водитель внезапно пересёк дорогу."
       },
-      "langNote": "source-nl",
+      "langNote": "ui-translated",
+      "url": "https://www.omroeptilburg.nl/regio/tilburg/scooterrijder-komt-ten-val-na-aanrijding-op-veldhovenring-in-tilburg/",
+      "paywall": false,
+      "city": "Tilburg",
+      "tags": ["aanrijding", "scooter"]
+    },
+    {
+      "id": "omroep-tilburg-2026-12-03-groene-wellen",
+      "sourceId": "omroep-tilburg",
+      "sourceName": "Omroep Tilburg",
+      "category": "gemeente",
+      "publishedAt": "2026-12-03T00:00:00+01:00",
+      "title": {
+        "nl": "De Groene Wellen komende zomer nog niet open door aanwezigheid beschermde dieren",
+        "en": "De Groene Wellen not opening next summer due to protected animals",
+        "ru": "Бассейн De Groene Wellen не откроется следующим летом из-за защищённых животных"
+      },
+      "teaser": {
+        "nl": "Zwembad De Groene Wellen in Udenhout blijft ook komende zomer gesloten. De geplande werkzaamheden kunnen nog niet starten, omdat op en rond het terrein beschermde diersoorten zijn aangetroffen.",
+        "en": "Swimming pool De Groene Wellen in Udenhout will also remain closed next summer. Planned works cannot start yet because protected animal species have been found on and around the site.",
+        "ru": "Бассейн De Groene Wellen в Уденхоуте также останется закрытым следующим летом. Планируемые работы пока не могут начаться, поскольку на территории и вокруг неё обнаружены защищённые виды животных."
+      },
+      "langNote": "ui-translated",
+      "url": "https://www.omroeptilburg.nl/regio/tilburg/berkel-enschot-udenhout/udenhout/de-groene-wellen-komende-zomer-nog-niet-open-door-aanwezigheid-beschermde-dieren/",
+      "paywall": false,
+      "city": "Udenhout",
+      "tags": ["zwembad", "beschermde dieren"]
+    },
+    {
+      "id": "omroep-tilburg-2026-12-02-tommy-van-der-loo",
+      "sourceId": "omroep-tilburg",
+      "sourceName": "Omroep Tilburg",
+      "category": "cultuur",
+      "publishedAt": "2026-12-02T00:00:00+01:00",
+      "title": {
+        "nl": "Tilburgse beeldhouwer Tommy van der Loo ontvangt Cultuurprijs 2026",
+        "en": "Tilburg sculptor Tommy van der Loo receives Culture Prize 2026",
+        "ru": "Тильбургский скульптор Томми ван дер Лоо получил культурную премию 2026"
+      },
+      "teaser": {
+        "nl": "De Tilburgse beeldhouwer Tommy van der Loo heeft de Cultuurprijs 2026 van het Cultuurfonds Noord-Brabant ontvangen. De jury prijst hem om de verhalende kracht en maatschappelijke betekenis van zijn sculpturen.",
+        "en": "Tilburg sculptor Tommy van der Loo has received the Culture Prize 2026 from the Culture Fund North Brabant. The jury praises him for the narrative power and social significance of his sculptures.",
+        "ru": "Тильбургский скульптор Томми ван дер Лоо получил культурную премию 2026 от Культурного фонда Северного Брабанта. Жюри отмечает его за повествовательную силу и общественное значение скульптур."
+      },
+      "langNote": "ui-translated",
+      "url": "https://www.omroeptilburg.nl/cultuur/tilburgse-beeldhouwer-tommy-van-der-loo-ontvangt-cultuurprijs-2026/",
+      "paywall": false,
+      "city": "Tilburg",
+      "tags": ["cultuur", "beeldhouwkunst"]
+    },
+    {
+      "id": "omroep-tilburg-2026-12-01-cafe-uilennest",
+      "sourceId": "omroep-tilburg",
+      "sourceName": "Omroep Tilburg",
+      "category": "incident",
+      "publishedAt": "2026-12-01T00:00:00+01:00",
+      "title": {
+        "nl": "Café ’t Uilennest in Tilburg per direct dicht na uitspraak rechter",
+        "en": "Café 't Uilennest in Tilburg closes immediately after court ruling",
+        "ru": "Кафе 't Uilennest в Тильбурге немедленно закрыто после решения суда"
+      },
+      "teaser": {
+        "nl": "De deuren van Café ’t Uilennest aan de Koestraat in Tilburg gaan met onmiddellijke ingang dicht. De rechtbank vindt dat de burgemeester de vergunningen van het café terecht heeft ingetrokken.",
+        "en": "The doors of Café 't Uilennest on Koestraat in Tilburg close with immediate effect. The court finds that the mayor was right to revoke the café's permits.",
+        "ru": "Двери кафе 't Uilennest на Koestraat в Тильбурге закрываются немедленно. Суд считает, что мэр правильно отозвал разрешения кафе."
+      },
+      "langNote": "ui-translated",
       "url": "https://www.omroeptilburg.nl/regio/tilburg/cafe-t-uilennest-in-tilburg-per-direct-dicht-na-uitspraak-rechter/",
       "paywall": false,
       "city": "Tilburg",
       "area": "Koestraat",
-      "tags": ["incident", "horeca"]
+      "tags": ["horeca", "sluiting"]
     },
     {
       "id": "omroep-tilburg-2026-12-01-warme-kerst",
       "sourceId": "omroep-tilburg",
       "sourceName": "Omroep Tilburg",
       "category": "omroep",
-      "publishedAt": "2026-12-01T17:00:00+01:00",
+      "publishedAt": "2026-12-01T00:00:00+01:00",
       "title": {
-        "nl": "Tilburgse ondernemers slaan handen ineen voor warme kerst"
+        "nl": "Tilburgse ondernemers slaan handen ineen voor warme kerst",
+        "en": "Tilburg entrepreneurs join forces for a warm Christmas",
+        "ru": "Тильбургские предприниматели объединяются для тёплого Рождества"
       },
       "teaser": {
-        "nl": "Lokale ondernemers organiseren een kerstdiner voor dak- en thuisloze mensen. Met eten, persoonlijke aandacht en spullen willen zij iets betekenen tijdens de feestdagen."
+        "nl": "Verschillende lokale ondernemers slaan de handen ineen om dak- en thuisloze mensen tijdens de kerstdagen een warme avond te geven. Met een kerstdiner, persoonlijke aandacht en spullen.",
+        "en": "Various local entrepreneurs are joining forces to give homeless people a warm evening during the Christmas holidays. With a Christmas dinner, personal attention and supplies.",
+        "ru": "Различные местные предприниматели объединяют усилия, чтобы дать бездомным людям тёплый вечер во время рождественских праздников. С рождественским ужином, личным вниманием и вещами."
       },
-      "langNote": "source-nl",
+      "langNote": "ui-translated",
       "url": "https://www.omroeptilburg.nl/regio/tilburg/tilburgse-ondernemers-slaan-handen-ineen-voor-warme-kerst-het-is-een-kleine-moeite-om-iets-terug-te-doen/",
       "paywall": false,
       "city": "Tilburg",
-      "tags": ["gemeenschap"]
-    },
-    {
-      "id": "omroep-tilburg-2026-12-01-fan-campagne",
-      "sourceId": "omroep-tilburg",
-      "sourceName": "Omroep Tilburg",
-      "category": "omroep",
-      "publishedAt": "2026-12-01T17:17:00+01:00",
-      "title": {
-        "nl": "Tilburgse sportclubs maken van fatsoen weer de norm"
-      },
-      "teaser": {
-        "nl": "Veertien Tilburgse sportverenigingen starten de FAN-campagne: Fatsoen Als Norm. Het initiatief van gemeente en Sportbedrijf stimuleert positief gedrag langs de lijn."
-      },
-      "langNote": "source-nl",
-      "url": "https://www.omroeptilburg.nl/tv/tilbuzz/tilburgse-sportclubs-maken-van-fatsoen-weer-de-norm/",
-      "paywall": false,
-      "city": "Tilburg",
-      "tags": ["sport"]
-    },
-    {
-      "id": "omroep-tilburg-2026-12-01-green-saturday",
-      "sourceId": "omroep-tilburg",
-      "sourceName": "Omroep Tilburg",
-      "category": "cultuur",
-      "publishedAt": "2026-12-01T13:07:00+01:00",
-      "title": {
-        "nl": "Tilburgse Green Saturday Award voor project dat resttextiel een tweede leven geeft"
-      },
-      "teaser": {
-        "nl": "Green Bag Lady won de Tilburgse Green Saturday Award 2026 met tassen van gedoneerde stoffen. Het project combineert hergebruik met sociale betrokkenheid bij zorgorganisatie Amarant."
-      },
-      "langNote": "source-nl",
-      "url": "https://www.omroeptilburg.nl/regio/tilburg/tilburgse-green-saturday-award-voor-project-dat-resttextiel-een-tweede-leven-geeft/",
-      "paywall": false,
-      "city": "Tilburg",
-      "tags": ["cultuur", "duurzaam"]
-    },
-    {
-      "id": "omroep-tilburg-2026-11-30-bus-goirle",
-      "sourceId": "omroep-tilburg",
-      "sourceName": "Omroep Tilburg",
-      "category": "omroep",
-      "publishedAt": "2026-11-30T15:58:00+01:00",
-      "title": {
-        "nl": "Nieuwe busdienstregeling moet Goirle en Riel beter bereikbaar maken"
-      },
-      "teaser": {
-        "nl": "Vanaf 13 december kunnen inwoners van Goirle en Riel vaker en sneller met de bus naar Tilburg. HOV-lijn 1 vervangt buslijn 2 en de buurtbus krijgt een nieuwe route naar het ETZ."
-      },
-      "langNote": "source-nl",
-      "url": "https://www.omroeptilburg.nl/regio/goirle/nieuwe-busdienstregeling-moet-goirle-en-riel-beter-bereikbaar-maken/",
-      "paywall": false,
-      "city": "Goirle"
+      "tags": ["kerst", "ondernemers", "daklozen"]
     },
     {
       "id": "gemeente-2026-11-26-groene-wellen",
@@ -127,33 +130,65 @@
       "category": "gemeente",
       "publishedAt": "2026-11-26T00:00:00+01:00",
       "title": {
-        "nl": "De Groene Wellen komende zomer nog niet open"
+        "nl": "De Groene Wellen komende zomer nog niet open",
+        "en": "De Groene Wellen not opening next summer",
+        "ru": "Бассейн De Groene Wellen не откроется следующим летом"
       },
       "teaser": {
-        "nl": "Zwembad de Groene Wellen in Udenhout kan nog niet open in het komende zwemseizoen. Beschermde dieren zoals vleermuizen, dassen en steenmarters vertragen de verbouwing."
+        "nl": "Zwembad de Groene Wellen in Udenhout kan nog niet open in het komende zwemseizoen. Er zitten beschermde dieren in en rond het zwembad waardoor de verbouwing nog niet van start kan.",
+        "en": "Swimming pool de Groene Wellen in Udenhout cannot yet open in the upcoming swimming season. There are protected animals in and around the pool so renovation cannot start yet.",
+        "ru": "Бассейн de Groene Wellen в Уденхоуте пока не может открыться в предстоящем сезоне. В бассейне и вокруг него есть защищённые животные, из-за чего реновация пока не может начаться."
       },
-      "langNote": "source-nl",
+      "langNote": "ui-translated",
       "url": "https://www.tilburg.nl/nieuws/item/de-groene-wellen-komende-zomer-nog-niet-open/",
       "paywall": false,
-      "city": "Udenhout"
+      "city": "Udenhout",
+      "tags": ["zwembad"]
     },
     {
-      "id": "gemeente-2026-11-19-noodsteunpunt",
-      "sourceId": "gemeente",
-      "sourceName": "Gemeente Tilburg",
-      "category": "gemeente",
-      "publishedAt": "2026-11-19T00:00:00+01:00",
+      "id": "omroep-tilburg-2026-11-30-wegwerkers-n65",
+      "sourceId": "omroep-tilburg",
+      "sourceName": "Omroep Tilburg",
+      "category": "incident",
+      "publishedAt": "2026-11-30T00:00:00+01:00",
       "title": {
-        "nl": "Tilburg test noodsteunpunt"
+        "nl": "Wegwerkers springen voor hun leven wanneer automobilist door afzetting N65 rijdt",
+        "en": "Road workers jump for their lives when motorist drives through N65 barrier",
+        "ru": "Дорожные рабочие прыгают за свою жизнь, когда автомобилист проезжает через ограждение N65"
       },
       "teaser": {
-        "nl": "De gemeente organiseerde een proef met een noodsteunpunt in wijkcentrum de Symfonie. Bewoners van Tilburg Noord speelden een scenario van langdurige stroomuitval."
+        "nl": "Een automobilist heeft zondagmiddag voor een gevaarlijke situatie gezorgd in een werkgebied op de N65 bij Udenhout. Meerdere wegwerkers moesten opzij springen.",
+        "en": "A motorist caused a dangerous situation on Sunday afternoon in a work area on the N65 near Udenhout. Several road workers had to jump aside.",
+        "ru": "Автомобилист создал опасную ситуацию в воскресенье днём в рабочей зоне на N65 у Уденхоута. Несколько дорожных рабочих были вынуждены отпрыгнуть в сторону."
       },
-      "langNote": "source-nl",
-      "url": "https://www.tilburg.nl/nieuws/item/tilburg-test-noodsteunpunt/",
+      "langNote": "ui-translated",
+      "url": "https://www.omroeptilburg.nl/regio/tilburg/berkel-enschot-udenhout/udenhout/wegwerkers-springen-voor-hun-leven-wanneer-automobilist-door-afzetting-n65-rijdt/",
+      "paywall": false,
+      "city": "Udenhout",
+      "tags": ["verkeer", "N65"]
+    },
+    {
+      "id": "omroep-brabant-2026-11-28-brand-paterstraat",
+      "sourceId": "omroep-brabant",
+      "sourceName": "Omroep Brabant",
+      "category": "incident",
+      "publishedAt": "2026-11-28T16:49:00+01:00",
+      "title": {
+        "nl": "Uitslaande brand in twee woningen in het centrum van Tilburg, kat gered",
+        "en": "Blazing fire in two homes in Tilburg center, cat rescued",
+        "ru": "Пожар в двух домах в центре Тильбурга, кошка спасена"
+      },
+      "teaser": {
+        "nl": "In de Paterstraat in het centrum van Tilburg is zaterdagmiddag een woningbrand uitgebroken. Bij zeker twee woningen sloegen de vlammen uit het dak. De brandweer heeft de brand onder controle.",
+        "en": "A house fire broke out on Saturday afternoon in Paterstraat in the center of Tilburg. Flames came out of the roof of at least two homes. The fire brigade has the fire under control.",
+        "ru": "В субботу днём на Paterstraat в центре Тильбурга вспыхнул пожар в жилом доме. Пламя вырвались из крыши как минимум двух домов. Пожарные взяли огонь под контроль."
+      },
+      "langNote": "ui-translated",
+      "url": "https://www.omroepbrabant.nl/nieuws/6036618/uitslaande-brand-in-twee-woningen-in-het-centrum-van-tilburg-kat-gered",
       "paywall": false,
       "city": "Tilburg",
-      "area": "Tilburg Noord"
+      "area": "Paterstraat",
+      "tags": ["brand"]
     }
   ]
 }
