@@ -1,1 +1,61 @@
-PLACEHOLDER
+{
+  "schema": "tilburg.news.v1",
+  "deliveryId": "b7e55c63-3cad-4896-bc89-e238035a9a32",
+  "generatedAt": "2026-12-04T19:10:28+01:00",
+  "timezone": "Europe/Amsterdam",
+  "source": "Grok verified permalinks 19:10 Amsterdam",
+  "headline": {
+    "nl": "Brandstichtingen veroorzaken ravage in Tilburg: man aangehouden",
+    "en": "Arsons cause havoc in Tilburg: man arrested",
+    "ru": "Поджоги вызвали хаос в Тилбурге: мужчина задержан"
+  },
+  "headlineLangNote": "ui-translated",
+  "itemCount": 9,
+  "items": [
+    {
+      "id": "omroep-brabant-2026-12-04-brandstichtingen-tilburg",
+      "sourceId": "omroep-brabant",
+      "sourceName": "Omroep Brabant",
+      "category": "incident",
+      "publishedAt": "2026-12-04T07:36:00+01:00",
+      "title": {
+        "nl": "Man trekt spoor van vernieling door Tilburg: vijftien auto's beschadigd",
+        "en": "Man leaves trail of destruction through Tilburg: fifteen cars damaged",
+        "ru": "Мужчина оставляет след разрушений в Тилбурге: повреждено пятнадцать автомобилей"
+      },
+      "teaser": {
+        "nl": "Een 36-jarige man heeft vrijdagochtend grote ravage aangericht. Hij stak auto's in de Javastraat in brand, daarna brand bij AH to go op het station en overgoot het slavernijmonument. Hij is aangehouden.",
+        "en": "A 36-year-old man caused major havoc on Friday morning. He set cars on fire in the Javastraat, then started fires at the AH to go at the station and doused the slavery monument. He has been arrested.",
+        "ru": "36-летний мужчина утром в пятницу устроил большой хаос. Он поджёг автомобили на Явастраат, затем начал пожары в AH to go на вокзале и облил памятник рабству. Он задержан."
+      },
+      "langNote": "ui-translated",
+      "url": "https://www.omroepbrabant.nl/nieuws/6037385/man-trekt-spoor-van-vernieling-door-tilburg-vijftien-autos-beschadigd",
+      "paywall": false,
+      "city": "Tilburg",
+      "area": "Javastraat / station",
+      "tags": ["brandstichting", "incident"]
+    },
+    {
+      "id": "politie-2026-12-04-meerdere-brandstichtingen",
+      "sourceId": "politie",
+      "sourceName": "Politie",
+      "category": "incident",
+      "publishedAt": "2026-12-04T11:13:00+01:00",
+      "title": {
+        "nl": "Meerdere brandstichtingen Tilburg",
+        "en": "Multiple arsons in Tilburg",
+        "ru": "Множественные поджоги в Тилбурге"
+      },
+      "teaser": {
+        "nl": "De politie onderzoekt meerdere brandstichtingen van vrijdagochtend. Een 36-jarige man uit Tilburg is aangehouden. Getuigen gezocht met beelden of informatie.",
+        "en": "Police are investigating multiple arsons from Friday morning. A 36-year-old man from Tilburg has been arrested. Witnesses with footage or information are sought.",
+        "ru": "Полиция расследует несколько поджогов утром в пятницу. 36-летний мужчина из Тилбурга задержан. Разыскиваются свидетели с видео или информацией."
+      },
+      "langNote": "ui-translated",
+      "url": "https://www.politie.nl/gezocht/getuigenoproep/2026/december/08-meerdere-brandstichtingen-tilburg",
+      "paywall": false,
+      "city": "Tilburg",
+      "tags": ["politie", "getuigenoproep"]
+    }
+  ]
+}
