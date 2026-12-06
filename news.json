@@ -1,38 +1,84 @@
 {
   "schema": "tilburg.news.v1",
-  "deliveryId": "ee671ac6-1a32-4711-9595-29fa385fc5a9",
-  "generatedAt": "2026-12-05T19:12:00+01:00",
+  "deliveryId": "7024d495-01d3-4670-9cb2-00b97715ed07",
+  "generatedAt": "2026-12-06T19:10:00+01:00",
   "timezone": "Europe/Amsterdam",
-  "source": "Grok verified permalinks 19:12 Amsterdam",
+  "source": "Grok verified permalinks 19:10 Amsterdam",
   "headline": {
-    "nl": "Evenementenkalender 2027 vastgesteld; Trappers winnen, brandstichtingen onderzocht",
-    "en": "2027 event calendar set; Trappers win, arsons investigated",
-    "ru": "Календарь мероприятий 2027 утверждён; Trappers побеждают, поджоги расследуются"
+    "nl": "Explosief bij voordeur in Tilburg, evenementenkalender 2027 vastgesteld",
+    "en": "Explosive device at front door in Tilburg, 2027 event calendar approved",
+    "ru": "Взрывное устройство у входной двери в Тилбурге, календарь мероприятий 2027 утверждён"
   },
   "headlineLangNote": "ui-translated",
-  "itemCount": 7,
+  "itemCount": 9,
   "items": [
+    {
+      "id": "omroep-brabant-2026-12-06-explosief-valeriaanhof",
+      "sourceId": "omroep-brabant",
+      "sourceName": "Omroep Brabant",
+      "category": "incident",
+      "publishedAt": "2026-12-06T11:19:00+01:00",
+      "title": {
+        "nl": "Bewoners huis Tilburg ontsnappen aan ontploffing: explosief bij voordeur",
+        "en": "Tilburg house residents escape explosion: explosive device at front door",
+        "ru": "Жители дома в Тилбурге избежали взрыва: взрывное устройство у входной двери"
+      },
+      "teaser": {
+        "nl": "De bewoners van een huis aan het Valeriaanhof in Tilburg zijn zaterdagnacht ontsnapt aan een explosie. Bij de voordeur werd een explosief ontdekt dat niet ontplofte.",
+        "en": "Residents of a house on Valeriaanhof in Tilburg escaped an explosion Saturday night. An explosive device was found at the front door that did not detonate.",
+        "ru": "Жители дома на Valeriaanhof в Тилбурге избежали взрыва в ночь на субботу. У входной двери обнаружено взрывное устройство, которое не сработало."
+      },
+      "langNote": "ui-translated",
+      "url": "https://www.omroepbrabant.nl/nieuws/6037585/bewoners-huis-tilburg-ontsnappen-aan-ontploffing-explosief-bij-voordeur",
+      "paywall": false,
+      "city": "Tilburg",
+      "area": "Valeriaanhof",
+      "tags": ["explosief", "politie"]
+    },
     {
       "id": "omroep-tilburg-2026-12-05-marinaccio-trappers",
       "sourceId": "omroep-tilburg",
       "sourceName": "Omroep Tilburg",
       "category": "omroep",
-      "publishedAt": "2026-12-05T09:37:00+01:00",
+      "publishedAt": "2026-12-05T00:00:00+01:00",
       "title": {
         "nl": "Marinaccio opnieuw goud waard voor Trappers, maar blijft kritisch: ‘Ik moet constanter zijn’",
         "en": "Marinaccio again golden for Trappers, but remains critical: ‘I need to be more consistent’",
-        "ru": "Marinaccio снова на вес золота для Trappers, но остаётся критичным: «Мне нужно быть более стабильным»"
+        "ru": "Маринаццио снова на вес золота для Trappers, но остаётся критичным: «Мне нужно быть постояннее»"
       },
       "teaser": {
-        "nl": "Tilburg Trappers versloeg Herner EV Miners met 5-1. Topscorer Phil Marinaccio blikt terug op de eerste seizoenshelft.",
-        "en": "Tilburg Trappers beat Herner EV Miners 5-1. Top scorer Phil Marinaccio looks back on the first half of the season.",
-        "ru": "Tilburg Trappers обыграли Herner EV Miners со счётом 5-1. Лучший бомбардир Phil Marinaccio оглядывается на первую половину сезона."
+        "nl": "Tilburg Trappers won vrijdagavond 5-1 van Herner EV Miners. Topscorer Phil Marinaccio blikt terug op de eerste seizoenshelft.",
+        "en": "Tilburg Trappers won 5-1 against Herner EV Miners on Friday evening. Top scorer Phil Marinaccio looks back on the first half of the season.",
+        "ru": "Tilburg Trappers выиграли в пятницу вечером 5-1 у Herner EV Miners. Лучший бомбардир Фил Маринаццио подводит итоги первой половины сезона."
       },
       "langNote": "ui-translated",
       "url": "https://www.omroeptilburg.nl/sport/marinaccio-opnieuw-goud-waard-voor-trappers-maar-blijft-kritisch-ik-moet-constanter-zijn/",
       "paywall": false,
       "city": "Tilburg",
-      "tags": ["sport", "ijshockey"]
+      "tags": ["sport", "trappers"]
+    },
+    {
+      "id": "omroep-brabant-2026-12-04-autobranden-javastraat",
+      "sourceId": "omroep-brabant",
+      "sourceName": "Omroep Brabant",
+      "category": "incident",
+      "publishedAt": "2026-12-04T10:00:00+01:00",
+      "title": {
+        "nl": "Vlammen bij autobranden reiken tot slaapkamer 1-jarige Moos: ‘In shock’",
+        "en": "Flames from car fires reach bedroom of 1-year-old Moos: ‘In shock’",
+        "ru": "Пламя от поджогов автомобилей достигает спальни годовалого Мооса: «В шоке»"
+      },
+      "teaser": {
+        "nl": "Een man stak meerdere auto's in brand in de Javastraat in Tilburg. De vlammen reikten tot de slaapkamer van een 1-jarige.",
+        "en": "A man set multiple cars on fire on Javastraat in Tilburg. The flames reached the bedroom of a 1-year-old.",
+        "ru": "Мужчина поджёг несколько автомобилей на Javastraat в Тилбурге. Пламя достигло спальни годовалого ребёнка."
+      },
+      "langNote": "ui-translated",
+      "url": "https://www.omroepbrabant.nl/nieuws/6037395/vlammen-bij-autobranden-reiken-tot-slaapkamer-1-jarige-moos-in-shock",
+      "paywall": false,
+      "city": "Tilburg",
+      "area": "Javastraat",
+      "tags": ["brand", "politie"]
     },
     {
       "id": "gemeente-2026-12-04-evenementenkalender-2027",
@@ -42,65 +88,67 @@
       "publishedAt": "2026-12-04T00:00:00+01:00",
       "title": {
         "nl": "Evenementenkalender 2027 vastgesteld",
-        "en": "2027 events calendar established",
+        "en": "2027 event calendar established",
         "ru": "Календарь мероприятий 2027 утверждён"
       },
       "teaser": {
         "nl": "Het college heeft de evenementenkalender voor 2027 vastgesteld. Hierop staan 161 evenementen in Tilburg en de dorpen.",
-        "en": "The executive board has established the 2027 events calendar. It lists 161 events in Tilburg and the villages.",
-        "ru": "Коллегия утвердила календарь мероприятий на 2027 год. В нём перечислены 161 мероприятие в Тильбурге и деревнях."
+        "en": "The executive board has established the 2027 event calendar. It lists 161 events in Tilburg and the villages.",
+        "ru": "Коллегия утвердила календарь мероприятий на 2027 год. В нём 161 мероприятие в Тилбурге и деревнях."
       },
       "langNote": "ui-translated",
       "url": "https://www.tilburg.nl/nieuws/item/evenementenkalender-2027-vastgesteld/",
       "paywall": false,
-      "city": "Tilburg"
-    },
-    {
-      "id": "politie-2026-12-04-brandstichtingen-tilburg",
-      "sourceId": "politie",
-      "sourceName": "Politie",
-      "category": "incident",
-      "publishedAt": "2026-12-04T00:00:00+01:00",
-      "title": {
-        "nl": "Meerdere brandstichtingen Tilburg",
-        "en": "Multiple arsons in Tilburg",
-        "ru": "Несколько поджогов в Тильбурге"
-      },
-      "teaser": {
-        "nl": "De politie onderzoekt meerdere brandstichtingen die vrijdagochtend 4 december hebben plaatsgevonden in Tilburg. Een 36-jarige man is aangehouden.",
-        "en": "Police are investigating multiple arsons that occurred on Friday morning 4 December in Tilburg. A 36-year-old man has been arrested.",
-        "ru": "Полиция расследует несколько поджогов, произошедших в пятницу утром 4 декабря в Тильбурге. Арестован 36-летний мужчина."
-      },
-      "langNote": "ui-translated",
-      "url": "https://www.politie.nl/gezocht/getuigenoproep/2026/december/08-meerdere-brandstichtingen-tilburg",
-      "paywall": false,
       "city": "Tilburg",
-      "area": "Javastraat / station"
+      "tags": ["evenementen", "kalender"]
     },
     {
-      "id": "omroep-tilburg-2026-12-03-scooterrijder-veldhovenring",
+      "id": "omroep-tilburg-2026-12-03-scooter-veldhovenring",
       "sourceId": "omroep-tilburg",
       "sourceName": "Omroep Tilburg",
-      "category": "omroep",
-      "publishedAt": "2026-12-03T16:22:00+01:00",
+      "category": "incident",
+      "publishedAt": "2026-12-03T00:00:00+01:00",
       "title": {
         "nl": "Scooterrijder komt ten val na aanrijding op Veldhovenring in Tilburg",
         "en": "Scooter rider falls after collision on Veldhovenring in Tilburg",
-        "ru": "Водитель скутера упал после столкновения на Veldhovenring в Тильбурге"
+        "ru": "Водитель скутера упал после столкновения на Veldhovenring в Тилбурге"
       },
       "teaser": {
         "nl": "Een oudere scooterrijder is donderdagmiddag gewond geraakt bij een aanrijding op de Veldhovenring in Tilburg.",
         "en": "An older scooter rider was injured Thursday afternoon in a collision on Veldhovenring in Tilburg.",
-        "ru": "Пожилой водитель скутера получил травмы в четверг днём при столкновении на Veldhovenring в Тильбурге."
+        "ru": "Пожилой водитель скутера получил травмы в четверг днём при столкновении на Veldhovenring в Тилбурге."
       },
       "langNote": "ui-translated",
       "url": "https://www.omroeptilburg.nl/regio/tilburg/scooterrijder-komt-ten-val-na-aanrijding-op-veldhovenring-in-tilburg/",
       "paywall": false,
       "city": "Tilburg",
-      "area": "Veldhovenring"
+      "area": "Veldhovenring",
+      "tags": ["verkeer", "ongeval"]
     },
     {
-      "id": "omroep-tilburg-2026-12-02-tommy-van-der-loo-cultuurprijs",
+      "id": "omroep-tilburg-2026-12-03-groene-wellen",
+      "sourceId": "omroep-tilburg",
+      "sourceName": "Omroep Tilburg",
+      "category": "omroep",
+      "publishedAt": "2026-12-03T00:00:00+01:00",
+      "title": {
+        "nl": "De Groene Wellen komende zomer nog niet open door aanwezigheid beschermde dieren",
+        "en": "De Groene Wellen will not open next summer due to protected animals",
+        "ru": "De Groene Wellen не откроется следующим летом из-за охраняемых животных"
+      },
+      "teaser": {
+        "nl": "Zwembad De Groene Wellen in Udenhout blijft ook komende zomer gesloten. Beschermde dieren voorkomen start van de verbouwing.",
+        "en": "Swimming pool De Groene Wellen in Udenhout will also remain closed next summer. Protected animals prevent the renovation from starting.",
+        "ru": "Бассейн De Groene Wellen в Udenhout также останется закрытым следующим летом. Охраняемые животные мешают началу ремонта."
+      },
+      "langNote": "ui-translated",
+      "url": "https://www.omroeptilburg.nl/regio/tilburg/berkel-enschot-udenhout/udenhout/de-groene-wellen-komende-zomer-nog-niet-open-door-aanwezigheid-beschermde-dieren/",
+      "paywall": false,
+      "city": "Udenhout",
+      "tags": ["zwembad", "natuur"]
+    },
+    {
+      "id": "omroep-tilburg-2026-12-02-tommy-cultuurprijs",
       "sourceId": "omroep-tilburg",
       "sourceName": "Omroep Tilburg",
       "category": "cultuur",
@@ -108,60 +156,63 @@
       "title": {
         "nl": "Tilburgse beeldhouwer Tommy van der Loo ontvangt Cultuurprijs 2026",
         "en": "Tilburg sculptor Tommy van der Loo receives Culture Prize 2026",
-        "ru": "Тильбургский скульптор Tommy van der Loo получает Культурную премию 2026"
+        "ru": "Тилбургский скульптор Томми ван дер Лоо получает Премию культуры 2026"
       },
       "teaser": {
         "nl": "De Tilburgse beeldhouwer Tommy van der Loo heeft de Cultuurprijs 2026 van het Cultuurfonds Noord-Brabant ontvangen.",
         "en": "Tilburg sculptor Tommy van der Loo has received the 2026 Culture Prize from the Noord-Brabant Culture Fund.",
-        "ru": "Тильбургский скульптор Tommy van der Loo получил Культурную премию 2026 от Фонда культуры Северного Брабанта."
+        "ru": "Тилбургский скульптор Томми ван дер Лоо получил Премию культуры 2026 от Культурного фонда Северного Брабанта."
       },
       "langNote": "ui-translated",
       "url": "https://www.omroeptilburg.nl/cultuur/tilburgse-beeldhouwer-tommy-van-der-loo-ontvangt-cultuurprijs-2026/",
       "paywall": false,
-      "city": "Tilburg"
+      "city": "Tilburg",
+      "tags": ["cultuur", "kunst"]
     },
     {
-      "id": "omroep-tilburg-2026-12-01-cafe-uilennest-dicht",
+      "id": "omroep-tilburg-2026-12-01-ondernemers-kerst",
       "sourceId": "omroep-tilburg",
       "sourceName": "Omroep Tilburg",
       "category": "omroep",
-      "publishedAt": "2026-12-01T16:57:00+01:00",
+      "publishedAt": "2026-12-01T00:00:00+01:00",
+      "title": {
+        "nl": "Tilburgse ondernemers slaan handen ineen voor warme kerst: ‘Het is een kleine moeite om iets terug te doen’",
+        "en": "Tilburg entrepreneurs join forces for a warm Christmas: ‘It’s a small effort to give something back’",
+        "ru": "Тилбургские предприниматели объединяются для тёплого Рождества: «Это небольшая забота — отдать что-то взамен»"
+      },
+      "teaser": {
+        "nl": "Lokale ondernemers organiseren een kerstdiner voor dak- en thuisloze mensen in Tilburg.",
+        "en": "Local entrepreneurs are organizing a Christmas dinner for homeless people in Tilburg.",
+        "ru": "Местные предприниматели организуют рождественский ужин для бездомных в Тилбурге."
+      },
+      "langNote": "ui-translated",
+      "url": "https://www.omroeptilburg.nl/regio/tilburg/tilburgse-ondernemers-slaan-handen-ineen-voor-warme-kerst-het-is-een-kleine-moeite-om-iets-terug-te-doen/",
+      "paywall": false,
+      "city": "Tilburg",
+      "tags": ["kerst", "ondernemers"]
+    },
+    {
+      "id": "omroep-tilburg-2026-12-01-uilennest-dicht",
+      "sourceId": "omroep-tilburg",
+      "sourceName": "Omroep Tilburg",
+      "category": "omroep",
+      "publishedAt": "2026-12-01T00:00:00+01:00",
       "title": {
         "nl": "Café ’t Uilennest in Tilburg per direct dicht na uitspraak rechter",
         "en": "Café ’t Uilennest in Tilburg closes immediately after court ruling",
-        "ru": "Кафе ’t Uilennest в Тильбурге немедленно закрыто после решения суда"
+        "ru": "Кафе ’t Uilennest в Тилбурге немедленно закрыто после решения суда"
       },
       "teaser": {
-        "nl": "De deuren van Café ’t Uilennest aan de Koestraat gaan met onmiddellijke ingang dicht. De rechtbank vindt de intrekking van de vergunningen terecht.",
-        "en": "The doors of Café ’t Uilennest on Koestraat close with immediate effect. The court finds the revocation of the permits justified.",
-        "ru": "Двери кафе ’t Uilennest на Koestraat закрываются немедленно. Суд считает отзыв лицензий обоснованным."
+        "nl": "De deuren van Café ’t Uilennest aan de Koestraat gaan met onmiddellijke ingang dicht. De rechter bevestigt intrekking van de vergunningen.",
+        "en": "The doors of Café ’t Uilennest on Koestraat close with immediate effect. The court confirms the revocation of the permits.",
+        "ru": "Двери кафе ’t Uilennest на Koestraat закрываются немедленно. Суд подтверждает отзыв разрешений."
       },
       "langNote": "ui-translated",
       "url": "https://www.omroeptilburg.nl/regio/tilburg/cafe-t-uilennest-in-tilburg-per-direct-dicht-na-uitspraak-rechter/",
       "paywall": false,
       "city": "Tilburg",
-      "area": "Koestraat"
-    },
-    {
-      "id": "omroep-tilburg-2026-12-01-ondernemers-kerstdiner",
-      "sourceId": "omroep-tilburg",
-      "sourceName": "Omroep Tilburg",
-      "category": "omroep",
-      "publishedAt": "2026-12-01T17:00:00+01:00",
-      "title": {
-        "nl": "Tilburgse ondernemers slaan handen ineen voor warme kerst",
-        "en": "Tilburg entrepreneurs join forces for a warm Christmas",
-        "ru": "Тильбургские предприниматели объединяются для тёплого Рождества"
-      },
-      "teaser": {
-        "nl": "Lokale ondernemers organiseren een kerstdiner voor dak- en thuislozen, met extra spullen als jassen en slaapzakken.",
-        "en": "Local entrepreneurs are organizing a Christmas dinner for homeless people, with extra items such as coats and sleeping bags.",
-        "ru": "Местные предприниматели организуют рождественский ужин для бездомных, с дополнительными вещами вроде курток и спальных мешков."
-      },
-      "langNote": "ui-translated",
-      "url": "https://www.omroeptilburg.nl/regio/tilburg/tilburgse-ondernemers-slaan-handen-ineen-voor-warme-kerst-het-is-een-kleine-moeite-om-iets-terug-te-doen/",
-      "paywall": false,
-      "city": "Tilburg"
+      "area": "Koestraat",
+      "tags": ["horeca", "rechtbank"]
     }
   ]
 }
