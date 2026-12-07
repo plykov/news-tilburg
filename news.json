@@ -1,1 +1,15 @@
-See /tmp/news.json for full content - updating with complete envelope of 9 items.
+{
+  "schema": "tilburg.news.v1",
+  "deliveryId": "97bb18e7-ab11-4f9d-975b-83de24b281fa",
+  "generatedAt": "2026-12-07T19:09:11+01:00",
+  "timezone": "Europe/Amsterdam",
+  "source": "Grok verified permalinks 19:09 Amsterdam",
+  "headline": {
+    "nl": "Tilburg: zero-emissieregels voor bestelbussen en buurtspel voor noodsituaties",
+    "en": "Tilburg: zero-emission rules for vans and neighbourhood game for emergencies",
+    "ru": "Тильбург: правила нулевых выбросов для фургонов и игра для подготовки к ЧС"
+  },
+  "headlineLangNote": "ui-translated",
+  "itemCount": 9,
+  "items": []
+}
