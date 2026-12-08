@@ -1,1 +1,181 @@
-PLACEHOLDER
+{
+  "schema": "tilburg.news.v1",
+  "deliveryId": "7f428a35-d351-48be-a431-7e24ff3413c6",
+  "generatedAt": "2026-12-08T19:10:09+01:00",
+  "timezone": "Europe/Amsterdam",
+  "source": "Grok verified permalinks 19:10 Amsterdam",
+  "headline": {
+    "nl": "Overval, brandstichter en files: drukke nieuwsdag in Tilburg en regio",
+    "en": "Robbery, arsonist and traffic jams: busy news day in Tilburg and the region",
+    "ru": "Ограбление, поджигатель и пробки: насыщенный новостной день в Тилбурге и регионе"
+  },
+  "headlineLangNote": "ui-translated",
+  "itemCount": 9,
+  "items": [
+    {
+      "id": "omroep-tilburg-2026-12-08-isolatiesubsidie",
+      "sourceId": "omroep-tilburg",
+      "sourceName": "Omroep Tilburg",
+      "category": "omroep",
+      "publishedAt": "2026-12-08T17:00:00+01:00",
+      "title": {
+        "nl": "Meer Tilburgers krijgen recht op isolatiesubsidie: budget voor nog 6.000 woningen"
+      },
+      "teaser": {
+        "nl": "Huiseigenaren in Tilburg kunnen makkelijker subsidie krijgen voor het isoleren van hun woning. De gemeente heeft de voorwaarden verruimd; er is budget voor ongeveer 6.000 huizen."
+      },
+      "langNote": "source-nl",
+      "url": "https://www.omroeptilburg.nl/regio/tilburg/meer-tilburgers-krijgen-recht-op-isolatiesubsidie-budget-voor-nog-6-000-woningen/",
+      "paywall": false,
+      "city": "Tilburg",
+      "tags": ["subsidie", "isolatie", "duurzaamheid"]
+    },
+    {
+      "id": "omroep-brabant-2026-12-08-brandstichter",
+      "sourceId": "omroep-brabant",
+      "sourceName": "Omroep Brabant",
+      "category": "incident",
+      "publishedAt": "2026-12-08T15:40:00+01:00",
+      "title": {
+        "nl": "Brandstichter die zorgde voor spoor van vernieling in Tilburg langer vast"
+      },
+      "teaser": {
+        "nl": "De 36-jarige Tilburger die vrijdag zeventien auto's in brand stak en brand stichtte bij de AH to go op het station, blijft veertien dagen langer vastzitten."
+      },
+      "langNote": "source-nl",
+      "url": "https://www.omroepbrabant.nl/nieuws/6037891/brandstichter-die-zorgde-voor-spoor-van-vernieling-in-tilburg-langer-vast",
+      "paywall": false,
+      "city": "Tilburg",
+      "area": "Javastraat / station",
+      "tags": ["brand", "politie", "incident"]
+    },
+    {
+      "id": "omroep-tilburg-2026-12-08-staalbergven-schoorsteen",
+      "sourceId": "omroep-tilburg",
+      "sourceName": "Omroep Tilburg",
+      "category": "omroep",
+      "publishedAt": "2026-12-08T15:00:00+01:00",
+      "title": {
+        "nl": "Eén bouwwerk overleeft sloop van zwembad Staalbergven door vleermuiskolonie"
+      },
+      "teaser": {
+        "nl": "Het oude zwembadterrein van Het Staalbergven in Oisterwijk is gesloopt, maar de schoorsteen blijft staan omdat er een kolonie beschermde dwergvleermuizen in zit."
+      },
+      "langNote": "source-nl",
+      "url": "https://www.omroeptilburg.nl/regio/oisterwijk/een-bouwwerk-overleeft-sloop-van-zwembad-staalbergven-door-vleermuiskolonie/",
+      "paywall": false,
+      "city": "Oisterwijk",
+      "tags": ["natuur", "sloop", "vleermuizen"]
+    },
+    {
+      "id": "omroep-tilburg-2026-12-08-pizzeria-overval",
+      "sourceId": "omroep-tilburg",
+      "sourceName": "Omroep Tilburg",
+      "category": "incident",
+      "publishedAt": "2026-12-08T14:00:00+01:00",
+      "title": {
+        "nl": "Pizzeria aan Wagnerplein overvallen door jongeman met hamer"
+      },
+      "teaser": {
+        "nl": "Een pizzeria aan het Wagnerplein is maandagavond overvallen. De dader bedreigde personeel met een hamer, sloeg op de toonbank en maakte een klein geldbedrag buit."
+      },
+      "langNote": "source-nl",
+      "url": "https://www.omroeptilburg.nl/regio/tilburg/pizzeria-aan-wagnerplein-overvallen-door-jongeman-met-hamer/",
+      "paywall": false,
+      "city": "Tilburg",
+      "area": "Wagnerplein",
+      "tags": ["overval", "politie"]
+    },
+    {
+      "id": "omroep-tilburg-2026-12-08-bakertand-straatnamen",
+      "sourceId": "omroep-tilburg",
+      "sourceName": "Omroep Tilburg",
+      "category": "omroep",
+      "publishedAt": "2026-12-08T10:26:00+01:00",
+      "title": {
+        "nl": "Nieuwe straatnamen voor woonwijk Bakertand in Goirle bekend"
+      },
+      "teaser": {
+        "nl": "De gemeente Goirle heeft de straatnamen voor de nieuwe woonwijk Bakertand vastgesteld. Inwoners konden eerder ideeën aandragen; de wijk krijgt 735 woningen."
+      },
+      "langNote": "source-nl",
+      "url": "https://www.omroeptilburg.nl/regio/goirle/nieuwe-straatnamen-voor-woonwijk-bakertand-bekend/",
+      "paywall": false,
+      "city": "Goirle",
+      "tags": ["woningbouw", "straatnamen"]
+    },
+    {
+      "id": "omroep-tilburg-2026-12-08-botsing-goirkestraat",
+      "sourceId": "omroep-tilburg",
+      "sourceName": "Omroep Tilburg",
+      "category": "incident",
+      "publishedAt": "2026-12-08T09:48:00+01:00",
+      "title": {
+        "nl": "Twee gewonden bij botsing tussen auto’s op kruising in Tilburg"
+      },
+      "teaser": {
+        "nl": "Bij een aanrijding tussen auto’s op de kruising Goirkestraat-Kardinaal Vaughanstraat raakten maandagavond twee personen lichtgewond. Zij hoefden niet naar het ziekenhuis."
+      },
+      "langNote": "source-nl",
+      "url": "https://www.omroeptilburg.nl/regio/tilburg/twee-gewonden-bij-botsing-tussen-autos-op-kruising-in-tilburg/",
+      "paywall": false,
+      "city": "Tilburg",
+      "area": "Goirkestraat / Kardinaal Vaughanstraat",
+      "tags": ["ongeval", "verkeer"]
+    },
+    {
+      "id": "omroep-brabant-2026-12-08-files-a58",
+      "sourceId": "omroep-brabant",
+      "sourceName": "Omroep Brabant",
+      "category": "omroep",
+      "publishedAt": "2026-12-08T07:20:00+01:00",
+      "title": {
+        "nl": "Flinke files op Brabantse snelwegen door ongelukken in ochtendspits"
+      },
+      "teaser": {
+        "nl": "Ongelukken zorgden dinsdagochtend voor flinke files. Op de A58 richting Tilburg was er rond negen uur ongeveer een uur vertraging; de weg ging later weer open."
+      },
+      "langNote": "source-nl",
+      "url": "https://www.omroepbrabant.nl/nieuws/6037760/flinke-files-op-brabantse-snelwegen-door-ongelukken-in-ochtendspits",
+      "paywall": false,
+      "city": "Tilburg",
+      "tags": ["verkeer", "files", "A58"]
+    },
+    {
+      "id": "omroep-tilburg-2026-12-07-euro5-bestelbus",
+      "sourceId": "omroep-tilburg",
+      "sourceName": "Omroep Tilburg",
+      "category": "omroep",
+      "publishedAt": "2026-12-07T16:15:00+01:00",
+      "title": {
+        "nl": "Euro 5-bestelbus vanaf 1 januari niet meer vrij de stad in: dagontheffing kost 30 euro"
+      },
+      "teaser": {
+        "nl": "Vanaf 1 januari hebben dieselbestelbussen met emissieklasse 5 geen vrije toegang meer tot de zero-emissiezone in Tilburg. Een dagontheffing kost 30 euro."
+      },
+      "langNote": "source-nl",
+      "url": "https://www.omroeptilburg.nl/regio/tilburg/euro-5-bestelbus-vanaf-1-januari-niet-meer-vrij-de-stad-in-dagontheffing-kost-30-euro/",
+      "paywall": false,
+      "city": "Tilburg",
+      "tags": ["zero-emissiezone", "verkeer", "ondernemers"]
+    },
+    {
+      "id": "gemeente-2026-12-04-evenementenkalender-2027",
+      "sourceId": "gemeente",
+      "sourceName": "Gemeente Tilburg",
+      "category": "gemeente",
+      "publishedAt": "2026-12-04T00:00:00+01:00",
+      "title": {
+        "nl": "Evenementenkalender 2027 vastgesteld"
+      },
+      "teaser": {
+        "nl": "Het college heeft de evenementenkalender voor 2027 vastgesteld. Hierop staan 161 evenementen in Tilburg en de dorpen. Voor 21 evenementen is de locatie nog onzeker door werkzaamheden."
+      },
+      "langNote": "source-nl",
+      "url": "https://www.tilburg.nl/nieuws/item/evenementenkalender-2027-vastgesteld/",
+      "paywall": false,
+      "city": "Tilburg",
+      "tags": ["evenementen", "kalender"]
+    }
+  ]
+}
