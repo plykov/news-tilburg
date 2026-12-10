@@ -1,39 +1,84 @@
 {
   "schema": "tilburg.news.v1",
-  "deliveryId": "e6673aa4-1254-44a3-914b-2315c8f4a21f",
-  "generatedAt": "2026-12-09T19:11:00+01:00",
+  "deliveryId": "c6b8803e-a822-4789-8fb8-b8e625836de8",
+  "generatedAt": "2026-12-10T19:15:00+01:00",
   "timezone": "Europe/Amsterdam",
-  "source": "Grok verified permalinks 19:11 Amsterdam",
+  "source": "Grok verified permalinks 19:15 Amsterdam",
   "headline": {
-    "nl": "Caf\u00e9 \u2019t Uilennest mag weer open; nieuw busabonnement voor lage inkomens",
-    "en": "Caf\u00e9 \u2019t Uilennest may reopen; new bus subscription for low incomes",
-    "ru": "\u041a\u0430\u0444\u0435 \u2019t Uilennest \u043c\u043e\u0436\u0435\u0442 \u0441\u043d\u043e\u0432\u0430 \u043e\u0442\u043a\u0440\u044b\u0442\u044c\u0441\u044f; \u043d\u043e\u0432\u0430\u044f \u0430\u0431\u043e\u043d\u0435\u043c\u0435\u043d\u0442 \u043d\u0430 \u0430\u0432\u0442\u043e\u0431\u0443\u0441 \u0434\u043b\u044f \u043d\u0438\u0437\u043a\u0438\u0445 \u0434\u043e\u0445\u043e\u0434\u043e\u0432"
+    "nl": "Parkeervergunningen 50% duurder, nieuw busabonnement en Write for Rights in Tilburg",
+    "en": "Parking permits 50% more expensive, new bus subscription and Write for Rights in Tilburg",
+    "ru": "Парковочные разрешения на 50% дороже, новая автобусная подписка и Write for Rights в Тилбурге"
   },
   "headlineLangNote": "ui-translated",
   "itemCount": 8,
   "items": [
     {
-      "id": "omroep-tilburg-2026-12-09-cafe-uilennest",
+      "id": "omroep-tilburg-2026-12-10-parkeervergunning",
       "sourceId": "omroep-tilburg",
       "sourceName": "Omroep Tilburg",
       "category": "omroep",
-      "publishedAt": "2026-12-09T13:23:00+01:00",
+      "publishedAt": "2026-12-10T12:00:00+01:00",
       "title": {
-        "nl": "Caf\u00e9 \u2019t Uilennest in Tilburg mag per direct toch weer open",
-        "en": "Caf\u00e9 \u2019t Uilennest in Tilburg may reopen immediately",
-        "ru": "\u041a\u0430\u0444\u0435 \u2019t Uilennest \u0432 \u0422\u0438\u043b\u044c\u0431\u0443\u0440\u0433\u0435 \u043c\u043e\u0436\u0435\u0442 \u0441\u043d\u043e\u0432\u0430 \u043e\u0442\u043a\u0440\u044b\u0442\u044c\u0441\u044f \u043d\u0435\u043c\u0435\u0434\u043b\u0435\u043d\u043d\u043e"
+        "nl": "Tilburgers met een parkeervergunning gaan vanaf 1 januari meer betalen",
+        "en": "Tilburg residents with a parking permit will pay more from 1 January",
+        "ru": "Жители Тилбурга с парковочным разрешением будут платить больше с 1 января"
       },
       "teaser": {
-        "nl": "Caf\u00e9 \u2019t Uilennest aan de Koestraat mag per direct weer open. Het hoger beroep tegen de sluiting dient op 24 december.",
-        "en": "Caf\u00e9 \u2019t Uilennest on Koestraat may reopen immediately. The appeal against the closure is scheduled for 24 December.",
-        "ru": "\u041a\u0430\u0444\u0435 \u2019t Uilennest \u043d\u0430 Koestraat \u043c\u043e\u0436\u0435\u0442 \u0441\u043d\u043e\u0432\u0430 \u043e\u0442\u043a\u0440\u044b\u0442\u044c\u0441\u044f \u043d\u0435\u043c\u0435\u0434\u043b\u0435\u043d\u043d\u043e. \u0410\u043f\u0435\u043b\u043b\u044f\u0446\u0438\u044f \u043f\u0440\u043e\u0442\u0438\u0432 \u0437\u0430\u043a\u0440\u044b\u0442\u0438\u044f \u043d\u0430\u0437\u043d\u0430\u0447\u0435\u043d\u0430 \u043d\u0430 24 \u0434\u0435\u043a\u0430\u0431\u0440\u044f."
+        "nl": "De tarieven voor parkeervergunningen stijgen met 50 procent. Voor vergunninghouders binnen de ringbanen gaat het tarief voor een eerste auto van 4 naar 6 euro per maand. Er is kritiek en een petitie.",
+        "en": "Parking permit rates rise by 50 percent. For permit holders within the ring roads the rate for a first car goes from 4 to 6 euros per month. There is criticism and a petition.",
+        "ru": "Тарифы на парковочные разрешения вырастут на 50 процентов. Для владельцев разрешений внутри кольцевых дорог тариф за первый автомобиль вырастет с 4 до 6 евро в месяц. Есть критика и петиция."
       },
       "langNote": "ui-translated",
-      "url": "https://www.omroeptilburg.nl/regio/tilburg/cafe-t-uilennest-in-tilburg-mag-per-direct-toch-weer-open/",
+      "url": "https://www.omroeptilburg.nl/regio/tilburg/tilburgers-met-een-parkeervergunning-gaan-vanaf-1-januari-meer-betalen/",
       "paywall": false,
       "city": "Tilburg",
-      "area": "Koestraat",
-      "tags": ["horeca", "rechtbank"]
+      "tags": ["parkeren", "vergunning"]
+    },
+    {
+      "id": "omroep-tilburg-2026-12-10-write-for-rights",
+      "sourceId": "omroep-tilburg",
+      "sourceName": "Omroep Tilburg",
+      "category": "omroep",
+      "publishedAt": "2026-12-10T11:00:00+01:00",
+      "title": {
+        "nl": "Één brief kan het verschil maken: Write for Rights strijdt tegen onrecht",
+        "en": "One letter can make the difference: Write for Rights fights injustice",
+        "ru": "Одно письмо может изменить ситуацию: Write for Rights борется с несправедливостью"
+      },
+      "teaser": {
+        "nl": "Op de Internationale Dag van de Mensenrechten schrijven inwoners in Tilburg en Berkel-Enschot brieven voor Amnesty International. Locaties zijn onder meer de LocHal en de bibliotheek in Berkel-Enschot.",
+        "en": "On International Human Rights Day residents in Tilburg and Berkel-Enschot write letters for Amnesty International. Locations include the LocHal and the library in Berkel-Enschot.",
+        "ru": "В Международный день прав человека жители Тилбурга и Беркель-Энсхота пишут письма для Amnesty International. Места включают LocHal и библиотеку в Беркель-Энсхоте."
+      },
+      "langNote": "ui-translated",
+      "url": "https://www.omroeptilburg.nl/regio/tilburg/write-for-rights/",
+      "paywall": false,
+      "city": "Tilburg",
+      "area": "Berkel-Enschot",
+      "tags": ["mensenrechten", "amnesty"]
+    },
+    {
+      "id": "omroep-tilburg-2026-12-10-kledingmaatjes",
+      "sourceId": "omroep-tilburg",
+      "sourceName": "Omroep Tilburg",
+      "category": "omroep",
+      "publishedAt": "2026-12-10T10:00:00+01:00",
+      "title": {
+        "nl": "Tilburgs initiatief Kledingmaatjes wint Young Generation Award",
+        "en": "Tilburg initiative Kledingmaatjes wins Young Generation Award",
+        "ru": "Тилбургская инициатива Kledingmaatjes получает Young Generation Award"
+      },
+      "teaser": {
+        "nl": "Kledingmaatjes, een Tilburgs initiatief voor het doorgeven van kinderkleding, won de Young Generation Award. Inmiddels zijn er 229 gezinnen aangemeld en 168 matches gemaakt.",
+        "en": "Kledingmaatjes, a Tilburg initiative for passing on children's clothing, won the Young Generation Award. So far 229 families have signed up and 168 matches have been made.",
+        "ru": "Kledingmaatjes, тилбургская инициатива по передаче детской одежды, получила Young Generation Award. Уже зарегистрировались 229 семей и сделано 168 совпадений."
+      },
+      "langNote": "ui-translated",
+      "url": "https://www.omroeptilburg.nl/regio/tilburg/tilburgs-initiatief-kledingmaatjes-wint-young-generation-award/",
+      "paywall": false,
+      "city": "Tilburg",
+      "area": "Oud-Noord",
+      "tags": ["duurzaamheid", "kleding"]
     },
     {
       "id": "gemeente-2026-12-09-busabonnement",
@@ -44,132 +89,89 @@
       "title": {
         "nl": "Nieuw busabonnement voor inwoners met een laag inkomen",
         "en": "New bus subscription for residents with a low income",
-        "ru": "\u041d\u043e\u0432\u044b\u0439 \u0430\u0431\u043e\u043d\u0435\u043c\u0435\u043d\u0442 \u043d\u0430 \u0430\u0432\u0442\u043e\u0431\u0443\u0441 \u0434\u043b\u044f \u0436\u0438\u0442\u0435\u043b\u0435\u0439 \u0441 \u043d\u0438\u0437\u043a\u0438\u043c \u0434\u043e\u0445\u043e\u0434\u043e\u043c"
+        "ru": "Новая автобусная подписка для жителей с низким доходом"
       },
       "teaser": {
-        "nl": "Gemeente Tilburg introduceert \u2018Dal Vrij Tilburg\u2019: voor 35 euro per jaar gratis reizen in de daluren met Arriva-bussen in West- en Oost-Brabant voor inwoners met lager inkomen.",
-        "en": "Municipality of Tilburg introduces \u2018Dal Vrij Tilburg\u2019: for 35 euros per year free travel in off-peak hours on Arriva buses in West and East Brabant for lower-income residents.",
-        "ru": "\u041c\u0443\u043d\u0438\u0446\u0438\u043f\u0430\u043b\u0438\u0442\u0435\u0442 \u0422\u0438\u043b\u044c\u0431\u0443\u0440\u0433\u0430 \u0432\u0432\u043e\u0434\u0438\u0442 \u00abDal Vrij Tilburg\u00bb: \u0437\u0430 35 \u0435\u0432\u0440\u043e \u0432 \u0433\u043e\u0434 \u0431\u0435\u0441\u043f\u043b\u0430\u0442\u043d\u044b\u0435 \u043f\u043e\u0435\u0437\u0434\u043a\u0438 \u0432 \u0447\u0430\u0441\u044b \u043f\u0438\u043a \u043d\u0430 \u0430\u0432\u0442\u043e\u0431\u0443\u0441\u0430\u0445 Arriva \u0432 \u0417\u0430\u043f\u0430\u0434\u043d\u043e\u043c \u0438 \u0412\u043e\u0441\u0442\u043e\u0447\u043d\u043e\u043c \u0411\u0440\u0430\u0431\u0430\u043d\u0442\u0435 \u0434\u043b\u044f \u0436\u0438\u0442\u0435\u043b\u0435\u0439 \u0441 \u043d\u0438\u0437\u043a\u0438\u043c \u0434\u043e\u0445\u043e\u0434\u043e\u043c."
+        "nl": "Inwoners met een lager inkomen kunnen voor 35 euro per jaar met 'Dal Vrij Tilburg' in de daluren gratis reizen met de bus in West- en Oost-Brabant. Tilburg is de eerste Brabantse gemeente met deze regeling via OVpay.",
+        "en": "Residents with a lower income can travel free by bus in the off-peak hours in West and East Brabant for 35 euros per year with 'Dal Vrij Tilburg'. Tilburg is the first Brabant municipality with this scheme via OVpay.",
+        "ru": "Жители с низким доходом могут бесплатно ездить на автобусе в непиковые часы в Западном и Восточном Брабанте за 35 евро в год с 'Dal Vrij Tilburg'. Тилбург — первая брабантская община с такой схемой через OVpay."
       },
       "langNote": "ui-translated",
       "url": "https://www.tilburg.nl/nieuws/item/nieuw-busabonnement-voor-inwoners-met-een-laag-inkomen/",
       "paywall": false,
       "city": "Tilburg",
-      "tags": ["vervoer", "sociaal"]
+      "tags": ["openbaar-vervoer", "inkomen"]
     },
     {
-      "id": "omroep-brabant-2026-12-09-fc-tilburg",
-      "sourceId": "omroep-brabant",
-      "sourceName": "Omroep Brabant",
-      "category": "omroep",
-      "publishedAt": "2026-12-09T12:22:00+01:00",
-      "title": {
-        "nl": "FC Tilburg sluit eerste seizoenshelft af als nummer zes",
-        "en": "FC Tilburg ends first half of season in sixth place",
-        "ru": "FC Tilburg \u0437\u0430\u0432\u0435\u0440\u0448\u0430\u0435\u0442 \u043f\u0435\u0440\u0432\u0443\u044e \u043f\u043e\u043b\u043e\u0432\u0438\u043d\u0443 \u0441\u0435\u0437\u043e\u043d\u0430 \u043d\u0430 \u0448\u0435\u0441\u0442\u043e\u043c \u043c\u0435\u0441\u0442\u0435"
-      },
-      "teaser": {
-        "nl": "FC Tilburg heeft na promotie naar de vierde klasse de eerste seizoenshelft afgesloten als nummer zes met 15 punten uit 11 wedstrijden.",
-        "en": "After promotion to the fourth division, FC Tilburg closed the first half of the season in sixth place with 15 points from 11 matches.",
-        "ru": "\u041f\u043e\u0441\u043b\u0435 \u043f\u043e\u0432\u044b\u0448\u0435\u043d\u0438\u044f \u0432 \u0447\u0435\u0442\u0432\u0451\u0440\u0442\u044b\u0439 \u0434\u0438\u0432\u0438\u0437\u0438\u043e\u043d FC Tilburg \u0437\u0430\u0432\u0435\u0440\u0448\u0438\u043b \u043f\u0435\u0440\u0432\u0443\u044e \u043f\u043e\u043b\u043e\u0432\u0438\u043d\u0443 \u0441\u0435\u0437\u043e\u043d\u0430 \u043d\u0430 \u0448\u0435\u0441\u0442\u043e\u043c \u043c\u0435\u0441\u0442\u0435 \u0441 15 \u043e\u0447\u043a\u0430\u043c\u0438 \u0438\u0437 11 \u043c\u0430\u0442\u0447\u0435\u0439."
-      },
-      "langNote": "ui-translated",
-      "url": "https://www.omroepbrabant.nl/nieuws/6038044/fc-tilburg-sluit-eerste-seizoenshelft-af-als-nummer-zes",
-      "paywall": false,
-      "city": "Tilburg",
-      "tags": ["sport", "voetbal"]
-    },
-    {
-      "id": "omroep-brabant-2026-12-09-stroomstoring-tilburg",
-      "sourceId": "omroep-brabant",
-      "sourceName": "Omroep Brabant",
-      "category": "incident",
-      "publishedAt": "2026-12-09T16:30:00+01:00",
-      "title": {
-        "nl": "Stroomstoring in Tilburg door graafwerkzaamheden",
-        "en": "Power outage in Tilburg due to excavation work",
-        "ru": "\u041e\u0442\u043a\u043b\u044e\u0447\u0435\u043d\u0438\u0435 \u044d\u043b\u0435\u043a\u0442\u0440\u0438\u0447\u0435\u0441\u0442\u0432\u0430 \u0432 \u0422\u0438\u043b\u044c\u0431\u0443\u0440\u0433\u0435 \u0438\u0437-\u0437\u0430 \u0437\u0435\u043c\u043b\u044f\u043d\u044b\u0445 \u0440\u0430\u0431\u043e\u0442"
-      },
-      "teaser": {
-        "nl": "Door graafschade zaten bijna 25 adressen in postcodegebied 5032 zonder stroom. De storing is opgelost.",
-        "en": "Due to excavation damage, nearly 25 addresses in postcode area 5032 were without power. The outage has been resolved.",
-        "ru": "\u0418\u0437-\u0437\u0430 \u043f\u043e\u0432\u0440\u0435\u0436\u0434\u0435\u043d\u0438\u044f \u043f\u0440\u0438 \u0440\u0430\u0441\u043a\u043e\u043f\u043a\u0430\u0445 \u043f\u043e\u0447\u0442\u0438 25 \u0430\u0434\u0440\u0435\u0441\u043e\u0432 \u0432 \u043f\u043e\u0447\u0442\u043e\u0432\u043e\u043c \u0438\u043d\u0434\u0435\u043a\u0441\u0435 5032 \u043e\u0441\u0442\u0430\u043b\u0438\u0441\u044c \u0431\u0435\u0437 \u044d\u043b\u0435\u043a\u0442\u0440\u0438\u0447\u0435\u0441\u0442\u0432\u0430. \u0410\u0432\u0430\u0440\u0438\u044f \u0443\u0441\u0442\u0440\u0430\u043d\u0435\u043d\u0430."
-      },
-      "langNote": "ui-translated",
-      "url": "https://www.omroepbrabant.nl/nieuws/6038088/stroomstoring-in-tilburg-door-graafwerkzaamheden",
-      "paywall": false,
-      "city": "Tilburg",
-      "tags": ["storing", "energie"]
-    },
-    {
-      "id": "omroep-brabant-2026-12-09-zorgsamenwerking",
-      "sourceId": "omroep-brabant",
-      "sourceName": "Omroep Brabant",
-      "category": "omroep",
-      "publishedAt": "2026-12-09T09:43:00+01:00",
-      "title": {
-        "nl": "Tilburg krijgt mandaat voor zorgsamenwerking Midden-Brabant",
-        "en": "Tilburg receives mandate for care cooperation in Central Brabant",
-        "ru": "\u0422\u0438\u043b\u044c\u0431\u0443\u0440\u0433 \u043f\u043e\u043b\u0443\u0447\u0430\u0435\u0442 \u043c\u0430\u043d\u0434\u0430\u0442 \u043d\u0430 \u0441\u043e\u0442\u0440\u0443\u0434\u043d\u0438\u0447\u0435\u0441\u0442\u0432\u043e \u0432 \u043e\u0431\u043b\u0430\u0441\u0442\u0438 \u0443\u0445\u043e\u0434\u0430 \u0432 \u0426\u0435\u043d\u0442\u0440\u0430\u043b\u044c\u043d\u043e\u043c \u0411\u0440\u0430\u0431\u0430\u043d\u0442\u0435"
-      },
-      "teaser": {
-        "nl": "Gemeente Waalwijk geeft Tilburg mandaat voor uitvoering van het Aanvullend Zorg- en Welzijnsakkoord in Midden-Brabant voor 2027-2029.",
-        "en": "Municipality of Waalwijk grants Tilburg a mandate to implement the Additional Care and Welfare Agreement in Central Brabant for 2027-2029.",
-        "ru": "\u041c\u0443\u043d\u0438\u0446\u0438\u043f\u0430\u043b\u0438\u0442\u0435\u0442 Waalwijk \u0434\u0430\u0451\u0442 \u0422\u0438\u043b\u044c\u0431\u0443\u0440\u0433\u0443 \u043c\u0430\u043d\u0434\u0430\u0442 \u043d\u0430 \u0440\u0435\u0430\u043b\u0438\u0437\u0430\u0446\u0438\u044e \u0414\u043e\u043f\u043e\u043b\u043d\u0438\u0442\u0435\u043b\u044c\u043d\u043e\u0433\u043e \u0441\u043e\u0433\u043b\u0430\u0448\u0435\u043d\u0438\u044f \u043f\u043e \u0443\u0445\u043e\u0434\u0443 \u0438 \u0431\u043b\u0430\u0433\u043e\u043f\u043e\u043b\u0443\u0447\u0438\u044e \u0432 \u0426\u0435\u043d\u0442\u0440\u0430\u043b\u044c\u043d\u043e\u043c \u0411\u0440\u0430\u0431\u0430\u043d\u0442\u0435 \u043d\u0430 2027-2029 \u0433\u043e\u0434\u044b."
-      },
-      "langNote": "ui-translated",
-      "url": "https://www.omroepbrabant.nl/nieuws/6037972/tilburg-krijgt-mandaat-voor-zorgsamenwerking-midden-brabant",
-      "paywall": false,
-      "city": "Regio",
-      "tags": ["zorg", "samenwerking"]
-    },
-    {
-      "id": "omroep-tilburg-2026-12-08-isolatiesubsidie",
-      "sourceId": "omroep-tilburg",
-      "sourceName": "Omroep Tilburg",
-      "category": "omroep",
-      "publishedAt": "2026-12-08T17:00:00+01:00",
-      "title": {
-        "nl": "Meer Tilburgers krijgen recht op isolatiesubsidie: budget voor nog 6.000 woningen",
-        "en": "More Tilburgers eligible for insulation subsidy: budget for another 6,000 homes",
-        "ru": "\u0411\u043e\u043b\u044c\u0448\u0435 \u0436\u0438\u0442\u0435\u043b\u0435\u0439 \u0422\u0438\u043b\u044c\u0431\u0443\u0440\u0433\u0430 \u0438\u043c\u0435\u044e\u0442 \u043f\u0440\u0430\u0432\u043e \u043d\u0430 \u0441\u0443\u0431\u0441\u0438\u0434\u0438\u044e \u043d\u0430 \u0443\u0442\u0435\u043f\u043b\u0435\u043d\u0438\u0435: \u0431\u044e\u0434\u0436\u0435\u0442 \u0435\u0449\u0451 \u043d\u0430 6000 \u0436\u0438\u043b\u044c\u044f"
-      },
-      "teaser": {
-        "nl": "Gemeente verruimt voorwaarden isolatiesubsidie: hogere WOZ-grens, hoger maximumbedrag en ook voor doe-het-zelvers. Budget voor circa 6.000 woningen.",
-        "en": "Municipality relaxes insulation subsidy conditions: higher WOZ limit, higher maximum amount and also for DIY. Budget for around 6,000 homes.",
-        "ru": "\u041c\u0443\u043d\u0438\u0446\u0438\u043f\u0430\u043b\u0438\u0442\u0435\u0442 \u0441\u043c\u044f\u0433\u0447\u0430\u0435\u0442 \u0443\u0441\u043b\u043e\u0432\u0438\u044f \u0441\u0443\u0431\u0441\u0438\u0434\u0438\u0438 \u043d\u0430 \u0443\u0442\u0435\u043f\u043b\u0435\u043d\u0438\u0435: \u0431\u043e\u043b\u0435\u0435 \u0432\u044b\u0441\u043e\u043a\u0438\u0439 \u043f\u043e\u0440\u043e\u0433 WOZ, \u0431\u043e\u043b\u044c\u0448\u0430\u044f \u043c\u0430\u043a\u0441\u0438\u043c\u0430\u043b\u044c\u043d\u0430\u044f \u0441\u0443\u043c\u043c\u0430 \u0438 \u0442\u0430\u043a\u0436\u0435 \u0434\u043b\u044f DIY. \u0411\u044e\u0434\u0436\u0435\u0442 \u043f\u0440\u0438\u043c\u0435\u0440\u043d\u043e \u043d\u0430 6000 \u0436\u0438\u043b\u044c\u044f."
-      },
-      "langNote": "ui-translated",
-      "url": "https://www.omroeptilburg.nl/regio/tilburg/meer-tilburgers-krijgen-recht-op-isolatiesubsidie-budget-voor-nog-6-000-woningen/",
-      "paywall": false,
-      "city": "Tilburg",
-      "tags": ["energie", "subsidie"]
-    },
-    {
-      "id": "omroep-tilburg-2026-12-08-pizzeria-overval",
+      "id": "omroep-tilburg-2026-12-09-uilennest",
       "sourceId": "omroep-tilburg",
       "sourceName": "Omroep Tilburg",
       "category": "incident",
-      "publishedAt": "2026-12-08T13:35:00+01:00",
+      "publishedAt": "2026-12-09T15:00:00+01:00",
+      "title": {
+        "nl": "Café ’t Uilennest in Tilburg mag per direct toch weer open",
+        "en": "Café ’t Uilennest in Tilburg may reopen immediately after all",
+        "ru": "Кафе ’t Uilennest в Тилбурге всё же может снова открыться немедленно"
+      },
+      "teaser": {
+        "nl": "Café ‘t Uilennest aan de Koestraat mag per direct weer open. Het hoger beroep tegen de sluiting dient op 24 december. Eerder trok de burgemeester de vergunningen in wegens bijeenkomsten van de verboden motorclub Satudarah.",
+        "en": "Café ‘t Uilennest on Koestraat may reopen immediately. The appeal against the closure is on 24 December. Earlier the mayor withdrew the permits because of meetings of the banned motorcycle club Satudarah.",
+        "ru": "Кафе ‘t Uilennest на Koestraat может немедленно снова открыться. Апелляция против закрытия назначена на 24 декабря. Ранее мэр отозвал разрешения из-за встреч запрещённого мотоклуба Satudarah."
+      },
+      "langNote": "ui-translated",
+      "url": "https://www.omroeptilburg.nl/regio/tilburg/cafe-t-uilennest-in-tilburg-mag-per-direct-toch-weer-open/",
+      "paywall": false,
+      "city": "Tilburg",
+      "area": "Koestraat",
+      "tags": ["horeca", "vergunning"]
+    },
+    {
+      "id": "omroep-tilburg-2026-12-09-kerst",
+      "sourceId": "omroep-tilburg",
+      "sourceName": "Omroep Tilburg",
+      "category": "cultuur",
+      "publishedAt": "2026-12-09T13:00:00+01:00",
+      "title": {
+        "nl": "Kerst vieren in en rondom Tilburg: van wintermarkten tot lichtshows en kerstconcerten",
+        "en": "Celebrating Christmas in and around Tilburg: from winter markets to light shows and Christmas concerts",
+        "ru": "Празднование Рождества в Тилбурге и окрестностях: от зимних рынков до световых шоу и рождественских концертов"
+      },
+      "teaser": {
+        "nl": "Van 11 tot 13 december is er een kerstmarkt op het Ketelhavenplein in de Reeshof. Ook schaatsbanen, lichtshows en de Fakkels voor Vrede op 24 december staan op het programma.",
+        "en": "From 11 to 13 December there is a Christmas market on Ketelhavenplein in the Reeshof. Ice rinks, light shows and the Torches for Peace on 24 December are also on the programme.",
+        "ru": "С 11 по 13 декабря на Ketelhavenplein в Reeshoof будет рождественский рынок. Также в программе катки, световые шоу и Факелы за мир 24 декабря."
+      },
+      "langNote": "ui-translated",
+      "url": "https://www.omroeptilburg.nl/regio/kerst-in-tilburg/",
+      "paywall": false,
+      "city": "Tilburg",
+      "tags": ["kerst", "evenement"]
+    },
+    {
+      "id": "omroep-tilburg-2026-12-08-pizzeria",
+      "sourceId": "omroep-tilburg",
+      "sourceName": "Omroep Tilburg",
+      "category": "incident",
+      "publishedAt": "2026-12-08T22:15:00+01:00",
       "title": {
         "nl": "Pizzeria aan Wagnerplein overvallen door jongeman met hamer",
         "en": "Pizzeria on Wagnerplein robbed by young man with hammer",
-        "ru": "\u041f\u0438\u0446\u0446\u0435\u0440\u0438\u044f \u043d\u0430 Wagnerplein \u043e\u0433\u0440\u0430\u0431\u043b\u0435\u043d\u0430 \u043c\u043e\u043b\u043e\u0434\u044b\u043c \u0447\u0435\u043b\u043e\u0432\u0435\u043a\u043e\u043c \u0441 \u043c\u043e\u043b\u043e\u0442\u043a\u043e\u043c"
+        "ru": "Пиццерия на Wagnerplein ограблена молодым человеком с молотком"
       },
       "teaser": {
-        "nl": "Een pizzeria aan het Wagnerplein is maandagavond overvallen. De dader bedreigde personeel met een hamer en is nog niet gevonden.",
-        "en": "A pizzeria on Wagnerplein was robbed Monday evening. The perpetrator threatened staff with a hammer and has not yet been found.",
-        "ru": "\u041f\u0438\u0446\u0446\u0435\u0440\u0438\u044f \u043d\u0430 Wagnerplein \u0431\u044b\u043b\u0430 \u043e\u0433\u0440\u0430\u0431\u043b\u0435\u043d\u0430 \u0432 \u043f\u043e\u043d\u0435\u0434\u0435\u043b\u044c\u043d\u0438\u043a \u0432\u0435\u0447\u0435\u0440\u043e\u043c. \u041f\u0440\u0435\u0441\u0442\u0443\u043f\u043d\u0438\u043a \u0443\u0433\u0440\u043e\u0436\u0430\u043b \u043f\u0435\u0440\u0441\u043e\u043d\u0430\u043b\u0443 \u043c\u043e\u043b\u043e\u0442\u043a\u043e\u043c \u0438 \u043f\u043e\u043a\u0430 \u043d\u0435 \u043d\u0430\u0439\u0434\u0435\u043d."
+        "nl": "Een pizzeria aan het Wagnerplein is maandagavond overvallen. De dader bedreigde personeel met een hamer en is nog niet gevonden. De politie zoekt tips.",
+        "en": "A pizzeria on Wagnerplein was robbed on Monday evening. The perpetrator threatened staff with a hammer and has not yet been found. The police are seeking tips.",
+        "ru": "Пиццерия на Wagnerplein была ограблена в понедельник вечером. Преступник угрожал персоналу молотком и пока не найден. Полиция просит информацию."
       },
       "langNote": "ui-translated",
       "url": "https://www.omroeptilburg.nl/regio/tilburg/pizzeria-aan-wagnerplein-overvallen-door-jongeman-met-hamer/",
       "paywall": false,
       "city": "Tilburg",
       "area": "Wagnerplein",
-      "tags": ["politie", "overval"]
+      "tags": ["overval", "politie"]
     },
     {
-      "id": "gemeente-2026-12-04-evenementenkalender-2027",
+      "id": "gemeente-2026-12-04-evenementenkalender",
       "sourceId": "gemeente",
       "sourceName": "Gemeente Tilburg",
       "category": "gemeente",
@@ -177,18 +179,18 @@
       "title": {
         "nl": "Evenementenkalender 2027 vastgesteld",
         "en": "Events calendar 2027 established",
-        "ru": "\u041a\u0430\u043b\u0435\u043d\u0434\u0430\u0440\u044c \u0441\u043e\u0431\u044b\u0442\u0438\u0439 2027 \u0443\u0442\u0432\u0435\u0440\u0436\u0434\u0451\u043d"
+        "ru": "Календарь мероприятий 2027 утверждён"
       },
       "teaser": {
-        "nl": "Het college heeft de evenementenkalender voor 2027 vastgesteld met 161 evenementen in Tilburg en de dorpen.",
-        "en": "The executive board has established the events calendar for 2027 with 161 events in Tilburg and the villages.",
-        "ru": "\u041a\u043e\u043b\u043b\u0435\u0433\u0438\u044f \u0443\u0442\u0432\u0435\u0440\u0434\u0438\u043b\u0430 \u043a\u0430\u043b\u0435\u043d\u0434\u0430\u0440\u044c \u0441\u043e\u0431\u044b\u0442\u0438\u0439 \u043d\u0430 2027 \u0433\u043e\u0434 \u0441 161 \u0441\u043e\u0431\u044b\u0442\u0438\u0435\u043c \u0432 \u0422\u0438\u043b\u044c\u0431\u0443\u0440\u0433\u0435 \u0438 \u0434\u0435\u0440\u0435\u0432\u043d\u044f\u0445."
+        "nl": "Het college heeft de evenementenkalender voor 2027 vastgesteld met 161 evenementen in Tilburg en de dorpen. Voor 21 evenementen is de locatie nog onzeker door werkzaamheden.",
+        "en": "The executive board has established the events calendar for 2027 with 161 events in Tilburg and the villages. For 21 events the location is still uncertain due to works.",
+        "ru": "Коллегия утвердила календарь мероприятий на 2027 год с 161 мероприятием в Тилбурге и деревнях. Для 21 мероприятия место ещё не определено из-за работ."
       },
       "langNote": "ui-translated",
       "url": "https://www.tilburg.nl/nieuws/item/evenementenkalender-2027-vastgesteld/",
       "paywall": false,
       "city": "Tilburg",
-      "tags": ["evenementen", "beleid"]
+      "tags": ["evenementen", "kalender"]
     }
   ]
 }
