@@ -1,0 +1,150 @@
+{
+  "schema": "tilburg.news.v1",
+  "deliveryId": "04ebd978-83ef-4fbe-a565-390f6f30db9f",
+  "generatedAt": "2026-12-11T19:10:34+01:00",
+  "timezone": "Europe/Amsterdam",
+  "source": "Grok verified permalinks 19:10 Amsterdam",
+  "headline": {
+    "nl": "Politie pakt nepbankmedewerker op en vindt 600 cobra’s in Tilburg",
+    "en": "Police arrest fake bank employee and find 600 cobras in Tilburg",
+    "ru": "Полиция задержала фальшивого банковского сотрудника и нашла 600 кобр в Тилбурге"
+  },
+  "headlineLangNote": "ui-translated",
+  "itemCount": 6,
+  "items": [
+    {
+      "id": "omroep-tilburg-2026-12-11-bankhelpdeskfraude",
+      "sourceId": "omroep-tilburg",
+      "sourceName": "Omroep Tilburg",
+      "category": "incident",
+      "publishedAt": "2026-12-11T12:00:00+01:00",
+      "title": {
+        "nl": "Tilburgers op heterdaad betrapt bij bankhelpdeskfraude",
+        "en": "Tilburg residents caught red-handed in bank helpdesk fraud",
+        "ru": "Жители Тилбурга пойманы с поличным при мошенничестве с банковской помощью"
+      },
+      "teaser": {
+        "nl": "Een 35-jarige man en 44-jarige vrouw uit Tilburg zijn aangehouden op verdenking van bankhelpdeskfraude aan de Veenendaalstraat. Politie nam goederen in beslag.",
+        "en": "A 35-year-old man and 44-year-old woman from Tilburg were arrested on suspicion of bank helpdesk fraud on Veenendaalstraat. Police seized goods.",
+        "ru": "35-летний мужчина и 44-летняя женщина из Тилбурга были арестованы по подозрению в мошенничестве с банковской помощью на улице Veenendaalstraat. Полиция изъяла товары."
+      },
+      "langNote": "ui-translated",
+      "url": "https://www.omroeptilburg.nl/regio/tilburg/tilburgers-op-heterdaad-betrapt-bij-bankhelpdeskfraude/",
+      "paywall": false,
+      "city": "Tilburg",
+      "area": "Veenendaalstraat",
+      "tags": ["politie", "fraude"]
+    },
+    {
+      "id": "omroep-tilburg-2026-12-11-cobras",
+      "sourceId": "omroep-tilburg",
+      "sourceName": "Omroep Tilburg",
+      "category": "incident",
+      "publishedAt": "2026-12-11T10:00:00+01:00",
+      "title": {
+        "nl": "Zeshonderd cobra’s gevonden in Tilburgse garagebox",
+        "en": "Six hundred cobras found in Tilburg garage box",
+        "ru": "Шестьсот кобр найдены в гаражном боксе в Тилбурге"
+      },
+      "teaser": {
+        "nl": "De politie heeft woensdag 600 cobra’s gevonden in een auto in een garagebox aan de Bellinistraat. Het vuurwerk is afgevoerd; nog geen aanhoudingen.",
+        "en": "Police found 600 cobras on Wednesday in a car in a garage box on Bellinistraat. The fireworks were removed; no arrests yet.",
+        "ru": "Полиция в среду нашла 600 кобр в автомобиле в гаражном боксе на Bellinistraat. Фейерверки вывезены; арестов пока нет."
+      },
+      "langNote": "ui-translated",
+      "url": "https://www.omroeptilburg.nl/regio/tilburg/zeshonderd-cobras-gevonden-in-tilburgse-garagebox/",
+      "paywall": false,
+      "city": "Tilburg",
+      "area": "Bellinistraat",
+      "tags": ["politie", "vuurwerk"]
+    },
+    {
+      "id": "omroep-tilburg-2026-12-10-parkeervergunning",
+      "sourceId": "omroep-tilburg",
+      "sourceName": "Omroep Tilburg",
+      "category": "omroep",
+      "publishedAt": "2026-12-10T12:00:00+01:00",
+      "title": {
+        "nl": "Tilburgers met een parkeervergunning gaan vanaf 1 januari meer betalen",
+        "en": "Tilburg residents with parking permits will pay more from 1 January",
+        "ru": "Жители Тилбурга с парковочными разрешениями будут платить больше с 1 января"
+      },
+      "teaser": {
+        "nl": "De tarieven voor parkeervergunningen stijgen met 50 procent. Voor een eerste auto binnen de ringbanen gaat het van 4 naar 6 euro per maand. Er is kritiek en een petitie.",
+        "en": "Parking permit rates rise by 50 percent. For a first car inside the ring roads it goes from 4 to 6 euros per month. There is criticism and a petition.",
+        "ru": "Тарифы на парковочные разрешения вырастут на 50 процентов. Для первого автомобиля внутри кольцевых дорог — с 4 до 6 евро в месяц. Есть критика и петиция."
+      },
+      "langNote": "ui-translated",
+      "url": "https://www.omroeptilburg.nl/regio/tilburg/tilburgers-met-een-parkeervergunning-gaan-vanaf-1-januari-meer-betalen/",
+      "paywall": false,
+      "city": "Tilburg",
+      "tags": ["parkeren", "gemeente"]
+    },
+    {
+      "id": "gemeente-2026-12-09-busabonnement",
+      "sourceId": "gemeente",
+      "sourceName": "Gemeente Tilburg",
+      "category": "gemeente",
+      "publishedAt": "2026-12-09T00:00:00+01:00",
+      "title": {
+        "nl": "Nieuw busabonnement voor inwoners met een laag inkomen",
+        "en": "New bus subscription for residents with a low income",
+        "ru": "Новый автобусный абонемент для жителей с низким доходом"
+      },
+      "teaser": {
+        "nl": "De gemeente biedt 'Dal Vrij Tilburg' aan: voor 35 euro per jaar gratis reizen in de daluren met Arriva-bussen in West- en Oost-Brabant. Eerste Brabantse gemeente met deze regeling.",
+        "en": "The municipality offers 'Dal Vrij Tilburg': for 35 euros per year free travel in off-peak hours with Arriva buses in West and East Brabant. First Brabant municipality with this scheme.",
+        "ru": "Муниципалитет предлагает 'Dal Vrij Tilburg': за 35 евро в год бесплатные поездки в часы пик с автобусами Arriva в Западном и Восточном Брабанте. Первая община Брабанта с такой схемой."
+      },
+      "langNote": "ui-translated",
+      "url": "https://www.tilburg.nl/nieuws/item/nieuw-busabonnement-voor-inwoners-met-een-laag-inkomen/",
+      "paywall": false,
+      "city": "Tilburg",
+      "tags": ["vervoer", "inkomen"]
+    },
+    {
+      "id": "omroep-tilburg-2026-12-09-kerst",
+      "sourceId": "omroep-tilburg",
+      "sourceName": "Omroep Tilburg",
+      "category": "cultuur",
+      "publishedAt": "2026-12-09T13:00:00+01:00",
+      "title": {
+        "nl": "Kerst vieren in en rondom Tilburg: van wintermarkten tot lichtshows en kerstconcerten",
+        "en": "Celebrating Christmas in and around Tilburg: from winter markets to light shows and Christmas concerts",
+        "ru": "Празднование Рождества в Тилбурге и окрестностях: от зимних рынков до световых шоу и рождественских концертов"
+      },
+      "teaser": {
+        "nl": "Kerstmarkten in Reeshof, Piushaven en Oisterwijk, schaatsbanen, lichtshows en concerten. Fakkels voor Vrede op 24 december in de binnenstad.",
+        "en": "Christmas markets in Reeshof, Piushaven and Oisterwijk, ice rinks, light shows and concerts. Torches for Peace on 24 December in the city centre.",
+        "ru": "Рождественские рынки в Reeshof, Piushaven и Oisterwijk, катки, световые шоу и концерты. Факелы за мир 24 декабря в центре города."
+      },
+      "langNote": "ui-translated",
+      "url": "https://www.omroeptilburg.nl/regio/kerst-in-tilburg/",
+      "paywall": false,
+      "city": "Regio",
+      "tags": ["kerst", "cultuur"]
+    },
+    {
+      "id": "gemeente-2026-12-04-evenementenkalender",
+      "sourceId": "gemeente",
+      "sourceName": "Gemeente Tilburg",
+      "category": "gemeente",
+      "publishedAt": "2026-12-04T00:00:00+01:00",
+      "title": {
+        "nl": "Evenementenkalender 2027 vastgesteld",
+        "en": "Events calendar 2027 established",
+        "ru": "Календарь мероприятий 2027 утверждён"
+      },
+      "teaser": {
+        "nl": "Het college heeft de evenementenkalender voor 2027 vastgesteld met 161 evenementen in Tilburg en de dorpen. Voor 21 is de locatie nog onzeker vanwege werkzaamheden.",
+        "en": "The board has established the 2027 events calendar with 161 events in Tilburg and the villages. For 21 the location is still uncertain due to works.",
+        "ru": "Коллегия утвердила календарь мероприятий на 2027 год с 161 мероприятием в Тилбурге и деревнях. Для 21 локация пока неопределённа из-за работ."
+      },
+      "langNote": "ui-translated",
+      "url": "https://www.tilburg.nl/nieuws/item/evenementenkalender-2027-vastgesteld/",
+      "paywall": false,
+      "city": "Tilburg",
+      "tags": ["evenementen"]
+    }
+  ]
+}
