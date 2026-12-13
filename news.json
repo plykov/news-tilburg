@@ -1,144 +1,145 @@
 {
   "schema": "tilburg.news.v1",
-  "deliveryId": "75386158-3ec8-4cc1-8f1c-4dd4f5a4ab5b",
-  "generatedAt": "2026-12-12T19:20:00+01:00",
+  "deliveryId": "b657e807-ad01-4b6d-8874-a01715ef922b",
+  "generatedAt": "2026-12-13T19:09:25+01:00",
   "timezone": "Europe/Amsterdam",
-  "source": "Grok verified permalinks 19:20 Amsterdam",
+  "source": "Grok verified permalinks 19:09 Amsterdam",
   "headline": {
-    "nl": "Webformulieren gemeente offline door Microsoft-lek; 600 cobra’s in Tilburgse garagebox",
-    "en": "Municipal web forms offline due to Microsoft vulnerability; 600 cobras found in Tilburg garage",
-    "ru": "Веб-формы муниципалитета отключены из-за уязвимости Microsoft; в Тилбурге найдено 600 кобр"
+    "nl": "Nieuwe busdienstregeling van start, digitale diensten offline tot 15 december en opstootje op Piusplein",
+    "en": "New bus schedule starts, digital services offline until 15 December and disturbance on Piusplein",
+    "ru": "Новое расписание автобусов стартует, цифровые услуги офлайн до 15 декабря и инцидент на Piusplein"
   },
   "headlineLangNote": "ui-translated",
-  "itemCount": 9,
+  "itemCount": 10,
   "items": [
     {
-      "id": "omroep-brabant-2026-12-12-webformulieren-offline",
+      "id": "omroep-brabant-2026-12-13-willem-ii-0-0",
       "sourceId": "omroep-brabant",
       "sourceName": "Omroep Brabant",
       "category": "omroep",
-      "publishedAt": "2026-12-12T14:04:00+01:00",
+      "publishedAt": "2026-12-13T16:24:00+01:00",
       "title": {
-        "nl": "Gemeente Tilburg haalt webformulieren offline door kwetsbaarheid Microsoft",
-        "en": "Municipality of Tilburg takes web forms offline due to Microsoft vulnerability",
-        "ru": "Муниципалитет Тилбурга отключает веб-формы из-за уязвимости Microsoft"
+        "nl": "Willem II speelt gelijk en laat kans liggen om van laatste plek af te komen",
+        "en": "Willem II draws and misses chance to leave last place",
+        "ru": "Willem II сыграл вничью и упустил шанс покинуть последнее место"
       },
       "teaser": {
-        "nl": "Tilburgers kunnen dit weekend geen afspraken maken of aanvragen doen via de gemeentewebsite door een kwetsbaarheid bij Microsoft. De gemeente heeft de webformulieren uit voorzorg offline gehaald. Er lijken geen persoonsgegevens gestolen te zijn.",
-        "en": "Tilburg residents cannot make appointments or submit requests via the municipal website this weekend due to a Microsoft vulnerability. The municipality has taken the web forms offline as a precaution. No personal data appears to have been stolen.",
-        "ru": "Жители Тилбурга не могут записываться или подавать заявки через сайт муниципалитета в эти выходные из-за уязвимости Microsoft. Муниципалитет отключил веб-формы в качестве меры предосторожности. Персональные данные, похоже, не украдены."
+        "nl": "Willem II is er niet in geslaagd om de laatste plaats in de Eredivisie te verlaten. De Tilburgers kwamen zondagmiddag in een sfeervol Koning Willem II Stadion niet verder dan een 0-0 gelijkspel tegen nummer 17 ADO Den Haag.",
+        "en": "Willem II failed to leave last place in the Eredivisie. The Tilburgers managed only a 0-0 draw against 17th-placed ADO Den Haag on Sunday afternoon in a lively Koning Willem II Stadium.",
+        "ru": "Willem II не удалось покинуть последнее место в Эредивизи. Тильбургцы в воскресенье днём на оживлённом стадионе Koning Willem II не пошли дальше ничьей 0-0 с ADO Den Haag."
       },
       "langNote": "ui-translated",
-      "url": "https://www.omroepbrabant.nl/nieuws/6038569/gemeente-tilburg-haalt-webformulieren-offline-door-kwetsbaarheid-microsoft",
+      "url": "https://www.omroepbrabant.nl/nieuws/6038628/willem-ii-speelt-gelijk-en-laat-kans-liggen-om-van-laatste-plek-af-te-komen",
       "paywall": false,
       "city": "Tilburg",
-      "tags": ["gemeente", "cyber"]
+      "area": "Koning Willem II Stadion",
+      "tags": ["sport", "voetbal"]
     },
     {
-      "id": "omroep-tilburg-2026-12-11-bankhelpdeskfraude",
-      "sourceId": "omroep-tilburg",
-      "sourceName": "Omroep Tilburg",
+      "id": "omroep-brabant-2026-12-13-opstootje-piusplein",
+      "sourceId": "omroep-brabant",
+      "sourceName": "Omroep Brabant",
       "category": "incident",
-      "publishedAt": "2026-12-11T16:00:00+01:00",
+      "publishedAt": "2026-12-13T12:45:00+01:00",
       "title": {
-        "nl": "Tilburgers op heterdaad betrapt bij bankhelpdeskfraude",
-        "en": "Tilburg residents caught red-handed in bank helpdesk fraud",
-        "ru": "Жители Тилбурга пойманы с поличным при мошенничестве с банковской службой поддержки"
+        "nl": "Opstootje in Tilburg: man (32) opgepakt, ook 4 minderjarigen aangehouden",
+        "en": "Disturbance in Tilburg: man (32) arrested, 4 minors also detained",
+        "ru": "Инцидент в Тильбурге: арестован мужчина (32), также задержаны 4 несовершеннолетних"
       },
       "teaser": {
-        "nl": "Een 35-jarige man en 44-jarige vrouw uit Tilburg zijn aangehouden op verdenking van bankhelpdeskfraude. De politie nam goederen in beslag die mogelijk van diefstal afkomstig zijn.",
-        "en": "A 35-year-old man and a 44-year-old woman from Tilburg have been arrested on suspicion of bank helpdesk fraud. Police seized goods that may have been stolen.",
-        "ru": "35-летний мужчина и 44-летняя женщина из Тилбурга арестованы по подозрению в мошенничестве с банковской службой поддержки. Полиция изъяла товары, которые могут быть украдены."
+        "nl": "Bij een opstootje in het centrum van Tilburg is zaterdagavond rond negen uur een man van 32 aangehouden voor bedreiging. Dat gebeurde op het Piusplein. Even eerder werden daar bij een fastfoodrestaurant vier minderjarigen aangehouden.",
+        "en": "During a disturbance in central Tilburg on Saturday evening around nine o'clock a 32-year-old man was arrested for threats. It happened on Piusplein. Earlier four minors were detained at a fast-food restaurant there.",
+        "ru": "Во время инцидента в центре Тильбурга в субботу вечером около девяти часов арестован 32-летний мужчина за угрозы. Это произошло на Piusplein. Ранее там у фастфуда задержали четырёх несовершеннолетних."
       },
       "langNote": "ui-translated",
-      "url": "https://www.omroeptilburg.nl/regio/tilburg/tilburgers-op-heterdaad-betrapt-bij-bankhelpdeskfraude/",
+      "url": "https://www.omroepbrabant.nl/nieuws/6038625/opstootje-in-tilburg-man-32-opgepakt-ook-4-minderjarigen-aangehouden",
       "paywall": false,
       "city": "Tilburg",
-      "area": "Veenendaalstraat",
-      "tags": ["politie", "fraude"]
+      "area": "Piusplein",
+      "tags": ["politie", "overlast"]
     },
     {
-      "id": "omroep-tilburg-2026-12-11-cobras-garagebox",
-      "sourceId": "omroep-tilburg",
-      "sourceName": "Omroep Tilburg",
-      "category": "incident",
-      "publishedAt": "2026-12-11T12:00:00+01:00",
+      "id": "gemeente-2026-12-12-digitale-diensten-offline",
+      "sourceId": "gemeente",
+      "sourceName": "Gemeente Tilburg",
+      "category": "gemeente",
+      "publishedAt": "2026-12-12T00:00:00+01:00",
       "title": {
-        "nl": "Zeshonderd cobra’s gevonden in Tilburgse garagebox",
-        "en": "Six hundred cobras found in Tilburg garage box",
-        "ru": "В гараже в Тилбурге найдено шестьсот кобр"
+        "nl": "Digitale diensten offline",
+        "en": "Digital services offline",
+        "ru": "Цифровые услуги офлайн"
       },
       "teaser": {
-        "nl": "De politie heeft woensdag zeshonderd cobra's gevonden in een garagebox aan de Bellinistraat in Tilburg tijdens een controle. Het vuurwerk is in beslag genomen.",
-        "en": "Police found six hundred cobras in a garage box on Bellinistraat in Tilburg on Wednesday during a check. The fireworks have been seized.",
-        "ru": "Полиция в среду нашла шестьсот кобр в гараже на улице Беллинистраат в Тилбурге во время проверки. Фейерверки изъяты."
+        "nl": "Update 13 december: Na een incident op 11 december hebben we een deel van onze digitale dienstverlening uit voorzorg offline gehaald. Dit heeft zeker tot en met dinsdag 15 december gevolgen voor een groot deel van onze dienstverlening.",
+        "en": "Update 13 December: After an incident on 11 December we took part of our digital services offline as a precaution. This affects a large part of our services at least until Tuesday 15 December.",
+        "ru": "Обновление 13 декабря: После инцидента 11 декабря мы временно отключили часть цифровых услуг. Это влияет на большую часть сервисов как минимум до вторника 15 декабря."
       },
       "langNote": "ui-translated",
-      "url": "https://www.omroeptilburg.nl/regio/tilburg/zeshonderd-cobras-gevonden-in-tilburgse-garagebox/",
+      "url": "https://www.tilburg.nl/nieuws/item/digitale-diensten-offline/",
       "paywall": false,
       "city": "Tilburg",
-      "area": "Bellinistraat",
-      "tags": ["politie", "vuurwerk"]
+      "tags": ["dienstverlening", "ict"]
     },
     {
       "id": "gemeente-2026-12-11-stadsforum-schade",
       "sourceId": "gemeente",
       "sourceName": "Gemeente Tilburg",
       "category": "gemeente",
-      "publishedAt": "2026-12-11T12:00:00+01:00",
+      "publishedAt": "2026-12-11T00:00:00+01:00",
       "title": {
         "nl": "Vervolgstap in aanpak schade rijbaan Stadsforum",
         "en": "Next step in addressing road damage at Stadsforum",
-        "ru": "Следующий шаг в устранении повреждений дорожного полотна на Стадсфоруме"
+        "ru": "Следующий шаг в устранении повреждений проезжей части Stadsforum"
       },
       "teaser": {
-        "nl": "Kort na de ingebruikname ontstond schade aan de rijbaan van het Stadsforum. Uit onderzoek blijkt dat de huidige constructie onvoldoende sterk is. Er worden nu nieuwe constructies onderzocht.",
-        "en": "Shortly after commissioning, damage occurred to the roadway of the Stadsforum. Research shows that the current construction is insufficiently strong. New constructions are now being investigated.",
-        "ru": "Вскоре после ввода в эксплуатацию на проезжей части Стадсфорума появились повреждения. Исследование показало, что текущая конструкция недостаточно прочна. Сейчас изучаются новые конструкции."
+        "nl": "Kort na de ingebruikname ontstond schade aan de rijbaan van het Stadsforum. Uit onderzoek blijkt dat de huidige constructie onvoldoende sterk is, ondanks dat de berekeningen anders lieten zien. Er worden nu nieuwe constructies onderzocht.",
+        "en": "Shortly after commissioning damage appeared on the roadway of the Stadsforum. Research shows the current construction is insufficiently strong, despite calculations indicating otherwise. New constructions are now being investigated.",
+        "ru": "Вскоре после ввода в эксплуатацию появились повреждения на проезжей части Stadsforum. Исследование показало, что текущая конструкция недостаточно прочна. Сейчас изучаются новые варианты."
       },
       "langNote": "ui-translated",
       "url": "https://www.tilburg.nl/nieuws/item/vervolgstap-in-aanpak-schade-rijbaan-stadsforum/",
       "paywall": false,
       "city": "Tilburg",
+      "area": "Stadsforum",
       "tags": ["infrastructuur"]
     },
     {
-      "id": "gemeente-2026-12-11-bus-dienstregeling",
+      "id": "gemeente-2026-12-11-nieuwe-dienstregeling-bussen",
       "sourceId": "gemeente",
       "sourceName": "Gemeente Tilburg",
       "category": "gemeente",
-      "publishedAt": "2026-12-11T12:00:00+01:00",
+      "publishedAt": "2026-12-11T00:00:00+01:00",
       "title": {
         "nl": "Nieuwe dienstregeling bussen vanaf 13 december",
         "en": "New bus timetable from 13 December",
         "ru": "Новое расписание автобусов с 13 декабря"
       },
       "teaser": {
-        "nl": "Op zondag 13 december gaat een nieuwe dienstregeling van start. Bussen rijden vaker, tot later en naar meer gebieden. Alle nieuwe bussen zijn elektrisch.",
-        "en": "A new timetable starts on Sunday 13 December. Buses run more frequently, later and to more areas. All new buses are electric.",
-        "ru": "Новое расписание начинается в воскресенье 13 декабря. Автобусы ходят чаще, позже и в больше районов. Все новые автобусы электрические."
+        "nl": "Om Tilburg ook in de toekomst goed bereikbaar te houden, wordt het busvervoer vernieuwd. Op zondag 13 december gaat een nieuwe dienstregeling van start. Op verschillende plekken worden er ook nieuwe bushaltes in gebruik genomen.",
+        "en": "To keep Tilburg well accessible in the future, bus transport is being renewed. On Sunday 13 December a new timetable starts. New bus stops are also being put into use in various places.",
+        "ru": "Чтобы Тильбург оставался хорошо доступным, обновляется автобусное сообщение. В воскресенье 13 декабря стартует новое расписание. Также вводятся новые остановки."
       },
       "langNote": "ui-translated",
       "url": "https://www.tilburg.nl/nieuws/item/nieuwe-dienstregeling-bussen-vanaf-13-december/",
       "paywall": false,
       "city": "Tilburg",
-      "tags": ["openbaar-vervoer"]
+      "tags": ["openbaar-vervoer", "hov"]
     },
     {
-      "id": "gemeente-2026-12-11-wilhelminapark",
+      "id": "gemeente-2026-12-11-wilhelminapark-ontwerp",
       "sourceId": "gemeente",
       "sourceName": "Gemeente Tilburg",
       "category": "gemeente",
-      "publishedAt": "2026-12-11T12:00:00+01:00",
+      "publishedAt": "2026-12-11T00:00:00+01:00",
       "title": {
         "nl": "Definitief ontwerp voor het Wilhelminapark",
         "en": "Final design for Wilhelminapark",
-        "ru": "Окончательный проект для Вильгельминапарка"
+        "ru": "Окончательный проект для Wilhelminapark"
       },
       "teaser": {
-        "nl": "De gemeente wil het Wilhelminapark renoveren en verbeteren. Historie, ecologie en veiligheid staan voorop. Eerste werkzaamheden starten naar verwachting vanaf maart 2027.",
-        "en": "The municipality wants to renovate and improve Wilhelminapark. History, ecology and safety come first. First works are expected to start from March 2027.",
-        "ru": "Муниципалитет хочет отреставрировать и улучшить Вильгельминапарк. На первом месте история, экология и безопасность. Первые работы ожидаются с марта 2027 года."
+        "nl": "De gemeente wil het Wilhelminapark graag renoveren en verbeteren. De historie, ecologie, en veiligheid staan daarbij voorop. Het park moet een fijne plek zijn om te verblijven.",
+        "en": "The municipality wants to renovate and improve Wilhelminapark. History, ecology and safety are central. The park should be a pleasant place to spend time.",
+        "ru": "Муниципалитет хочет отреставрировать и улучшить Wilhelminapark. На первом месте история, экология и безопасность. Парк должен стать приятным местом для отдыха."
       },
       "langNote": "ui-translated",
       "url": "https://www.tilburg.nl/nieuws/item/definitief-ontwerp-voor-het-wilhelminapark/",
@@ -148,70 +149,95 @@
       "tags": ["park", "renovatie"]
     },
     {
-      "id": "omroep-tilburg-2026-12-11-seinstoring-trein",
-      "sourceId": "omroep-tilburg",
-      "sourceName": "Omroep Tilburg",
-      "category": "omroep",
-      "publishedAt": "2026-12-11T09:00:00+01:00",
+      "id": "omroep-brabant-2026-12-11-auto-graafmachine-berkel",
+      "sourceId": "omroep-brabant",
+      "sourceName": "Omroep Brabant",
+      "category": "incident",
+      "publishedAt": "2026-12-11T09:39:00+01:00",
       "title": {
-        "nl": "Treinverkeer verstoord door seinstoring tussen Tilburg en Breda",
-        "en": "Train traffic disrupted by signal failure between Tilburg and Breda",
-        "ru": "Движение поездов нарушено из-за сбоя сигнала между Тилбургом и Бредой"
+        "nl": "Auto en graafmachine botsen op elkaar, auto flink in de kreukels",
+        "en": "Car and excavator collide, car heavily damaged",
+        "ru": "Автомобиль и экскаватор столкнулись, машина сильно повреждена"
       },
       "teaser": {
-        "nl": "Het treinverkeer tussen Tilburg en Breda is vrijdagochtend verstoord door een seinstoring. Dit zorgt voor vertragingen en uitval.",
-        "en": "Train traffic between Tilburg and Breda was disrupted Friday morning by a signal failure. This causes delays and cancellations.",
-        "ru": "Движение поездов между Тилбургом и Бредой было нарушено в пятницу утром из-за сбоя сигнала. Это вызывает задержки и отмены."
+        "nl": "Een graafmachine en een auto zijn vrijdagochtend frontaal op elkaar gebotst op de Heikantsebaan in Berkel-Enschot. De klap was zo hard dat de as van de graafmachine brak. Ook de auto raakte flink beschadigd.",
+        "en": "An excavator and a car collided head-on on Friday morning on the Heikantsebaan in Berkel-Enschot. The impact was so hard that the excavator's axle broke. The car was also heavily damaged.",
+        "ru": "Экскаватор и автомобиль столкнулись лоб в лоб утром в пятницу на Heikantsebaan в Berkel-Enschot. Удар был настолько сильным, что сломалась ось экскаватора. Автомобиль также сильно пострадал."
       },
       "langNote": "ui-translated",
-      "url": "https://www.omroeptilburg.nl/regio/tilburg/treinverkeer-verstoord-door-seinstoring-tussen-tilburg-en-breda/",
+      "url": "https://www.omroepbrabant.nl/nieuws/6038395/auto-en-graafmachine-botsen-op-elkaar-auto-flink-in-de-kreukels",
       "paywall": false,
-      "city": "Tilburg",
-      "tags": ["ns", "verkeer"]
+      "city": "Berkel-Enschot",
+      "area": "Heikantsebaan",
+      "tags": ["verkeer", "ongeval"]
     },
     {
-      "id": "omroep-tilburg-2026-12-10-parkeervergunning",
-      "sourceId": "omroep-tilburg",
-      "sourceName": "Omroep Tilburg",
-      "category": "omroep",
-      "publishedAt": "2026-12-10T12:00:00+01:00",
+      "id": "omroep-brabant-2026-12-11-600-cobras",
+      "sourceId": "omroep-brabant",
+      "sourceName": "Omroep Brabant",
+      "category": "incident",
+      "publishedAt": "2026-12-11T10:36:00+01:00",
       "title": {
-        "nl": "Tilburgers met een parkeervergunning gaan vanaf 1 januari meer betalen",
-        "en": "Tilburg residents with a parking permit will pay more from 1 January",
-        "ru": "Жители Тилбурга с парковочным разрешением будут платить больше с 1 января"
+        "nl": "Politie vindt 600 cobra's in garagebox in Tilburg",
+        "en": "Police find 600 cobras in garage box in Tilburg",
+        "ru": "Полиция нашла 600 кобр в гаражном боксе в Тильбурге"
       },
       "teaser": {
-        "nl": "De tarieven voor parkeervergunningen stijgen met 50 procent. Voor vergunninghouders binnen de ringbanen gaat het tarief voor een eerste auto van 4 naar 6 euro per maand.",
-        "en": "Parking permit rates rise by 50 percent. For permit holders within the ring roads, the rate for a first car goes from 4 to 6 euros per month.",
-        "ru": "Тарифы на парковочные разрешения вырастут на 50 процентов. Для владельцев разрешений внутри кольцевых дорог тариф за первый автомобиль вырастет с 4 до 6 евро в месяц."
+        "nl": "De politie, gemeente en douane hebben woensdag maar liefst 600 illegale cobra's gevonden in een garagebox aan de Bellinistraat in Tilburg. Agenten troffen de enorme hoeveelheid zwaar vuurwerk aan in een auto die in de garagebox geparkeerd stond.",
+        "en": "Police, municipality and customs found as many as 600 illegal cobras on Wednesday in a garage box on Bellinistraat in Tilburg. Officers discovered the large quantity of heavy fireworks in a car parked in the box.",
+        "ru": "Полиция, муниципалитет и таможня в среду нашли целых 600 нелегальных кобр в гаражном боксе на Bellinistraat в Тильбурге. Офицеры обнаружили огромное количество тяжёлой пиротехники в автомобиле в боксе."
       },
       "langNote": "ui-translated",
-      "url": "https://www.omroeptilburg.nl/regio/tilburg/tilburgers-met-een-parkeervergunning-gaan-vanaf-1-januari-meer-betalen/",
+      "url": "https://www.omroepbrabant.nl/nieuws/6038430/politie-vindt-600-cobras-in-garagebox-in-tilburg",
       "paywall": false,
       "city": "Tilburg",
-      "tags": ["parkeren"]
+      "area": "Bellinistraat",
+      "tags": ["politie", "vuurwerk"]
     },
     {
-      "id": "gemeente-2026-12-09-busabonnement",
+      "id": "omroep-tilburg-2026-12-11-bankhelpdeskfraude",
+      "sourceId": "omroep-tilburg",
+      "sourceName": "Omroep Tilburg",
+      "category": "incident",
+      "publishedAt": "2026-12-11T13:39:00+01:00",
+      "title": {
+        "nl": "Tilburgers op heterdaad betrapt bij bankhelpdeskfraude",
+        "en": "Tilburgers caught red-handed in bank helpdesk fraud",
+        "ru": "Тильбургцы пойманы с поличным при мошенничестве с банковской поддержкой"
+      },
+      "teaser": {
+        "nl": "Een 35-jarige man en 44-jarige vrouw, allebei uit Tilburg, zijn donderdagmiddag aangehouden op verdenking van bankhelpdeskfraude. De politie heeft ook verschillende goederen in beslag genomen.",
+        "en": "A 35-year-old man and a 44-year-old woman, both from Tilburg, were arrested on Thursday afternoon on suspicion of bank helpdesk fraud. Police also seized various goods.",
+        "ru": "35-летний мужчина и 44-летняя женщина, оба из Тильбурга, арестованы в четверг днём по подозрению в мошенничестве с банковской поддержкой. Полиция также изъяла различные предметы."
+      },
+      "langNote": "ui-translated",
+      "url": "https://www.omroeptilburg.nl/regio/tilburg/tilburgers-op-heterdaad-betrapt-bij-bankhelpdeskfraude/",
+      "paywall": false,
+      "city": "Tilburg",
+      "area": "Veenendaalstraat",
+      "tags": ["politie", "fraude"]
+    },
+    {
+      "id": "gemeente-2026-12-09-dal-vrij-busabonnement",
       "sourceId": "gemeente",
       "sourceName": "Gemeente Tilburg",
       "category": "gemeente",
-      "publishedAt": "2026-12-09T12:00:00+01:00",
+      "publishedAt": "2026-12-09T00:00:00+01:00",
       "title": {
         "nl": "Nieuw busabonnement voor inwoners met een laag inkomen",
-        "en": "New bus subscription for residents with a low income",
+        "en": "New bus subscription for residents with low income",
         "ru": "Новый автобусный абонемент для жителей с низким доходом"
       },
       "teaser": {
-        "nl": "De gemeente biedt 'Dal Vrij Tilburg' aan. Inwoners met een lager inkomen kunnen voor 35 euro per jaar een jaar lang in de daluren gratis met de bus in West- en Oost-Brabant.",
-        "en": "The municipality offers 'Dal Vrij Tilburg'. Residents with a lower income can travel free by bus in off-peak hours in West and East Brabant for 35 euros per year.",
-        "ru": "Муниципалитет предлагает 'Dal Vrij Tilburg'. Жители с низким доходом могут бесплатно ездить на автобусе в часы пониженной нагрузки в Западном и Восточном Брабанте за 35 евро в год."
+        "nl": "Daarom biedt de gemeente een nieuw busabonnement aan: 'Dal Vrij Tilburg'. Inwoners met een lager inkomen kunnen hiermee voor 35 euro per jaar een jaar lang in de daluren gratis met de bus in West- en Oost-Brabant.",
+        "en": "The municipality therefore offers a new bus subscription: 'Dal Vrij Tilburg'. Residents with lower income can travel free on buses in West and East Brabant during off-peak hours for 35 euros per year.",
+        "ru": "Муниципалитет предлагает новый автобусный абонемент 'Dal Vrij Tilburg'. Жители с низким доходом могут бесплатно ездить на автобусах в Западном и Восточном Брабанте в непиковые часы за 35 евро в год."
       },
       "langNote": "ui-translated",
       "url": "https://www.tilburg.nl/nieuws/item/nieuw-busabonnement-voor-inwoners-met-een-laag-inkomen/",
       "paywall": false,
       "city": "Tilburg",
-      "tags": ["openbaar-vervoer", "sociaal"]
+      "tags": ["openbaar-vervoer", "inkomen"]
     }
   ]
 }
