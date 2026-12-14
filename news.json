@@ -1,62 +1,84 @@
 {
   "schema": "tilburg.news.v1",
-  "deliveryId": "b657e807-ad01-4b6d-8874-a01715ef922b",
-  "generatedAt": "2026-12-13T19:09:25+01:00",
+  "deliveryId": "92ce2d5c-611d-4885-a177-2561565ed0e1",
+  "generatedAt": "2026-12-14T19:09:40+01:00",
   "timezone": "Europe/Amsterdam",
   "source": "Grok verified permalinks 19:09 Amsterdam",
   "headline": {
-    "nl": "Nieuwe busdienstregeling van start, digitale diensten offline tot 15 december en opstootje op Piusplein",
-    "en": "New bus schedule starts, digital services offline until 15 December and disturbance on Piusplein",
-    "ru": "Новое расписание автобусов стартует, цифровые услуги офлайн до 15 декабря и инцидент на Piusplein"
+    "nl": "Brand Wagnerplein en digitale diensten gemeente offline tot dinsdag",
+    "en": "Fire at Wagnerplein and municipal digital services offline until Tuesday",
+    "ru": "Пожар на Вагнерплейн и цифровые услуги муниципалитета отключены до вторника"
   },
   "headlineLangNote": "ui-translated",
-  "itemCount": 10,
+  "itemCount": 8,
   "items": [
     {
-      "id": "omroep-brabant-2026-12-13-willem-ii-0-0",
-      "sourceId": "omroep-brabant",
-      "sourceName": "Omroep Brabant",
+      "id": "omroep-tilburg-2026-12-14-ellen-etz",
+      "sourceId": "omroep-tilburg",
+      "sourceName": "Omroep Tilburg",
       "category": "omroep",
-      "publishedAt": "2026-12-13T16:24:00+01:00",
+      "publishedAt": "2026-12-14T16:01:00+01:00",
       "title": {
-        "nl": "Willem II speelt gelijk en laat kans liggen om van laatste plek af te komen",
-        "en": "Willem II draws and misses chance to leave last place",
-        "ru": "Willem II сыграл вничью и упустил шанс покинуть последнее место"
+        "nl": "Ellen (73) reikt prijs uit aan ETZ: ‘Allemaal afgestudeerd voor het vak humaniteit’",
+        "en": "Ellen (73) presents award to ETZ: ‘Everyone graduated in the subject of humanity’",
+        "ru": "Эллен (73) вручает премию ETZ: «Все окончили по специальности человечность»"
       },
       "teaser": {
-        "nl": "Willem II is er niet in geslaagd om de laatste plaats in de Eredivisie te verlaten. De Tilburgers kwamen zondagmiddag in een sfeervol Koning Willem II Stadion niet verder dan een 0-0 gelijkspel tegen nummer 17 ADO Den Haag.",
-        "en": "Willem II failed to leave last place in the Eredivisie. The Tilburgers managed only a 0-0 draw against 17th-placed ADO Den Haag on Sunday afternoon in a lively Koning Willem II Stadium.",
-        "ru": "Willem II не удалось покинуть последнее место в Эредивизи. Тильбургцы в воскресенье днём на оживлённом стадионе Koning Willem II не пошли дальше ничьей 0-0 с ADO Den Haag."
+        "nl": "De 73-jarige patiënt Ellen Holsheimer reikte op eigen initiatief een zelfbedachte prijs uit voor het liefste ziekenhuis aan het Elisabeth-TweeSteden in Tilburg.",
+        "en": "73-year-old patient Ellen Holsheimer presented a self-invented award for the kindest hospital to the Elisabeth-TweeSteden in Tilburg on her own initiative.",
+        "ru": "73-летняя пациентка Эллен Холсхеймер по собственной инициативе вручила самодельную премию за самую добрую больницу в Elisabeth-TweeSteden в Тилбурге."
       },
       "langNote": "ui-translated",
-      "url": "https://www.omroepbrabant.nl/nieuws/6038628/willem-ii-speelt-gelijk-en-laat-kans-liggen-om-van-laatste-plek-af-te-komen",
+      "url": "https://www.omroeptilburg.nl/regio/tilburg/ellen-73-reikt-prijs-uit-aan-tweesteden-allemaal-afgestudeerd-voor-het-vak-humaniteit/",
       "paywall": false,
       "city": "Tilburg",
-      "area": "Koning Willem II Stadion",
-      "tags": ["sport", "voetbal"]
+      "tags": ["ziekenhuis", "ETZ"]
     },
     {
-      "id": "omroep-brabant-2026-12-13-opstootje-piusplein",
+      "id": "omroep-tilburg-2026-12-14-stadsforum-rijbaan",
+      "sourceId": "omroep-tilburg",
+      "sourceName": "Omroep Tilburg",
+      "category": "gemeente",
+      "publishedAt": "2026-12-14T11:49:00+01:00",
+      "title": {
+        "nl": "Rijbaan Stadsforum blijkt te zwak: gemeente onderzoekt nieuwe constructie",
+        "en": "Stadsforum roadway proves too weak: municipality investigates new construction",
+        "ru": "Проезжая часть Stadsforum оказалась слишком слабой: муниципалитет исследует новую конструкцию"
+      },
+      "teaser": {
+        "nl": "De rijbaan van het Stadsforum is niet sterk genoeg voor dagelijks gebruik. Na schade aan een herstelvak start de gemeente onderzoek naar een nieuwe constructie.",
+        "en": "The roadway of the Stadsforum is not strong enough for daily use. After damage to a repair section, the municipality starts research into a new construction.",
+        "ru": "Проезжая часть Stadsforum недостаточно прочна для ежедневного использования. После повреждения ремонтного участка муниципалитет начинает исследование новой конструкции."
+      },
+      "langNote": "ui-translated",
+      "url": "https://www.omroeptilburg.nl/regio/tilburg/rijbaan-stadsforum-blijkt-te-zwak-gemeente-onderzoekt-nieuwe-constructie/",
+      "paywall": false,
+      "city": "Tilburg",
+      "area": "Stadsforum",
+      "tags": ["infrastructuur"]
+    },
+    {
+      "id": "omroep-brabant-2026-12-14-brand-wagnerplein",
       "sourceId": "omroep-brabant",
       "sourceName": "Omroep Brabant",
       "category": "incident",
-      "publishedAt": "2026-12-13T12:45:00+01:00",
+      "publishedAt": "2026-12-14T09:45:00+01:00",
       "title": {
-        "nl": "Opstootje in Tilburg: man (32) opgepakt, ook 4 minderjarigen aangehouden",
-        "en": "Disturbance in Tilburg: man (32) arrested, 4 minors also detained",
-        "ru": "Инцидент в Тильбурге: арестован мужчина (32), также задержаны 4 несовершеннолетних"
+        "nl": "‘Enorme stank’ na brand in winkelcentrum: tacozaak zwartgeblakerd",
+        "en": "‘Huge stench’ after fire in shopping centre: taco place blackened",
+        "ru": "«Огромная вонь» после пожара в торговом центре: тако-заведение обуглилось"
       },
       "teaser": {
-        "nl": "Bij een opstootje in het centrum van Tilburg is zaterdagavond rond negen uur een man van 32 aangehouden voor bedreiging. Dat gebeurde op het Piusplein. Even eerder werden daar bij een fastfoodrestaurant vier minderjarigen aangehouden.",
-        "en": "During a disturbance in central Tilburg on Saturday evening around nine o'clock a 32-year-old man was arrested for threats. It happened on Piusplein. Earlier four minors were detained at a fast-food restaurant there.",
-        "ru": "Во время инцидента в центре Тильбурга в субботу вечером около девяти часов арестован 32-летний мужчина за угрозы. Это произошло на Piusplein. Ранее там у фастфуда задержали четырёх несовершеннолетних."
+        "nl": "Door een brand zondagnacht in Le French Taco & Pizza House stond Winkelcentrum Wagnerplein vol rook. Winkels zijn weer open, maar er hangt een enorme stank.",
+        "en": "Due to a fire Sunday night at Le French Taco & Pizza House, Winkelcentrum Wagnerplein was full of smoke. Shops are open again, but there is a huge stench.",
+        "ru": "Из-за пожара в ночь на воскресенье в Le French Taco & Pizza House торговый центр Wagnerplein был наполнен дымом. Магазины снова открыты, но вонь огромная."
       },
       "langNote": "ui-translated",
-      "url": "https://www.omroepbrabant.nl/nieuws/6038625/opstootje-in-tilburg-man-32-opgepakt-ook-4-minderjarigen-aangehouden",
+      "url": "https://www.omroepbrabant.nl/nieuws/6038675/enorme-stank-na-brand-in-winkelcentrum-tacozaak-zwartgeblakerd",
       "paywall": false,
       "city": "Tilburg",
-      "area": "Piusplein",
-      "tags": ["politie", "overlast"]
+      "area": "Wagnerplein",
+      "tags": ["brand", "winkelcentrum"]
     },
     {
       "id": "gemeente-2026-12-12-digitale-diensten-offline",
@@ -67,44 +89,88 @@
       "title": {
         "nl": "Digitale diensten offline",
         "en": "Digital services offline",
-        "ru": "Цифровые услуги офлайн"
+        "ru": "Цифровые услуги отключены"
       },
       "teaser": {
-        "nl": "Update 13 december: Na een incident op 11 december hebben we een deel van onze digitale dienstverlening uit voorzorg offline gehaald. Dit heeft zeker tot en met dinsdag 15 december gevolgen voor een groot deel van onze dienstverlening.",
-        "en": "Update 13 December: After an incident on 11 December we took part of our digital services offline as a precaution. This affects a large part of our services at least until Tuesday 15 December.",
-        "ru": "Обновление 13 декабря: После инцидента 11 декабря мы временно отключили часть цифровых услуг. Это влияет на большую часть сервисов как минимум до вторника 15 декабря."
+        "nl": "Update 14 december: na een incident op 11 december zijn digitale diensten uit voorzorg offline. Gevolgen tot en met dinsdag 15 december; huwelijken gaan door, geen aanwijzingen dat gegevens geraakt zijn.",
+        "en": "Update 14 December: after an incident on 11 December, digital services were taken offline as a precaution. Consequences until Tuesday 15 December; marriages continue, no indications that data was affected.",
+        "ru": "Обновление 14 декабря: после инцидента 11 декабря цифровые услуги отключены в превентивных целях. Последствия до вторника 15 декабря; свадьбы продолжаются, нет признаков, что данные пострадали."
       },
       "langNote": "ui-translated",
       "url": "https://www.tilburg.nl/nieuws/item/digitale-diensten-offline/",
       "paywall": false,
       "city": "Tilburg",
-      "tags": ["dienstverlening", "ict"]
+      "tags": ["cyberincident", "dienstverlening"]
     },
     {
-      "id": "gemeente-2026-12-11-stadsforum-schade",
+      "id": "omroep-tilburg-2026-12-13-willem-ii-ado",
+      "sourceId": "omroep-tilburg",
+      "sourceName": "Omroep Tilburg",
+      "category": "omroep",
+      "publishedAt": "2026-12-13T16:33:00+01:00",
+      "title": {
+        "nl": "Willem II weet niet te scoren tegen ADO en speelt met 0-0 gelijk",
+        "en": "Willem II fails to score against ADO and draws 0-0",
+        "ru": "Willem II не смог забить против ADO и сыграл вничью 0-0"
+      },
+      "teaser": {
+        "nl": "Willem II speelde in een sfeervol Koning Willem II stadion met 0-0 gelijk tegen ADO Den Haag en blijft op de laatste plaats in de Eredivisie.",
+        "en": "Willem II drew 0-0 against ADO Den Haag in a lively Koning Willem II stadium and remains in last place in the Eredivisie.",
+        "ru": "Willem II сыграл вничью 0-0 с ADO Den Haag на атмосферном стадионе Koning Willem II и остаётся на последнем месте в Эредивизии."
+      },
+      "langNote": "ui-translated",
+      "url": "https://www.omroeptilburg.nl/sport/willem-ii-weet-niet-te-scoren-tegen-ado-en-speelt-met-0-0-gelijk/",
+      "paywall": false,
+      "city": "Tilburg",
+      "tags": ["sport", "Willem II"]
+    },
+    {
+      "id": "omroep-tilburg-2026-12-11-bankhelpdeskfraude",
+      "sourceId": "omroep-tilburg",
+      "sourceName": "Omroep Tilburg",
+      "category": "incident",
+      "publishedAt": "2026-12-11T00:00:00+01:00",
+      "title": {
+        "nl": "Tilburgers op heterdaad betrapt bij bankhelpdeskfraude",
+        "en": "Tilburg residents caught red-handed in bank helpdesk fraud",
+        "ru": "Жители Тилбурга застигнуты с поличным при мошенничестве с банковской службой поддержки"
+      },
+      "teaser": {
+        "nl": "Een 35-jarige man en 44-jarige vrouw uit Tilburg zijn aangehouden op verdenking van bankhelpdeskfraude. Politie nam goederen in beslag.",
+        "en": "A 35-year-old man and 44-year-old woman from Tilburg were arrested on suspicion of bank helpdesk fraud. Police seized goods.",
+        "ru": "35-летний мужчина и 44-летняя женщина из Тилбурга задержаны по подозрению в мошенничестве с банковской службой поддержки. Полиция изъяла вещи."
+      },
+      "langNote": "ui-translated",
+      "url": "https://www.omroeptilburg.nl/regio/tilburg/tilburgers-op-heterdaad-betrapt-bij-bankhelpdeskfraude/",
+      "paywall": false,
+      "city": "Tilburg",
+      "tags": ["fraude", "politie"]
+    },
+    {
+      "id": "gemeente-2026-12-11-wilhelminapark",
       "sourceId": "gemeente",
       "sourceName": "Gemeente Tilburg",
       "category": "gemeente",
       "publishedAt": "2026-12-11T00:00:00+01:00",
       "title": {
-        "nl": "Vervolgstap in aanpak schade rijbaan Stadsforum",
-        "en": "Next step in addressing road damage at Stadsforum",
-        "ru": "Следующий шаг в устранении повреждений проезжей части Stadsforum"
+        "nl": "Definitief ontwerp voor het Wilhelminapark",
+        "en": "Final design for Wilhelminapark",
+        "ru": "Окончательный проект для парка Вильгельмина"
       },
       "teaser": {
-        "nl": "Kort na de ingebruikname ontstond schade aan de rijbaan van het Stadsforum. Uit onderzoek blijkt dat de huidige constructie onvoldoende sterk is, ondanks dat de berekeningen anders lieten zien. Er worden nu nieuwe constructies onderzocht.",
-        "en": "Shortly after commissioning damage appeared on the roadway of the Stadsforum. Research shows the current construction is insufficiently strong, despite calculations indicating otherwise. New constructions are now being investigated.",
-        "ru": "Вскоре после ввода в эксплуатацию появились повреждения на проезжей части Stadsforum. Исследование показало, что текущая конструкция недостаточно прочна. Сейчас изучаются новые варианты."
+        "nl": "De gemeente presenteert het definitieve ontwerp voor renovatie van het Wilhelminapark. Focus op historie, ecologie en veiligheid; eerste werkzaamheden vanaf maart 2027.",
+        "en": "The municipality presents the final design for the renovation of Wilhelminapark. Focus on history, ecology and safety; first works from March 2027.",
+        "ru": "Муниципалитет представляет окончательный проект реновации парка Вильгельмина. Фокус на истории, экологии и безопасности; первые работы с марта 2027."
       },
       "langNote": "ui-translated",
-      "url": "https://www.tilburg.nl/nieuws/item/vervolgstap-in-aanpak-schade-rijbaan-stadsforum/",
+      "url": "https://www.tilburg.nl/nieuws/item/definitief-ontwerp-voor-het-wilhelminapark/",
       "paywall": false,
       "city": "Tilburg",
-      "area": "Stadsforum",
-      "tags": ["infrastructuur"]
+      "area": "Wilhelminapark",
+      "tags": ["park", "renovatie"]
     },
     {
-      "id": "gemeente-2026-12-11-nieuwe-dienstregeling-bussen",
+      "id": "gemeente-2026-12-11-busdienstregeling",
       "sourceId": "gemeente",
       "sourceName": "Gemeente Tilburg",
       "category": "gemeente",
@@ -115,129 +181,15 @@
         "ru": "Новое расписание автобусов с 13 декабря"
       },
       "teaser": {
-        "nl": "Om Tilburg ook in de toekomst goed bereikbaar te houden, wordt het busvervoer vernieuwd. Op zondag 13 december gaat een nieuwe dienstregeling van start. Op verschillende plekken worden er ook nieuwe bushaltes in gebruik genomen.",
-        "en": "To keep Tilburg well accessible in the future, bus transport is being renewed. On Sunday 13 December a new timetable starts. New bus stops are also being put into use in various places.",
-        "ru": "Чтобы Тильбург оставался хорошо доступным, обновляется автобусное сообщение. В воскресенье 13 декабря стартует новое расписание. Также вводятся новые остановки."
+        "nl": "Vanaf zondag 13 december start een nieuwe busdienstregeling met meer frequentie, elektrische bussen en nieuwe haltes om Tilburg beter bereikbaar te houden.",
+        "en": "From Sunday 13 December a new bus timetable starts with higher frequency, electric buses and new stops to keep Tilburg better accessible.",
+        "ru": "С воскресенья 13 декабря стартует новое расписание автобусов с большей частотой, электробусами и новыми остановками для лучшей доступности Тилбурга."
       },
       "langNote": "ui-translated",
       "url": "https://www.tilburg.nl/nieuws/item/nieuwe-dienstregeling-bussen-vanaf-13-december/",
       "paywall": false,
       "city": "Tilburg",
-      "tags": ["openbaar-vervoer", "hov"]
-    },
-    {
-      "id": "gemeente-2026-12-11-wilhelminapark-ontwerp",
-      "sourceId": "gemeente",
-      "sourceName": "Gemeente Tilburg",
-      "category": "gemeente",
-      "publishedAt": "2026-12-11T00:00:00+01:00",
-      "title": {
-        "nl": "Definitief ontwerp voor het Wilhelminapark",
-        "en": "Final design for Wilhelminapark",
-        "ru": "Окончательный проект для Wilhelminapark"
-      },
-      "teaser": {
-        "nl": "De gemeente wil het Wilhelminapark graag renoveren en verbeteren. De historie, ecologie, en veiligheid staan daarbij voorop. Het park moet een fijne plek zijn om te verblijven.",
-        "en": "The municipality wants to renovate and improve Wilhelminapark. History, ecology and safety are central. The park should be a pleasant place to spend time.",
-        "ru": "Муниципалитет хочет отреставрировать и улучшить Wilhelminapark. На первом месте история, экология и безопасность. Парк должен стать приятным местом для отдыха."
-      },
-      "langNote": "ui-translated",
-      "url": "https://www.tilburg.nl/nieuws/item/definitief-ontwerp-voor-het-wilhelminapark/",
-      "paywall": false,
-      "city": "Tilburg",
-      "area": "Oud-Noord",
-      "tags": ["park", "renovatie"]
-    },
-    {
-      "id": "omroep-brabant-2026-12-11-auto-graafmachine-berkel",
-      "sourceId": "omroep-brabant",
-      "sourceName": "Omroep Brabant",
-      "category": "incident",
-      "publishedAt": "2026-12-11T09:39:00+01:00",
-      "title": {
-        "nl": "Auto en graafmachine botsen op elkaar, auto flink in de kreukels",
-        "en": "Car and excavator collide, car heavily damaged",
-        "ru": "Автомобиль и экскаватор столкнулись, машина сильно повреждена"
-      },
-      "teaser": {
-        "nl": "Een graafmachine en een auto zijn vrijdagochtend frontaal op elkaar gebotst op de Heikantsebaan in Berkel-Enschot. De klap was zo hard dat de as van de graafmachine brak. Ook de auto raakte flink beschadigd.",
-        "en": "An excavator and a car collided head-on on Friday morning on the Heikantsebaan in Berkel-Enschot. The impact was so hard that the excavator's axle broke. The car was also heavily damaged.",
-        "ru": "Экскаватор и автомобиль столкнулись лоб в лоб утром в пятницу на Heikantsebaan в Berkel-Enschot. Удар был настолько сильным, что сломалась ось экскаватора. Автомобиль также сильно пострадал."
-      },
-      "langNote": "ui-translated",
-      "url": "https://www.omroepbrabant.nl/nieuws/6038395/auto-en-graafmachine-botsen-op-elkaar-auto-flink-in-de-kreukels",
-      "paywall": false,
-      "city": "Berkel-Enschot",
-      "area": "Heikantsebaan",
-      "tags": ["verkeer", "ongeval"]
-    },
-    {
-      "id": "omroep-brabant-2026-12-11-600-cobras",
-      "sourceId": "omroep-brabant",
-      "sourceName": "Omroep Brabant",
-      "category": "incident",
-      "publishedAt": "2026-12-11T10:36:00+01:00",
-      "title": {
-        "nl": "Politie vindt 600 cobra's in garagebox in Tilburg",
-        "en": "Police find 600 cobras in garage box in Tilburg",
-        "ru": "Полиция нашла 600 кобр в гаражном боксе в Тильбурге"
-      },
-      "teaser": {
-        "nl": "De politie, gemeente en douane hebben woensdag maar liefst 600 illegale cobra's gevonden in een garagebox aan de Bellinistraat in Tilburg. Agenten troffen de enorme hoeveelheid zwaar vuurwerk aan in een auto die in de garagebox geparkeerd stond.",
-        "en": "Police, municipality and customs found as many as 600 illegal cobras on Wednesday in a garage box on Bellinistraat in Tilburg. Officers discovered the large quantity of heavy fireworks in a car parked in the box.",
-        "ru": "Полиция, муниципалитет и таможня в среду нашли целых 600 нелегальных кобр в гаражном боксе на Bellinistraat в Тильбурге. Офицеры обнаружили огромное количество тяжёлой пиротехники в автомобиле в боксе."
-      },
-      "langNote": "ui-translated",
-      "url": "https://www.omroepbrabant.nl/nieuws/6038430/politie-vindt-600-cobras-in-garagebox-in-tilburg",
-      "paywall": false,
-      "city": "Tilburg",
-      "area": "Bellinistraat",
-      "tags": ["politie", "vuurwerk"]
-    },
-    {
-      "id": "omroep-tilburg-2026-12-11-bankhelpdeskfraude",
-      "sourceId": "omroep-tilburg",
-      "sourceName": "Omroep Tilburg",
-      "category": "incident",
-      "publishedAt": "2026-12-11T13:39:00+01:00",
-      "title": {
-        "nl": "Tilburgers op heterdaad betrapt bij bankhelpdeskfraude",
-        "en": "Tilburgers caught red-handed in bank helpdesk fraud",
-        "ru": "Тильбургцы пойманы с поличным при мошенничестве с банковской поддержкой"
-      },
-      "teaser": {
-        "nl": "Een 35-jarige man en 44-jarige vrouw, allebei uit Tilburg, zijn donderdagmiddag aangehouden op verdenking van bankhelpdeskfraude. De politie heeft ook verschillende goederen in beslag genomen.",
-        "en": "A 35-year-old man and a 44-year-old woman, both from Tilburg, were arrested on Thursday afternoon on suspicion of bank helpdesk fraud. Police also seized various goods.",
-        "ru": "35-летний мужчина и 44-летняя женщина, оба из Тильбурга, арестованы в четверг днём по подозрению в мошенничестве с банковской поддержкой. Полиция также изъяла различные предметы."
-      },
-      "langNote": "ui-translated",
-      "url": "https://www.omroeptilburg.nl/regio/tilburg/tilburgers-op-heterdaad-betrapt-bij-bankhelpdeskfraude/",
-      "paywall": false,
-      "city": "Tilburg",
-      "area": "Veenendaalstraat",
-      "tags": ["politie", "fraude"]
-    },
-    {
-      "id": "gemeente-2026-12-09-dal-vrij-busabonnement",
-      "sourceId": "gemeente",
-      "sourceName": "Gemeente Tilburg",
-      "category": "gemeente",
-      "publishedAt": "2026-12-09T00:00:00+01:00",
-      "title": {
-        "nl": "Nieuw busabonnement voor inwoners met een laag inkomen",
-        "en": "New bus subscription for residents with low income",
-        "ru": "Новый автобусный абонемент для жителей с низким доходом"
-      },
-      "teaser": {
-        "nl": "Daarom biedt de gemeente een nieuw busabonnement aan: 'Dal Vrij Tilburg'. Inwoners met een lager inkomen kunnen hiermee voor 35 euro per jaar een jaar lang in de daluren gratis met de bus in West- en Oost-Brabant.",
-        "en": "The municipality therefore offers a new bus subscription: 'Dal Vrij Tilburg'. Residents with lower income can travel free on buses in West and East Brabant during off-peak hours for 35 euros per year.",
-        "ru": "Муниципалитет предлагает новый автобусный абонемент 'Dal Vrij Tilburg'. Жители с низким доходом могут бесплатно ездить на автобусах в Западном и Восточном Брабанте в непиковые часы за 35 евро в год."
-      },
-      "langNote": "ui-translated",
-      "url": "https://www.tilburg.nl/nieuws/item/nieuw-busabonnement-voor-inwoners-met-een-laag-inkomen/",
-      "paywall": false,
-      "city": "Tilburg",
-      "tags": ["openbaar-vervoer", "inkomen"]
+      "tags": ["ov", "bussen"]
     }
   ]
 }
