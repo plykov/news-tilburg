@@ -1,176 +1,200 @@
 {
   "schema": "tilburg.news.v1",
-  "deliveryId": "92ce2d5c-611d-4885-a177-2561565ed0e1",
-  "generatedAt": "2026-12-14T19:09:40+01:00",
+  "deliveryId": "4de4f853-22e7-4ce3-8c3a-8cdf3afd1a8c",
+  "generatedAt": "2026-12-15T19:09:00+01:00",
   "timezone": "Europe/Amsterdam",
   "source": "Grok verified permalinks 19:09 Amsterdam",
   "headline": {
-    "nl": "Brand Wagnerplein en digitale diensten gemeente offline tot dinsdag",
-    "en": "Fire at Wagnerplein and municipal digital services offline until Tuesday",
-    "ru": "Пожар на Вагнерплейн и цифровые услуги муниципалитета отключены до вторника"
+    "nl": "Digitale diensten Tilburg herstarten morgen; busbotsing en Maawmuur terug",
+    "en": "Tilburg digital services restart tomorrow; bus collision and Maawmuur returns",
+    "ru": "Цифровые услуги Тилбурга возобновляются завтра; столкновение автобуса и возвращение Maawmuur"
   },
   "headlineLangNote": "ui-translated",
-  "itemCount": 8,
+  "itemCount": 9,
   "items": [
     {
-      "id": "omroep-tilburg-2026-12-14-ellen-etz",
-      "sourceId": "omroep-tilburg",
-      "sourceName": "Omroep Tilburg",
-      "category": "omroep",
-      "publishedAt": "2026-12-14T16:01:00+01:00",
-      "title": {
-        "nl": "Ellen (73) reikt prijs uit aan ETZ: ‘Allemaal afgestudeerd voor het vak humaniteit’",
-        "en": "Ellen (73) presents award to ETZ: ‘Everyone graduated in the subject of humanity’",
-        "ru": "Эллен (73) вручает премию ETZ: «Все окончили по специальности человечность»"
-      },
-      "teaser": {
-        "nl": "De 73-jarige patiënt Ellen Holsheimer reikte op eigen initiatief een zelfbedachte prijs uit voor het liefste ziekenhuis aan het Elisabeth-TweeSteden in Tilburg.",
-        "en": "73-year-old patient Ellen Holsheimer presented a self-invented award for the kindest hospital to the Elisabeth-TweeSteden in Tilburg on her own initiative.",
-        "ru": "73-летняя пациентка Эллен Холсхеймер по собственной инициативе вручила самодельную премию за самую добрую больницу в Elisabeth-TweeSteden в Тилбурге."
-      },
-      "langNote": "ui-translated",
-      "url": "https://www.omroeptilburg.nl/regio/tilburg/ellen-73-reikt-prijs-uit-aan-tweesteden-allemaal-afgestudeerd-voor-het-vak-humaniteit/",
-      "paywall": false,
-      "city": "Tilburg",
-      "tags": ["ziekenhuis", "ETZ"]
-    },
-    {
-      "id": "omroep-tilburg-2026-12-14-stadsforum-rijbaan",
-      "sourceId": "omroep-tilburg",
-      "sourceName": "Omroep Tilburg",
-      "category": "gemeente",
-      "publishedAt": "2026-12-14T11:49:00+01:00",
-      "title": {
-        "nl": "Rijbaan Stadsforum blijkt te zwak: gemeente onderzoekt nieuwe constructie",
-        "en": "Stadsforum roadway proves too weak: municipality investigates new construction",
-        "ru": "Проезжая часть Stadsforum оказалась слишком слабой: муниципалитет исследует новую конструкцию"
-      },
-      "teaser": {
-        "nl": "De rijbaan van het Stadsforum is niet sterk genoeg voor dagelijks gebruik. Na schade aan een herstelvak start de gemeente onderzoek naar een nieuwe constructie.",
-        "en": "The roadway of the Stadsforum is not strong enough for daily use. After damage to a repair section, the municipality starts research into a new construction.",
-        "ru": "Проезжая часть Stadsforum недостаточно прочна для ежедневного использования. После повреждения ремонтного участка муниципалитет начинает исследование новой конструкции."
-      },
-      "langNote": "ui-translated",
-      "url": "https://www.omroeptilburg.nl/regio/tilburg/rijbaan-stadsforum-blijkt-te-zwak-gemeente-onderzoekt-nieuwe-constructie/",
-      "paywall": false,
-      "city": "Tilburg",
-      "area": "Stadsforum",
-      "tags": ["infrastructuur"]
-    },
-    {
-      "id": "omroep-brabant-2026-12-14-brand-wagnerplein",
-      "sourceId": "omroep-brabant",
-      "sourceName": "Omroep Brabant",
-      "category": "incident",
-      "publishedAt": "2026-12-14T09:45:00+01:00",
-      "title": {
-        "nl": "‘Enorme stank’ na brand in winkelcentrum: tacozaak zwartgeblakerd",
-        "en": "‘Huge stench’ after fire in shopping centre: taco place blackened",
-        "ru": "«Огромная вонь» после пожара в торговом центре: тако-заведение обуглилось"
-      },
-      "teaser": {
-        "nl": "Door een brand zondagnacht in Le French Taco & Pizza House stond Winkelcentrum Wagnerplein vol rook. Winkels zijn weer open, maar er hangt een enorme stank.",
-        "en": "Due to a fire Sunday night at Le French Taco & Pizza House, Winkelcentrum Wagnerplein was full of smoke. Shops are open again, but there is a huge stench.",
-        "ru": "Из-за пожара в ночь на воскресенье в Le French Taco & Pizza House торговый центр Wagnerplein был наполнен дымом. Магазины снова открыты, но вонь огромная."
-      },
-      "langNote": "ui-translated",
-      "url": "https://www.omroepbrabant.nl/nieuws/6038675/enorme-stank-na-brand-in-winkelcentrum-tacozaak-zwartgeblakerd",
-      "paywall": false,
-      "city": "Tilburg",
-      "area": "Wagnerplein",
-      "tags": ["brand", "winkelcentrum"]
-    },
-    {
-      "id": "gemeente-2026-12-12-digitale-diensten-offline",
+      "id": "gemeente-2026-12-15-digitale-diensten-offline",
       "sourceId": "gemeente",
       "sourceName": "Gemeente Tilburg",
       "category": "gemeente",
-      "publishedAt": "2026-12-12T00:00:00+01:00",
+      "publishedAt": "2026-12-15T00:00:00+01:00",
       "title": {
         "nl": "Digitale diensten offline",
         "en": "Digital services offline",
-        "ru": "Цифровые услуги отключены"
+        "ru": "Цифровые услуги офлайн"
       },
       "teaser": {
-        "nl": "Update 14 december: na een incident op 11 december zijn digitale diensten uit voorzorg offline. Gevolgen tot en met dinsdag 15 december; huwelijken gaan door, geen aanwijzingen dat gegevens geraakt zijn.",
-        "en": "Update 14 December: after an incident on 11 December, digital services were taken offline as a precaution. Consequences until Tuesday 15 December; marriages continue, no indications that data was affected.",
-        "ru": "Обновление 14 декабря: после инцидента 11 декабря цифровые услуги отключены в превентивных целях. Последствия до вторника 15 декабря; свадьбы продолжаются, нет признаков, что данные пострадали."
+        "nl": "Update 15 december: na incident op 11 december start dienstverlening woensdag 16 december om 07:30 uur weer op. Balies en website weer beschikbaar.",
+        "en": "Update 15 December: after incident on 11 December, services restart Wednesday 16 December at 07:30. Counters and website available again.",
+        "ru": "Обновление 15 декабря: после инцидента 11 декабря услуги возобновляются в среду 16 декабря в 07:30. Стойки и сайт снова доступны."
       },
       "langNote": "ui-translated",
       "url": "https://www.tilburg.nl/nieuws/item/digitale-diensten-offline/",
       "paywall": false,
       "city": "Tilburg",
-      "tags": ["cyberincident", "dienstverlening"]
+      "tags": ["dienstverlening", "cyber"]
     },
     {
-      "id": "omroep-tilburg-2026-12-13-willem-ii-ado",
-      "sourceId": "omroep-tilburg",
-      "sourceName": "Omroep Tilburg",
-      "category": "omroep",
-      "publishedAt": "2026-12-13T16:33:00+01:00",
+      "id": "gemeente-2026-12-15-maawmuur-wilhelminakanaal",
+      "sourceId": "gemeente",
+      "sourceName": "Gemeente Tilburg",
+      "category": "cultuur",
+      "publishedAt": "2026-12-15T00:00:00+01:00",
       "title": {
-        "nl": "Willem II weet niet te scoren tegen ADO en speelt met 0-0 gelijk",
-        "en": "Willem II fails to score against ADO and draws 0-0",
-        "ru": "Willem II не смог забить против ADO и сыграл вничью 0-0"
+        "nl": "Maawmuur keert terug aan het Wilhelminakanaal",
+        "en": "Maawmuur returns to the Wilhelmina Canal",
+        "ru": "Maawmuur возвращается к каналу Вильгельмины"
       },
       "teaser": {
-        "nl": "Willem II speelde in een sfeervol Koning Willem II stadion met 0-0 gelijk tegen ADO Den Haag en blijft op de laatste plaats in de Eredivisie.",
-        "en": "Willem II drew 0-0 against ADO Den Haag in a lively Koning Willem II stadium and remains in last place in the Eredivisie.",
-        "ru": "Willem II сыграл вничью 0-0 с ADO Den Haag на атмосферном стадионе Koning Willem II и остаётся на последнем месте в Эредивизии."
+        "nl": "Na vijf jaar keert het 44 meter lange kunstwerk van Miranda Poel terug. Nieuwe plek aan het Wilhelminakanaal, zonder klachtenbrievenbussen.",
+        "en": "After five years the 44-metre artwork by Miranda Poel returns. New location by the Wilhelmina Canal, without complaint letterboxes.",
+        "ru": "Через пять лет возвращается 44-метровое произведение Миранды Пул. Новое место у канала Вильгельмины, без ящиков для жалоб."
       },
       "langNote": "ui-translated",
-      "url": "https://www.omroeptilburg.nl/sport/willem-ii-weet-niet-te-scoren-tegen-ado-en-speelt-met-0-0-gelijk/",
+      "url": "https://www.tilburg.nl/nieuws/item/maawmuur-keert-terug-aan-het-wilhelminakanaal/",
       "paywall": false,
       "city": "Tilburg",
-      "tags": ["sport", "Willem II"]
+      "area": "Wilhelminakanaal",
+      "tags": ["kunst", "openbare ruimte"]
     },
     {
-      "id": "omroep-tilburg-2026-12-11-bankhelpdeskfraude",
-      "sourceId": "omroep-tilburg",
-      "sourceName": "Omroep Tilburg",
-      "category": "incident",
-      "publishedAt": "2026-12-11T00:00:00+01:00",
-      "title": {
-        "nl": "Tilburgers op heterdaad betrapt bij bankhelpdeskfraude",
-        "en": "Tilburg residents caught red-handed in bank helpdesk fraud",
-        "ru": "Жители Тилбурга застигнуты с поличным при мошенничестве с банковской службой поддержки"
-      },
-      "teaser": {
-        "nl": "Een 35-jarige man en 44-jarige vrouw uit Tilburg zijn aangehouden op verdenking van bankhelpdeskfraude. Politie nam goederen in beslag.",
-        "en": "A 35-year-old man and 44-year-old woman from Tilburg were arrested on suspicion of bank helpdesk fraud. Police seized goods.",
-        "ru": "35-летний мужчина и 44-летняя женщина из Тилбурга задержаны по подозрению в мошенничестве с банковской службой поддержки. Полиция изъяла вещи."
-      },
-      "langNote": "ui-translated",
-      "url": "https://www.omroeptilburg.nl/regio/tilburg/tilburgers-op-heterdaad-betrapt-bij-bankhelpdeskfraude/",
-      "paywall": false,
-      "city": "Tilburg",
-      "tags": ["fraude", "politie"]
-    },
-    {
-      "id": "gemeente-2026-12-11-wilhelminapark",
+      "id": "gemeente-2026-12-15-tilburg-telt-af-jaarwisseling",
       "sourceId": "gemeente",
       "sourceName": "Gemeente Tilburg",
       "category": "gemeente",
-      "publishedAt": "2026-12-11T00:00:00+01:00",
+      "publishedAt": "2026-12-15T00:00:00+01:00",
       "title": {
-        "nl": "Definitief ontwerp voor het Wilhelminapark",
-        "en": "Final design for Wilhelminapark",
-        "ru": "Окончательный проект для парка Вильгельмина"
+        "nl": "Tilburg telt af met recordaantal activiteiten tijdens jaarwisseling",
+        "en": "Tilburg counts down with record number of New Year activities",
+        "ru": "Тилбург встречает Новый год с рекордным числом активностей"
       },
       "teaser": {
-        "nl": "De gemeente presenteert het definitieve ontwerp voor renovatie van het Wilhelminapark. Focus op historie, ecologie en veiligheid; eerste werkzaamheden vanaf maart 2027.",
-        "en": "The municipality presents the final design for the renovation of Wilhelminapark. Focus on history, ecology and safety; first works from March 2027.",
-        "ru": "Муниципалитет представляет окончательный проект реновации парка Вильгельмина. Фокус на истории, экологии и безопасности; первые работы с марта 2027."
+        "nl": "28 buurtinitiatieven, twee shows. Recorddeelname aan Tilburg Telt Af. Laatste editie in huidige vorm.",
+        "en": "28 neighbourhood initiatives, two shows. Record participation in Tilburg Telt Af. Last edition in current form.",
+        "ru": "28 инициатив микрорайонов, два шоу. Рекордное участие в Tilburg Telt Af. Последняя редакция в текущем формате."
       },
       "langNote": "ui-translated",
-      "url": "https://www.tilburg.nl/nieuws/item/definitief-ontwerp-voor-het-wilhelminapark/",
+      "url": "https://www.tilburg.nl/nieuws/item/tilburg-telt-af-met-recordaantal-activiteiten-tijdens-jaarwisseling/",
       "paywall": false,
       "city": "Tilburg",
-      "area": "Wilhelminapark",
-      "tags": ["park", "renovatie"]
+      "tags": ["jaarwisseling", "evenementen"]
     },
     {
-      "id": "gemeente-2026-12-11-busdienstregeling",
+      "id": "omroep-tilburg-2026-12-15-bus-vrachtwagen-botsing",
+      "sourceId": "omroep-tilburg",
+      "sourceName": "Omroep Tilburg",
+      "category": "incident",
+      "publishedAt": "2026-12-15T13:20:00+01:00",
+      "title": {
+        "nl": "Flinke ravage na botsing tussen vrachtwagen en nieuwe stadsbus in Tilburg",
+        "en": "Heavy damage after collision between truck and new city bus in Tilburg",
+        "ru": "Сильные повреждения после столкновения грузовика и нового городского автобуса в Тилбурге"
+      },
+      "teaser": {
+        "nl": "Rond 13:20 op Zuiderkruisweg/Centaurusweg. Nieuwe elektrische IE TRAM zwaar beschadigd, geen passagiers. Chauffeurs nagekeken.",
+        "en": "Around 13:20 at Zuiderkruisweg/Centaurusweg. New electric IE TRAM heavily damaged, no passengers. Drivers checked.",
+        "ru": "Около 13:20 на Zuiderkruisweg/Centaurusweg. Новый электрический IE TRAM сильно повреждён, пассажиров нет. Водители осмотрены."
+      },
+      "langNote": "ui-translated",
+      "url": "https://www.omroeptilburg.nl/regio/tilburg/flinke-ravage-na-botsing-tussen-vrachtwagen-en-nieuwe-stadsbus-in-tilburg/",
+      "paywall": false,
+      "city": "Tilburg",
+      "area": "Zuiderkruisweg",
+      "tags": ["verkeer", "ongeval"]
+    },
+    {
+      "id": "omroep-tilburg-2026-12-15-etz-parkeerterrein",
+      "sourceId": "omroep-tilburg",
+      "sourceName": "Omroep Tilburg",
+      "category": "gemeente",
+      "publishedAt": "2026-12-15T00:00:00+01:00",
+      "title": {
+        "nl": "Nieuwe in- en uitrit parkeerterrein ETZ Elisabeth vanaf woensdag in gebruik",
+        "en": "New entrance and exit for ETZ Elisabeth car park from Wednesday",
+        "ru": "Новый въезд и выезд парковки ETZ Elisabeth с среды"
+      },
+      "teaser": {
+        "nl": "Vanaf woensdag 16 december via Hilvarenbeekseweg. Oude inrit Professor van Buchemlaan sluit. Kiss-en-ride werkzaamheden lopen nog.",
+        "en": "From Wednesday 16 December via Hilvarenbeekseweg. Old entrance on Professor van Buchemlaan closes. Kiss-and-ride works continue.",
+        "ru": "С среды 16 декабря через Hilvarenbeekseweg. Старый въезд на Professor van Buchemlaan закрывается. Работы на kiss-and-ride продолжаются."
+      },
+      "langNote": "ui-translated",
+      "url": "https://www.omroeptilburg.nl/regio/tilburg/nieuwe-in-en-uitrit-parkeerterrein/",
+      "paywall": false,
+      "city": "Tilburg",
+      "area": "ETZ Elisabeth",
+      "tags": ["verkeer", "ziekenhuis"]
+    },
+    {
+      "id": "omroep-tilburg-2026-12-15-motorleerling-laarveld",
+      "sourceId": "omroep-tilburg",
+      "sourceName": "Omroep Tilburg",
+      "category": "incident",
+      "publishedAt": "2026-12-15T00:00:00+01:00",
+      "title": {
+        "nl": "Motorleerling zwaargewond na botsing op Laarveld West",
+        "en": "Motorcycle student seriously injured after collision on Laarveld West",
+        "ru": "Ученик мотошколы тяжело ранен после столкновения на Laarveld West"
+      },
+      "teaser": {
+        "nl": "Maandagavond ernstig gewond na botsing met stilstaande aanhanger. Met spoed naar ziekenhuis. Oorzaak onbekend.",
+        "en": "Seriously injured Monday evening after colliding with a stationary trailer. Rushed to hospital. Cause unknown.",
+        "ru": "Серьёзно ранен в вечер понедельника после столкновения с стоящим прицепом. Срочно в больницу. Причина неизвестна."
+      },
+      "langNote": "ui-translated",
+      "url": "https://www.omroeptilburg.nl/regio/tilburg/motorleerling-zwaargewond-na-botsing-op-laarveld-west/",
+      "paywall": false,
+      "city": "Tilburg",
+      "area": "Laarveld West",
+      "tags": ["ongeval", "verkeer"]
+    },
+    {
+      "id": "omroep-brabant-2026-12-15-fc-tilburg-o11",
+      "sourceId": "omroep-brabant",
+      "sourceName": "Omroep Brabant",
+      "category": "cultuur",
+      "publishedAt": "2026-12-15T12:42:00+01:00",
+      "title": {
+        "nl": "O11-3 van FC Tilburg kampioen in tweede fase",
+        "en": "FC Tilburg O11-3 champions in second phase",
+        "ru": "O11-3 FC Tilburg чемпионы второй фазы"
+      },
+      "teaser": {
+        "nl": "Jeugdteam herstelde na moeizame start en werd kampioen fase twee. Blijven werken aan omgang met tegenslagen.",
+        "en": "Youth team recovered after a difficult start and became champions of phase two. Continue working on handling setbacks.",
+        "ru": "Молодёжная команда оправилась после трудного старта и стала чемпионом второй фазы. Продолжают работать над отношением к неудачам."
+      },
+      "langNote": "ui-translated",
+      "url": "https://www.omroepbrabant.nl/nieuws/6039010/o11-3-van-fc-tilburg-kampioen-in-tweede-fase",
+      "paywall": false,
+      "city": "Tilburg",
+      "tags": ["sport", "voetbal"]
+    },
+    {
+      "id": "gemeente-2026-12-14-lichtkunstwerk-gasthuisring",
+      "sourceId": "gemeente",
+      "sourceName": "Gemeente Tilburg",
+      "category": "cultuur",
+      "publishedAt": "2026-12-14T00:00:00+01:00",
+      "title": {
+        "nl": "Lichtkunstwerk in de voetgangerstunnel Gasthuisring",
+        "en": "Light artwork in the Gasthuisring pedestrian tunnel",
+        "ru": "Световое произведение в пешеходном туннеле Gasthuisring"
+      },
+      "teaser": {
+        "nl": "Voetgangerstunnel onder het spoor bij de Gasthuisring opgeknapt met bijzondere verlichting en spiegels.",
+        "en": "Pedestrian tunnel under the railway at Gasthuisring renovated with special lighting and mirrors.",
+        "ru": "Пешеходный туннель под железной дорогой у Gasthuisring отремонтирован с особой подсветкой и зеркалами."
+      },
+      "langNote": "ui-translated",
+      "url": "https://www.tilburg.nl/nieuws/item/lichtkunstwerk-in-de-voetgangerstunnel-gasthuisring/",
+      "paywall": false,
+      "city": "Tilburg",
+      "area": "Gasthuisring",
+      "tags": ["kunst", "openbare ruimte"]
+    },
+    {
+      "id": "gemeente-2026-12-11-nieuwe-dienstregeling-bussen",
       "sourceId": "gemeente",
       "sourceName": "Gemeente Tilburg",
       "category": "gemeente",
@@ -181,9 +205,9 @@
         "ru": "Новое расписание автобусов с 13 декабря"
       },
       "teaser": {
-        "nl": "Vanaf zondag 13 december start een nieuwe busdienstregeling met meer frequentie, elektrische bussen en nieuwe haltes om Tilburg beter bereikbaar te houden.",
-        "en": "From Sunday 13 December a new bus timetable starts with higher frequency, electric buses and new stops to keep Tilburg better accessible.",
-        "ru": "С воскресенья 13 декабря стартует новое расписание автобусов с большей частотой, электробусами и новыми остановками для лучшей доступности Тилбурга."
+        "nl": "Vanaf zondag 13 december vaker, later en naar meer gebieden. Elektrische HOV-bussen, meer verbindingen naar dorpen.",
+        "en": "From Sunday 13 December more frequent, later and to more areas. Electric HOV buses, more connections to villages.",
+        "ru": "С воскресенья 13 декабря чаще, позже и в больше районов. Электрические HOV-автобусы, больше связей с деревнями."
       },
       "langNote": "ui-translated",
       "url": "https://www.tilburg.nl/nieuws/item/nieuwe-dienstregeling-bussen-vanaf-13-december/",
