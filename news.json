@@ -1,1 +1,264 @@
-PLACEHOLDER
+{
+  "schema": "tilburg.news.v1",
+  "deliveryId": "ce3f2fed-d56b-4498-886c-29838f20ebe8",
+  "generatedAt": "2026-12-16T19:08:00+01:00",
+  "timezone": "Europe/Amsterdam",
+  "source": "Grok verified permalinks 19:08 Amsterdam",
+  "headline": {
+    "nl": "Tilburg: digitale diensten weer open, aanhouding na 600 cobra's",
+    "en": "Tilburg: digital services back online, arrest after 600 cobras",
+    "ru": "Тильбург: цифровые услуги снова работают, арест после 600 кобр"
+  },
+  "headlineLangNote": "ui-translated",
+  "itemCount": 11,
+  "items": [
+    {
+      "id": "omroep-tilburg-2026-12-16-cobra-aanhouding",
+      "sourceId": "omroep-tilburg",
+      "sourceName": "Omroep Tilburg",
+      "category": "incident",
+      "publishedAt": "2026-12-16T12:42:00+01:00",
+      "title": {
+        "nl": "Man (23) aangehouden na vondst van zeshonderd cobra’s in Tilburgse garagebox",
+        "en": "Man (23) arrested after discovery of six hundred cobras in Tilburg garage box",
+        "ru": "Мужчина (23) арестован после обнаружения шестисот кобр в гаражном боксе в Тильбурге"
+      },
+      "teaser": {
+        "nl": "Een 23-jarige man uit Tilburg is aangehouden na de vondst van 600 cobra’s in een garagebox aan de Bellinistraat. Zijn voorarrest is met veertien dagen verlengd.",
+        "en": "A 23-year-old man from Tilburg has been arrested after 600 cobras were found in a garage box on Bellinistraat. His pre-trial detention has been extended by fourteen days.",
+        "ru": "23-летний мужчина из Тильбурга арестован после обнаружения 600 кобр в гаражном боксе на Bellinistraat. Его предварительное заключение продлено на четырнадцать дней."
+      },
+      "langNote": "ui-translated",
+      "url": "https://www.omroeptilburg.nl/regio/tilburg/man-23-aangehouden-na-vondst-van-zeshonderd-cobras-in-tilburgse-garagebox/",
+      "paywall": false,
+      "city": "Tilburg",
+      "area": "Bellinistraat",
+      "tags": ["politie", "vuurwerk"]
+    },
+    {
+      "id": "omroep-brabant-2026-12-16-a58-file",
+      "sourceId": "omroep-brabant",
+      "sourceName": "Omroep Brabant",
+      "category": "incident",
+      "publishedAt": "2026-12-16T08:37:00+01:00",
+      "title": {
+        "nl": "Vrachtwagen met lekke band zorgde voor file op A58 bij Tilburg",
+        "en": "Truck with flat tire caused traffic jam on A58 near Tilburg",
+        "ru": "Грузовик с проколотой шиной вызвал пробку на A58 у Тильбурга"
+      },
+      "teaser": {
+        "nl": "Op de A58 stond woensdagochtend een file tussen Tilburg-Centrum Oost en Tilburg door een vrachtwagen met een lekke band. De rechterrijstrook was dicht.",
+        "en": "On Wednesday morning there was a traffic jam on the A58 between Tilburg-Centrum Oost and Tilburg due to a truck with a flat tire. The right lane was closed.",
+        "ru": "В среду утром на A58 между Tilburg-Centrum Oost и Тильбургом была пробка из-за грузовика с проколотой шиной. Правая полоса была закрыта."
+      },
+      "langNote": "ui-translated",
+      "url": "https://www.omroepbrabant.nl/nieuws/6039155/vrachtwagen-met-lekke-band-zorgde-voor-file-op-a58-bij-tilburg",
+      "paywall": false,
+      "city": "Tilburg",
+      "tags": ["verkeer", "A58"]
+    },
+    {
+      "id": "omroep-brabant-2026-12-16-stroomstoring-berkel",
+      "sourceId": "omroep-brabant",
+      "sourceName": "Omroep Brabant",
+      "category": "incident",
+      "publishedAt": "2026-12-16T01:36:00+01:00",
+      "title": {
+        "nl": "Stroomstoring in Berkel-Enschot: eindtijd nog vannacht verwacht",
+        "en": "Power outage in Berkel-Enschot: end time still expected tonight",
+        "ru": "Отключение электроэнергии в Berkel-Enschot: окончание всё ещё ожидается сегодня ночью"
+      },
+      "teaser": {
+        "nl": "In Berkel-Enschot is sinds de nacht van dinsdag op woensdag een stroomstoring in een deel van postcodegebied 5056. De netbeheerder verwachtte oplossing om tien uur.",
+        "en": "In Berkel-Enschot there has been a power outage since the night of Tuesday to Wednesday in part of postcode area 5056. The grid operator expected resolution by ten o'clock.",
+        "ru": "В Berkel-Enschot с ночи со вторника на среду было отключение электроэнергии в части почтового индекса 5056. Оператор сети ожидал устранения к десяти часам."
+      },
+      "langNote": "ui-translated",
+      "url": "https://www.omroepbrabant.nl/nieuws/6039129/stroomstoring-in-berkel-enschot-eindtijd-nog-vannacht-verwacht",
+      "paywall": false,
+      "city": "Berkel-Enschot",
+      "area": "postcode 5056",
+      "tags": ["stroom", "enexis"]
+    },
+    {
+      "id": "omroep-brabant-2026-12-15-microsoft-lek",
+      "sourceId": "omroep-brabant",
+      "sourceName": "Omroep Brabant",
+      "category": "omroep",
+      "publishedAt": "2026-12-15T20:58:00+01:00",
+      "title": {
+        "nl": "Tilburg hersteld van Microsoft-lek: website en balies woensdag weer open",
+        "en": "Tilburg recovered from Microsoft vulnerability: website and counters open again on Wednesday",
+        "ru": "Тильбург восстановился после уязвимости Microsoft: сайт и стойки снова открыты в среду"
+      },
+      "teaser": {
+        "nl": "Tilburgers kunnen vanaf woensdagochtend weer afspraken maken en aanvragen indienen via de gemeentewebsite. De gemeente haalde webformulieren uit voorzorg offline door een kwetsbaarheid bij Microsoft.",
+        "en": "Tilburgers can make appointments and submit applications via the municipality website again from Wednesday morning. The municipality took web forms offline as a precaution due to a Microsoft vulnerability.",
+        "ru": "Жители Тильбурга снова могут записываться на приём и подавать заявки через сайт муниципалитета с утра среды. Муниципалитет отключил веб-формы в качестве предосторожности из-за уязвимости Microsoft."
+      },
+      "langNote": "ui-translated",
+      "url": "https://www.omroepbrabant.nl/nieuws/6039114/tilburg-hersteld-van-microsoft-lek-website-en-balies-woensdag-weer-open",
+      "paywall": false,
+      "city": "Tilburg",
+      "tags": ["gemeente", "cyber"]
+    },
+    {
+      "id": "gemeente-2026-12-15-digitale-diensten",
+      "sourceId": "gemeente",
+      "sourceName": "Gemeente Tilburg",
+      "category": "gemeente",
+      "publishedAt": "2026-12-15T00:00:00+01:00",
+      "title": {
+        "nl": "Digitale diensten offline",
+        "en": "Digital services offline",
+        "ru": "Цифровые услуги offline"
+      },
+      "teaser": {
+        "nl": "Update 15 december: Na een incident op 11 december hebben we een deel van onze dienstverlening uit voorzorg offline gehaald. Woensdag 16 december starten we al onze dienstverlening weer op om 07:30 uur.",
+        "en": "Update 15 December: After an incident on 11 December we took part of our services offline as a precaution. On Wednesday 16 December we restart all our services at 07:30.",
+        "ru": "Обновление 15 декабря: После инцидента 11 декабря мы отключили часть наших услуг в качестве предосторожности. В среду 16 декабря мы возобновляем все услуги в 07:30."
+      },
+      "langNote": "ui-translated",
+      "url": "https://www.tilburg.nl/nieuws/item/digitale-diensten-offline/",
+      "paywall": false,
+      "city": "Tilburg",
+      "tags": ["dienstverlening", "cyber"]
+    },
+    {
+      "id": "gemeente-2026-12-15-telt-af",
+      "sourceId": "gemeente",
+      "sourceName": "Gemeente Tilburg",
+      "category": "gemeente",
+      "publishedAt": "2026-12-15T00:00:00+01:00",
+      "title": {
+        "nl": "Tilburg telt af met recordaantal activiteiten tijdens jaarwisseling",
+        "en": "Tilburg counts down with record number of activities during New Year's Eve",
+        "ru": "Тильбург встречает Новый год с рекордным числом мероприятий"
+      },
+      "teaser": {
+        "nl": "Met 28 buurtinitiatieven, twee jaarwisselingsshows en activiteiten verspreid door de hele gemeente maakt Tilburg zich op voor de jaarwisseling. Nooit eerder deden zoveel initiatiefnemers mee.",
+        "en": "With 28 neighbourhood initiatives, two New Year's shows and activities spread throughout the municipality, Tilburg is preparing for New Year's Eve. Never before have so many initiators participated.",
+        "ru": "С 28 районными инициативами, двумя новогодними шоу и мероприятиями по всему муниципалитету Тильбург готовится к встрече Нового года. Никогда раньше не участвовало так много инициаторов."
+      },
+      "langNote": "ui-translated",
+      "url": "https://www.tilburg.nl/nieuws/item/tilburg-telt-af-met-recordaantal-activiteiten-tijdens-jaarwisseling/",
+      "paywall": false,
+      "city": "Tilburg",
+      "tags": ["jaarwisseling", "evenement"]
+    },
+    {
+      "id": "gemeente-2026-12-15-maawmuur",
+      "sourceId": "gemeente",
+      "sourceName": "Gemeente Tilburg",
+      "category": "cultuur",
+      "publishedAt": "2026-12-15T00:00:00+01:00",
+      "title": {
+        "nl": "Maawmuur keert terug aan het Wilhelminakanaal",
+        "en": "Maawmuur returns to the Wilhelmina Canal",
+        "ru": "Maawmuur возвращается к каналу Wilhelmina"
+      },
+      "teaser": {
+        "nl": "Na vijf jaar afwezigheid keert de Maawmuur van kunstenares Miranda Poel terug in het Tilburgse straatbeeld. Het kunstwerk van 44 meter lang en 3 meter hoog krijgt een nieuwe plek aan het Wilhelminakanaal.",
+        "en": "After five years of absence, the Maawmuur by artist Miranda Poel returns to the Tilburg streetscape. The 44-metre-long and 3-metre-high artwork gets a new location along the Wilhelmina Canal.",
+        "ru": "После пяти лет отсутствия Maawmuur художницы Miranda Poel возвращается в уличный пейзаж Тильбурга. Произведение искусства длиной 44 метра и высотой 3 метра получает новое место у канала Wilhelmina."
+      },
+      "langNote": "ui-translated",
+      "url": "https://www.tilburg.nl/nieuws/item/maawmuur-keert-terug-aan-het-wilhelminakanaal/",
+      "paywall": false,
+      "city": "Tilburg",
+      "area": "Wilhelminakanaal",
+      "tags": ["kunst", "openbare ruimte"]
+    },
+    {
+      "id": "omroep-tilburg-2026-12-15-bus-botsing",
+      "sourceId": "omroep-tilburg",
+      "sourceName": "Omroep Tilburg",
+      "category": "incident",
+      "publishedAt": "2026-12-15T15:13:00+01:00",
+      "title": {
+        "nl": "Flinke ravage na botsing tussen vrachtwagen en nieuwe stadsbus in Tilburg",
+        "en": "Significant damage after collision between truck and new city bus in Tilburg",
+        "ru": "Значительные повреждения после столкновения грузовика и нового городского автобуса в Тильбурге"
+      },
+      "teaser": {
+        "nl": "Een vrachtwagen en een splinternieuwe elektrische stadsbus zijn dinsdagmiddag met elkaar in botsing gekomen op de kruising van de Zuiderkruisweg en de Centaurusweg. De zijkant van de bus is opengereten.",
+        "en": "A truck and a brand-new electric city bus collided on Tuesday afternoon at the intersection of Zuiderkruisweg and Centaurusweg. The side of the bus was ripped open.",
+        "ru": "Грузовик и совершенно новый электрический городской автобус столкнулись во вторник днём на пересечении Zuiderkruisweg и Centaurusweg. Бок автобуса был разорван."
+      },
+      "langNote": "ui-translated",
+      "url": "https://www.omroeptilburg.nl/regio/tilburg/flinke-ravage-na-botsing-tussen-vrachtwagen-en-nieuwe-stadsbus-in-tilburg/",
+      "paywall": false,
+      "city": "Tilburg",
+      "area": "Zuiderkruisweg / Centaurusweg",
+      "tags": ["verkeer", "bus"]
+    },
+    {
+      "id": "omroep-tilburg-2026-12-15-etz-parkeerterrein",
+      "sourceId": "omroep-tilburg",
+      "sourceName": "Omroep Tilburg",
+      "category": "omroep",
+      "publishedAt": "2026-12-15T00:00:00+01:00",
+      "title": {
+        "nl": "Nieuwe in- en uitrit parkeerterrein ETZ Elisabeth vanaf woensdag in gebruik",
+        "en": "New entrance and exit for ETZ Elisabeth car park in use from Wednesday",
+        "ru": "Новый въезд и выезд с парковки ETZ Elisabeth введён в эксплуатацию со среды"
+      },
+      "teaser": {
+        "nl": "De nieuwe in- en uitrit van het parkeerterrein bij het ETZ Elisabeth wordt woensdag 16 december geopend. De oude inrit aan de Professor van Buchemlaan sluit die dag.",
+        "en": "The new entrance and exit of the car park at ETZ Elisabeth opens on Wednesday 16 December. The old entrance on Professor van Buchemlaan closes that day.",
+        "ru": "Новый въезд и выезд с парковки у ETZ Elisabeth открывается в среду 16 декабря. Старый въезд на Professor van Buchemlaan закрывается в тот же день."
+      },
+      "langNote": "ui-translated",
+      "url": "https://www.omroeptilburg.nl/regio/tilburg/nieuwe-in-en-uitrit-parkeerterrein/",
+      "paywall": false,
+      "city": "Tilburg",
+      "area": "ETZ Elisabeth",
+      "tags": ["verkeer", "ziekenhuis"]
+    },
+    {
+      "id": "gemeente-2026-12-14-lichtkunstwerk",
+      "sourceId": "gemeente",
+      "sourceName": "Gemeente Tilburg",
+      "category": "cultuur",
+      "publishedAt": "2026-12-14T00:00:00+01:00",
+      "title": {
+        "nl": "Lichtkunstwerk in de voetgangerstunnel Gasthuisring",
+        "en": "Light artwork in the pedestrian tunnel Gasthuisring",
+        "ru": "Световая инсталляция в пешеходном тоннеле Gasthuisring"
+      },
+      "teaser": {
+        "nl": "De voetgangerstunnel onder het spoor bij de Gasthuisring is opgeknapt met een lichtkunstwerk. De tunnel is ingericht met bijzondere verlichting en spiegels.",
+        "en": "The pedestrian tunnel under the railway at Gasthuisring has been upgraded with a light artwork. The tunnel is equipped with special lighting and mirrors.",
+        "ru": "Пешеходный тоннель под железной дорогой у Gasthuisring обновлён световой инсталляцией. Тоннель оборудован специальной подсветкой и зеркалами."
+      },
+      "langNote": "ui-translated",
+      "url": "https://www.tilburg.nl/nieuws/item/lichtkunstwerk-in-de-voetgangerstunnel-gasthuisring/",
+      "paywall": false,
+      "city": "Tilburg",
+      "area": "Gasthuisring",
+      "tags": ["kunst", "openbare ruimte"]
+    },
+    {
+      "id": "gemeente-2026-12-14-tilburgerberaad",
+      "sourceId": "gemeente",
+      "sourceName": "Gemeente Tilburg",
+      "category": "gemeente",
+      "publishedAt": "2026-12-14T00:00:00+01:00",
+      "title": {
+        "nl": "Hoe gaat het verder met de adviezen van het Tilburgerberaad?",
+        "en": "What happens next with the advice of the Tilburgerberaad?",
+        "ru": "Что дальше с рекомендациями Tilburgerberaad?"
+      },
+      "teaser": {
+        "nl": "In 2025 dachten zo'n 120 Tilburgers tijdens het eerste Tilburgerberaad mee over de overstap naar duurzame energie. De gemeente heeft negen adviezen overgenomen of gedeeltelijk uitgewerkt.",
+        "en": "In 2025 about 120 Tilburgers thought along during the first Tilburgerberaad about the transition to sustainable energy. The municipality has adopted or partially elaborated nine pieces of advice.",
+        "ru": "В 2025 году около 120 жителей Тильбурга участвовали в первом Tilburgerberaad по переходу на устойчивую энергию. Муниципалитет принял или частично проработал девять рекомендаций."
+      },
+      "langNote": "ui-translated",
+      "url": "https://www.tilburg.nl/nieuws/item/hoe-gaat-het-verder-met-de-adviezen-van-het-tilburgerberaad/",
+      "paywall": false,
+      "city": "Tilburg",
+      "tags": ["energie", "participatie"]
+    }
+  ]
+}
