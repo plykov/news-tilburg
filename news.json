@@ -1,1 +1,216 @@
-PLACEHOLDER
+{
+  "schema": "tilburg.news.v1",
+  "deliveryId": "6b2d292e-3519-4b5a-bc9a-f341c903fb2a",
+  "generatedAt": "2026-12-17T19:09:55+01:00",
+  "timezone": "Europe/Amsterdam",
+  "source": "Grok verified permalinks 19:09 Amsterdam",
+  "headline": {
+    "nl": "Tilburg bereidt vuurwerkvrije jaarwisseling voor terwijl dienstverlening herstelt",
+    "en": "Tilburg prepares fireworks-free New Year while services recover",
+    "ru": "Тилбург готовится к Новому году без фейерверков, пока восстанавливаются услуги"
+  },
+  "headlineLangNote": "ui-translated",
+  "itemCount": 9,
+  "items": [
+    {
+      "id": "omroep-tilburg-2026-12-17-geen-vuurwerk",
+      "sourceId": "omroep-tilburg",
+      "sourceName": "Omroep Tilburg",
+      "category": "omroep",
+      "publishedAt": "2026-12-17T11:59:00+01:00",
+      "title": {
+        "nl": "Geen vuurwerk, toch feest? Zo luidt Tilburg het nieuwe jaar in",
+        "en": "No fireworks, still a party? How Tilburg rings in the new year",
+        "ru": "Без фейерверков, но с праздником? Как Тилбург встречает Новый год"
+      },
+      "teaser": {
+        "nl": "Sinds 1 augustus 2026 geldt een landelijk vuurwerkverbod. Tilburg organiseert twee jaarwisselingsshows en buurtactiviteiten om de jaarwisseling feestelijk te houden.",
+        "en": "A national fireworks ban has been in place since 1 August 2026. Tilburg is organising two New Year's shows and neighbourhood activities to keep the celebration festive.",
+        "ru": "С 1 августа 2026 года действует национальный запрет на фейерверки. Тилбург организует два шоу на Новый год и мероприятия в районах, чтобы праздник оставался весёлым."
+      },
+      "langNote": "ui-translated",
+      "url": "https://www.omroeptilburg.nl/regio/tilburg/geen-vuurwerk-toch-feest-zo-luidt-tilburg-het-nieuwe-jaar-in/",
+      "paywall": false,
+      "city": "Tilburg",
+      "tags": ["jaarwisseling", "vuurwerk"]
+    },
+    {
+      "id": "omroep-tilburg-2026-12-17-kunstschaatser",
+      "sourceId": "omroep-tilburg",
+      "sourceName": "Omroep Tilburg",
+      "category": "omroep",
+      "publishedAt": "2026-12-17T00:00:00+01:00",
+      "title": {
+        "nl": "Tilburgse kunstschaatser Julia van Dijk schittert als special guest bij Holiday on Ice",
+        "en": "Tilburg figure skater Julia van Dijk shines as special guest at Holiday on Ice",
+        "ru": "Тилбургская фигуристка Юлия ван Дейк блистает в качестве специального гостя на Holiday on Ice"
+      },
+      "teaser": {
+        "nl": "Na een periode van blessures staat de 20-jarige Tilburgse kunstschaatser Julia van Dijk weer op het ijs. Vrijdag is zij special guest bij Holiday on Ice in de Brabanthallen.",
+        "en": "After a period of injuries, 20-year-old Tilburg figure skater Julia van Dijk is back on the ice. On Friday she is a special guest at Holiday on Ice in the Brabanthallen.",
+        "ru": "После периода травм 20-летняя тилбургская фигуристка Юлия ван Дейк снова на льду. В пятницу она — специальный гость на Holiday on Ice в Brabanthallen."
+      },
+      "langNote": "ui-translated",
+      "url": "https://www.omroeptilburg.nl/sport/tilburgse-kunstschaatser-julia-van-dijk-schittert-als-special-guest-bij-holiday-on-ice/",
+      "paywall": false,
+      "city": "Tilburg",
+      "tags": ["sport", "kunstschaatsen"]
+    },
+    {
+      "id": "omroep-tilburg-2026-12-17-neushoorn",
+      "sourceId": "omroep-tilburg",
+      "sourceName": "Omroep Tilburg",
+      "category": "omroep",
+      "publishedAt": "2026-12-17T00:00:00+01:00",
+      "title": {
+        "nl": "Flink nieuws voor de Beekse Bergen: na zes jaar weer een breedlipneushoorn geboren",
+        "en": "Big news for Beekse Bergen: white rhino calf born after six years",
+        "ru": "Важные новости для Beekse Bergen: после шести лет родился детёныш белого носорога"
+      },
+      "teaser": {
+        "nl": "In Safaripark Beekse Bergen is op 15 december een mannelijk breedlipneushoornkalf geboren, de eerste sinds 2020. Moeder en kalf maken het goed.",
+        "en": "A male white rhino calf was born on 15 December at Safaripark Beekse Bergen, the first since 2020. Mother and calf are doing well.",
+        "ru": "15 декабря в сафари-парке Beekse Bergen родился детёныш белого носорога, первый с 2020 года. Мать и детёныш чувствуют себя хорошо."
+      },
+      "langNote": "ui-translated",
+      "url": "https://www.omroeptilburg.nl/regio/hilvarenbeek/flink-nieuws-voor-de-beekse-bergen-na-zes-jaar-weer-een-breedlipneushoorn-geboren/",
+      "paywall": false,
+      "city": "Hilvarenbeek",
+      "tags": ["dieren", "Beekse Bergen"]
+    },
+    {
+      "id": "omroep-brabant-2026-12-17-kerstmiddag",
+      "sourceId": "omroep-brabant",
+      "sourceName": "Omroep Brabant",
+      "category": "omroep",
+      "publishedAt": "2026-12-17T14:44:00+01:00",
+      "title": {
+        "nl": "Meer dan 250 mensen bij kerstmiddag voor senioren in Oisterwijk",
+        "en": "More than 250 people at Christmas afternoon for seniors in Oisterwijk",
+        "ru": "Более 250 человек на рождественском дне для пожилых в Ойстервейке"
+      },
+      "teaser": {
+        "nl": "Bij de 71e Senioren Kerstmiddag in Tiliander in Oisterwijk waren meer dan 250 mensen aanwezig. Er was muziek, eten en een loterij.",
+        "en": "More than 250 people attended the 71st Senior Christmas Afternoon at Tiliander in Oisterwijk. There was music, food and a lottery.",
+        "ru": "Более 250 человек посетили 71-й Рождественский день для пожилых в Tiliander в Ойстервейке. Были музыка, еда и лотерея."
+      },
+      "langNote": "ui-translated",
+      "url": "https://www.omroepbrabant.nl/nieuws/6039599/meer-dan-250-mensen-bij-kerstmiddag-voor-senioren-in-oisterwijk",
+      "paywall": false,
+      "city": "Oisterwijk",
+      "tags": ["senioren", "kerst"]
+    },
+    {
+      "id": "omroep-tilburg-2026-12-17-verreiker",
+      "sourceId": "omroep-tilburg",
+      "sourceName": "Omroep Tilburg",
+      "category": "incident",
+      "publishedAt": "2026-12-17T10:21:00+01:00",
+      "title": {
+        "nl": "Man gewond nadat verreiker tegen boom botst in Biest-Houtakker",
+        "en": "Man injured after telehandler crashes into tree in Biest-Houtakker",
+        "ru": "Мужчина получил травмы после столкновения погрузчика с деревом в Бист-Хаутаккере"
+      },
+      "teaser": {
+        "nl": "Een man raakte donderdagochtend gewond toen hij met zijn verreiker tegen een boom reed aan de Hakvoortseweg in Biest-Houtakker. Hij vloog door de voorruit en werd afgevoerd.",
+        "en": "A man was injured Thursday morning when his telehandler hit a tree on the Hakvoortseweg in Biest-Houtakker. He flew through the windshield and was taken away.",
+        "ru": "Мужчина получил травмы в четверг утром, когда его погрузчик врезался в дерево на улице Hakvoortseweg в Бист-Хаутаккере. Он вылетел через лобовое стекло и был увезён."
+      },
+      "langNote": "ui-translated",
+      "url": "https://www.omroeptilburg.nl/regio/hilvarenbeek/man-gewond-nadat-verreiker-tegen-boom-botst-in-biest-houtakker/",
+      "paywall": false,
+      "city": "Hilvarenbeek",
+      "area": "Biest-Houtakker",
+      "tags": ["ongeval"]
+    },
+    {
+      "id": "gemeente-2026-12-16-dienstverlening",
+      "sourceId": "gemeente",
+      "sourceName": "Gemeente Tilburg",
+      "category": "gemeente",
+      "publishedAt": "2026-12-16T00:00:00+01:00",
+      "title": {
+        "nl": "Dienstverlening weer opgestart",
+        "en": "Services restarted",
+        "ru": "Услуги снова запущены"
+      },
+      "teaser": {
+        "nl": "Na een incident op 11 december is de dienstverlening woensdag 16 december om 07:30 uur weer opgestart. De balies en digitale diensten werken weer.",
+        "en": "After an incident on 11 December, services restarted on Wednesday 16 December at 07:30. Counters and digital services are working again.",
+        "ru": "После инцидента 11 декабря услуги были снова запущены в среду 16 декабря в 07:30. Приёмные и цифровые услуги снова работают."
+      },
+      "langNote": "ui-translated",
+      "url": "https://www.tilburg.nl/nieuws/item/diensverlening-weer-opgestart/",
+      "paywall": false,
+      "city": "Tilburg",
+      "tags": ["dienstverlening"]
+    },
+    {
+      "id": "omroep-tilburg-2026-12-16-cobras",
+      "sourceId": "omroep-tilburg",
+      "sourceName": "Omroep Tilburg",
+      "category": "incident",
+      "publishedAt": "2026-12-16T12:42:00+01:00",
+      "title": {
+        "nl": "Man (23) aangehouden na vondst van zeshonderd cobra’s in Tilburgse garagebox",
+        "en": "Man (23) arrested after discovery of six hundred cobras in Tilburg garage box",
+        "ru": "Мужчина (23) арестован после обнаружения шестисот кобр в гаражном боксе в Тилбурге"
+      },
+      "teaser": {
+        "nl": "Een 23-jarige man uit Tilburg is aangehouden na de vondst van 600 cobra’s in een garagebox aan de Bellinistraat. Het illegale vuurwerk is in beslag genomen.",
+        "en": "A 23-year-old man from Tilburg has been arrested after 600 cobras were found in a garage box on Bellinistraat. The illegal fireworks have been seized.",
+        "ru": "23-летний мужчина из Тилбурга арестован после обнаружения 600 кобр в гаражном боксе на улице Bellinistraat. Нелегальные фейерверки изъяты."
+      },
+      "langNote": "ui-translated",
+      "url": "https://www.omroeptilburg.nl/regio/tilburg/man-23-aangehouden-na-vondst-van-zeshonderd-cobras-in-tilburgse-garagebox/",
+      "paywall": false,
+      "city": "Tilburg",
+      "area": "Bellinistraat",
+      "tags": ["vuurwerk", "politie"]
+    },
+    {
+      "id": "gemeente-2026-12-15-maawmuur",
+      "sourceId": "gemeente",
+      "sourceName": "Gemeente Tilburg",
+      "category": "cultuur",
+      "publishedAt": "2026-12-15T00:00:00+01:00",
+      "title": {
+        "nl": "Maawmuur keert terug aan het Wilhelminakanaal",
+        "en": "Maawmuur returns to the Wilhelmina Canal",
+        "ru": "Маавмуур возвращается к каналу Вильгельмины"
+      },
+      "teaser": {
+        "nl": "Na vijf jaar afwezigheid keert de Maawmuur van kunstenares Miranda Poel terug. Het 44 meter lange kunstwerk krijgt een nieuwe plek aan het Wilhelminakanaal.",
+        "en": "After five years of absence, the Maawmuur by artist Miranda Poel is returning. The 44-metre artwork gets a new location along the Wilhelmina Canal.",
+        "ru": "После пяти лет отсутствия возвращается Маавмуур художницы Миранды Поэль. 44-метровое произведение получает новое место у канала Вильгельмины."
+      },
+      "langNote": "ui-translated",
+      "url": "https://www.tilburg.nl/nieuws/item/maawmuur-keert-terug-aan-het-wilhelminakanaal/",
+      "paywall": false,
+      "city": "Tilburg",
+      "tags": ["kunst", "cultuur"]
+    },
+    {
+      "id": "gemeente-2026-12-15-telt-af",
+      "sourceId": "gemeente",
+      "sourceName": "Gemeente Tilburg",
+      "category": "gemeente",
+      "publishedAt": "2026-12-15T00:00:00+01:00",
+      "title": {
+        "nl": "Tilburg telt af met recordaantal activiteiten tijdens jaarwisseling",
+        "en": "Tilburg counts down with record number of activities during New Year's",
+        "ru": "Тилбург отсчитывает Новый год с рекордным числом мероприятий"
+      },
+      "teaser": {
+        "nl": "Met 28 buurtinitiatieven, twee shows en activiteiten in de hele gemeente maakt Tilburg zich op voor de jaarwisseling. Nooit eerder deden zoveel initiatiefnemers mee.",
+        "en": "With 28 neighbourhood initiatives, two shows and activities across the municipality, Tilburg is preparing for New Year's. Never before have so many organisers taken part.",
+        "ru": "С 28 инициативами в районах, двумя шоу и мероприятиями по всему муниципалитету Тилбург готовится к Новому году. Никогда раньше не участвовало так много организаторов."
+      },
+      "langNote": "ui-translated",
+      "url": "https://www.tilburg.nl/nieuws/item/tilburg-telt-af-met-recordaantal-activiteiten-tijdens-jaarwisseling/",
+      "paywall": false,
+      "city": "Tilburg",
+      "tags": ["jaarwisseling"]
+    }
+  ]
+}
