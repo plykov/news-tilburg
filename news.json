@@ -1,0 +1,200 @@
+{
+  "schema": "tilburg.news.v1",
+  "deliveryId": "7fd7cde8-c379-41cd-ba4f-b4b02e36044d",
+  "generatedAt": "2026-12-18T19:09:43+01:00",
+  "timezone": "Europe/Amsterdam",
+  "source": "Grok verified permalinks 19:09 Amsterdam",
+  "headline": {
+    "nl": "Tilburg: dienstverlening hersteld, record jaarwisseling en lokale incidenten",
+    "en": "Tilburg: services restored, record New Year’s Eve events and local incidents",
+    "ru": "Тильбург: услуги восстановлены, рекордное число новогодних мероприятий и местные инциденты"
+  },
+  "headlineLangNote": "ui-translated",
+  "itemCount": 10,
+  "items": [
+    {
+      "id": "omroep-tilburg-2026-12-18-auto-vlammen-udenhout",
+      "sourceId": "omroep-tilburg",
+      "sourceName": "Omroep Tilburg",
+      "category": "incident",
+      "publishedAt": "2026-12-18T07:30:00+01:00",
+      "title": {
+        "nl": "Auto gaat op in vlammen na uitval op N65 bij Udenhout"
+      },
+      "teaser": {
+        "nl": "Een automobilist kwam vrijdagochtend met pech te staan in Udenhout. Kort daarna vatte de auto vlam; de bestuurder kon op tijd uitstappen en de brandweer bluste het vuur."
+      },
+      "langNote": "source-nl",
+      "url": "https://www.omroeptilburg.nl/regio/tilburg/berkel-enschot-udenhout/udenhout/auto-gaat-op-in-vlammen-na-uitval-op-n65-bij-udenhout/",
+      "paywall": false,
+      "city": "Udenhout",
+      "tags": ["incident", "brand", "verkeer"]
+    },
+    {
+      "id": "omroep-tilburg-2026-12-17-kunstschaats-julia-van-dijk",
+      "sourceId": "omroep-tilburg",
+      "sourceName": "Omroep Tilburg",
+      "category": "omroep",
+      "publishedAt": "2026-12-17T12:00:00+01:00",
+      "title": {
+        "nl": "Tilburgse kunstschaatser Julia van Dijk schittert als special guest bij Holiday on Ice"
+      },
+      "teaser": {
+        "nl": "Na blessures en tegenslagen staat Julia van Dijk (20) weer op het ijs. Op 18 december treedt ze op als special guest bij Holiday on Ice in de Brabanthallen."
+      },
+      "langNote": "source-nl",
+      "url": "https://www.omroeptilburg.nl/sport/tilburgse-kunstschaatser-julia-van-dijk-schittert-als-special-guest-bij-holiday-on-ice/",
+      "paywall": false,
+      "city": "Tilburg",
+      "tags": ["sport", "kunstschaatsen"]
+    },
+    {
+      "id": "omroep-tilburg-2026-12-17-geen-vuurwerk-feest",
+      "sourceId": "omroep-tilburg",
+      "sourceName": "Omroep Tilburg",
+      "category": "omroep",
+      "publishedAt": "2026-12-17T11:59:00+01:00",
+      "title": {
+        "nl": "Geen vuurwerk, toch feest? Zo luidt Tilburg het nieuwe jaar in"
+      },
+      "teaser": {
+        "nl": "Met het landelijke vuurwerkverbod organiseert Tilburg twee jaarwisselingsshows en steunt buurtinitiatieven. De gemeente zet in op theater, licht en ontmoeting in plaats van consumentenvuurwerk."
+      },
+      "langNote": "source-nl",
+      "url": "https://www.omroeptilburg.nl/regio/tilburg/geen-vuurwerk-toch-feest-zo-luidt-tilburg-het-nieuwe-jaar-in/",
+      "paywall": false,
+      "city": "Tilburg",
+      "tags": ["jaarwisseling", "vuurwerk"]
+    },
+    {
+      "id": "gemeente-2026-12-16-dienstverlening-opgestart",
+      "sourceId": "gemeente",
+      "sourceName": "Gemeente Tilburg",
+      "category": "gemeente",
+      "publishedAt": "2026-12-16T07:30:00+01:00",
+      "title": {
+        "nl": "Dienstverlening weer opgestart"
+      },
+      "teaser": {
+        "nl": "Na een incident op 11 december is een deel van de dienstverlening offline gehaald. Op 16 december om 07:30 uur is alles weer opgestart; balies en digitale diensten werken weer."
+      },
+      "langNote": "source-nl",
+      "url": "https://www.tilburg.nl/nieuws/item/diensverlening-weer-opgestart/",
+      "paywall": false,
+      "city": "Tilburg",
+      "tags": ["dienstverlening", "incident"]
+    },
+    {
+      "id": "omroep-tilburg-2026-12-16-man-aangehouden-cobras",
+      "sourceId": "omroep-tilburg",
+      "sourceName": "Omroep Tilburg",
+      "category": "incident",
+      "publishedAt": "2026-12-16T12:00:00+01:00",
+      "title": {
+        "nl": "Man (23) aangehouden na vondst van zeshonderd cobra’s in Tilburgse garagebox"
+      },
+      "teaser": {
+        "nl": "Een 23-jarige man uit Tilburg is aangehouden na de vondst van 600 cobra’s in een garagebox aan de Bellinistraat. Het illegale vuurwerk is in beslag genomen."
+      },
+      "langNote": "source-nl",
+      "url": "https://www.omroeptilburg.nl/regio/tilburg/man-23-aangehouden-na-vondst-van-zeshonderd-cobras-in-tilburgse-garagebox/",
+      "paywall": false,
+      "city": "Tilburg",
+      "area": "Bellinistraat",
+      "tags": ["incident", "vuurwerk", "politie"]
+    },
+    {
+      "id": "gemeente-2026-12-15-maawmuur-terug",
+      "sourceId": "gemeente",
+      "sourceName": "Gemeente Tilburg",
+      "category": "cultuur",
+      "publishedAt": "2026-12-15T00:00:00+01:00",
+      "title": {
+        "nl": "Maawmuur keert terug aan het Wilhelminakanaal"
+      },
+      "teaser": {
+        "nl": "Na vijf jaar afwezigheid keert de Maawmuur van Miranda Poel terug. Het 44 meter lange kunstwerk krijgt een nieuwe plek aan het Wilhelminakanaal."
+      },
+      "langNote": "source-nl",
+      "url": "https://www.tilburg.nl/nieuws/item/maawmuur-keert-terug-aan-het-wilhelminakanaal/",
+      "paywall": false,
+      "city": "Tilburg",
+      "tags": ["kunst", "cultuur"]
+    },
+    {
+      "id": "gemeente-2026-12-15-tilburg-telt-af-record",
+      "sourceId": "gemeente",
+      "sourceName": "Gemeente Tilburg",
+      "category": "gemeente",
+      "publishedAt": "2026-12-15T00:00:00+01:00",
+      "title": {
+        "nl": "Tilburg telt af met recordaantal activiteiten tijdens jaarwisseling"
+      },
+      "teaser": {
+        "nl": "Met 28 buurtinitiatieven, twee shows en activiteiten in de hele gemeente bereidt Tilburg zich voor op de jaarwisseling. Nooit eerder deden zoveel initiatiefnemers mee."
+      },
+      "langNote": "source-nl",
+      "url": "https://www.tilburg.nl/nieuws/item/tilburg-telt-af-met-recordaantal-activiteiten-tijdens-jaarwisseling/",
+      "paywall": false,
+      "city": "Tilburg",
+      "tags": ["jaarwisseling", "evenement"]
+    },
+    {
+      "id": "omroep-tilburg-2026-12-15-ravage-bus-vrachtwagen",
+      "sourceId": "omroep-tilburg",
+      "sourceName": "Omroep Tilburg",
+      "category": "incident",
+      "publishedAt": "2026-12-15T13:20:00+01:00",
+      "title": {
+        "nl": "Flinke ravage na botsing tussen vrachtwagen en nieuwe stadsbus in Tilburg"
+      },
+      "teaser": {
+        "nl": "Een vrachtwagen en een nieuwe elektrische stadsbus botsten op de Zuiderkruisweg. De zijkant van de bus scheurde open; beide chauffeurs zijn nagekeken."
+      },
+      "langNote": "source-nl",
+      "url": "https://www.omroeptilburg.nl/regio/tilburg/flinke-ravage-na-botsing-tussen-vrachtwagen-en-nieuwe-stadsbus-in-tilburg/",
+      "paywall": false,
+      "city": "Tilburg",
+      "area": "Zuiderkruisweg / Centaurusweg",
+      "tags": ["incident", "verkeer"]
+    },
+    {
+      "id": "gemeente-2026-12-14-lichtkunstwerk-gasthuisring",
+      "sourceId": "gemeente",
+      "sourceName": "Gemeente Tilburg",
+      "category": "cultuur",
+      "publishedAt": "2026-12-14T00:00:00+01:00",
+      "title": {
+        "nl": "Lichtkunstwerk in de voetgangerstunnel Gasthuisring"
+      },
+      "teaser": {
+        "nl": "De voetgangerstunnel onder het spoor bij de Gasthuisring is opgeknapt met een lichtkunstwerk van Atelier Lek, met verlichting uit de vloer en spiegels."
+      },
+      "langNote": "source-nl",
+      "url": "https://www.tilburg.nl/nieuws/item/lichtkunstwerk-in-de-voetgangerstunnel-gasthuisring/",
+      "paywall": false,
+      "city": "Tilburg",
+      "area": "Gasthuisring",
+      "tags": ["kunst", "openbare ruimte"]
+    },
+    {
+      "id": "gemeente-2026-12-11-stadsforum-schade",
+      "sourceId": "gemeente",
+      "sourceName": "Gemeente Tilburg",
+      "category": "gemeente",
+      "publishedAt": "2026-12-11T00:00:00+01:00",
+      "title": {
+        "nl": "Vervolgstap in aanpak schade rijbaan Stadsforum"
+      },
+      "teaser": {
+        "nl": "Onderzoek toont dat de constructie van de rijbaan onvoldoende sterk is. Nieuwe constructies worden onderzocht; tijdelijke reparaties waarborgen de veiligheid."
+      },
+      "langNote": "source-nl",
+      "url": "https://www.tilburg.nl/nieuws/item/vervolgstap-in-aanpak-schade-rijbaan-stadsforum/",
+      "paywall": false,
+      "city": "Tilburg",
+      "area": "Stadsforum",
+      "tags": ["infrastructuur", "onderhoud"]
+    }
+  ]
+}
