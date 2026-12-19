@@ -1,1 +1,239 @@
-PLACEHOLDER_FULL
+{
+  "schema": "tilburg.news.v1",
+  "deliveryId": "8058b866-8a61-4c99-b56c-868fb03f3b6c",
+  "generatedAt": "2026-12-19T20:18:00+01:00",
+  "timezone": "Europe/Amsterdam",
+  "source": "Grok verified permalinks 20:18 Amsterdam",
+  "headline": {
+    "nl": "Minderjarige pleegt twee pizza-overvallen in Tilburg; Strandbad Rauwbraken wordt opgeknapt",
+    "en": "Minor commits two pizza robberies in Tilburg; Strandbad Rauwbraken gets maintenance",
+    "ru": "Несовершеннолетний совершил два ограбления пиццерий в Тилбурге; Strandbad Rauwbraken ремонтируют"
+  },
+  "headlineLangNote": "ui-translated",
+  "itemCount": 10,
+  "items": [
+    {
+      "id": "omroep-brabant-2026-12-19-pizzaovervallen",
+      "sourceId": "omroep-brabant",
+      "sourceName": "Omroep Brabant",
+      "category": "incident",
+      "publishedAt": "2026-12-19T12:10:00+01:00",
+      "title": {
+        "nl": "Van ene pizzazaak naar andere: jongen pleegt twee overvallen op één avond",
+        "en": "From one pizza place to the other: boy commits two robberies in one evening",
+        "ru": "От одной пиццерии к другой: парень совершил два ограбления за один вечер"
+      },
+      "teaser": {
+        "nl": "Een minderjarige jongen in Tilburg probeerde vrijdagavond twee pizzeria's te overvallen. Bij de tweede lukte het hem de kassa leeg te halen; hij is aangehouden.",
+        "en": "A minor in Tilburg tried to rob two pizzerias on Friday evening. He succeeded at the second and was arrested.",
+        "ru": "Несовершеннолетний в Тилбурге вечером в пятницу пытался ограбить две пиццерии. Во второй ему удалось забрать кассу; его задержали."
+      },
+      "langNote": "ui-translated",
+      "url": "https://www.omroepbrabant.nl/nieuws/6039871/van-ene-pizzazaak-naar-andere-jongen-pleegt-twee-overvallen-op-een-avond",
+      "paywall": false,
+      "city": "Tilburg",
+      "tags": ["politie", "overval"]
+    },
+    {
+      "id": "omroep-tilburg-2026-12-18-auto-vlammen-udenhout",
+      "sourceId": "omroep-tilburg",
+      "sourceName": "Omroep Tilburg",
+      "category": "incident",
+      "publishedAt": "2026-12-18T00:00:00+01:00",
+      "title": {
+        "nl": "Auto gaat op in vlammen na uitval op N65 bij Udenhout",
+        "en": "Car catches fire after breakdown on N65 near Udenhout",
+        "ru": "Автомобиль загорелся после поломки на N65 у Уденхаута"
+      },
+      "teaser": {
+        "nl": "Een automobilist kwam vrijdagochtend met pech te staan in Udenhout. Kort daarna vatte de auto vlam en brandde volledig uit.",
+        "en": "A driver broke down Friday morning in Udenhout. Shortly after, the car caught fire and was completely destroyed.",
+        "ru": "Водитель сломался утром в пятницу в Уденхауте. Вскоре машина загорелась и полностью сгорела."
+      },
+      "langNote": "ui-translated",
+      "url": "https://www.omroeptilburg.nl/regio/tilburg/berkel-enschot-udenhout/udenhout/auto-gaat-op-in-vlammen-na-uitval-op-n65-bij-udenhout/",
+      "paywall": false,
+      "city": "Udenhout",
+      "area": "Kreitenmolenstraat",
+      "tags": ["brand", "auto"]
+    },
+    {
+      "id": "gemeente-2026-12-18-strandbad-rauwbraken",
+      "sourceId": "gemeente",
+      "sourceName": "Gemeente Tilburg",
+      "category": "gemeente",
+      "publishedAt": "2026-12-18T00:00:00+01:00",
+      "title": {
+        "nl": "Vernieuwing en onderhoud Strandbad Rauwbraken",
+        "en": "Renovation and maintenance of Strandbad Rauwbraken",
+        "ru": "Обновление и обслуживание Strandbad Rauwbraken"
+      },
+      "teaser": {
+        "nl": "Voor het zwemseizoen 2027 krijgt Strandbad Rauwbraken in Berkel-Enschot een onderhoudsbeurt, inclusief renovatie van de damwand.",
+        "en": "Before the 2027 swimming season, Strandbad Rauwbraken in Berkel-Enschot will undergo maintenance, including renovation of the sheet pile wall.",
+        "ru": "Перед купальным сезоном 2027 Strandbad Rauwbraken в Беркел-Энсхоте пройдёт обслуживание, включая ремонт шпунтовой стенки."
+      },
+      "langNote": "ui-translated",
+      "url": "https://www.tilburg.nl/nieuws/item/vernieuwing-en-onderhoud-strandbad-rauwbraken/",
+      "paywall": false,
+      "city": "Berkel-Enschot",
+      "tags": ["zwembad", "onderhoud"]
+    },
+    {
+      "id": "omroep-tilburg-2026-12-17-julia-van-dijk",
+      "sourceId": "omroep-tilburg",
+      "sourceName": "Omroep Tilburg",
+      "category": "cultuur",
+      "publishedAt": "2026-12-17T16:31:00+01:00",
+      "title": {
+        "nl": "Tilburgse kunstschaatser Julia van Dijk schittert als special guest bij Holiday on Ice",
+        "en": "Tilburg figure skater Julia van Dijk shines as special guest at Holiday on Ice",
+        "ru": "Тилбургская фигуристка Юлия ван Дейк блистает в качестве специального гостя на Holiday on Ice"
+      },
+      "teaser": {
+        "nl": "Na blessures staat de 20-jarige Julia van Dijk weer op het ijs en is vrijdag 18 december special guest bij Holiday on Ice in de Brabanthallen.",
+        "en": "After injuries, 20-year-old Julia van Dijk is back on the ice and was a special guest at Holiday on Ice on Friday 18 December.",
+        "ru": "После травм 20-летняя Юлия ван Дейк снова на льду и в пятницу 18 декабря была специальным гостем Holiday on Ice."
+      },
+      "langNote": "ui-translated",
+      "url": "https://www.omroeptilburg.nl/sport/tilburgse-kunstschaatser-julia-van-dijk-schittert-als-special-guest-bij-holiday-on-ice/",
+      "paywall": false,
+      "city": "Tilburg",
+      "tags": ["sport", "schaatsen"]
+    },
+    {
+      "id": "omroep-brabant-2026-12-17-gool",
+      "sourceId": "omroep-brabant",
+      "sourceName": "Omroep Brabant",
+      "category": "omroep",
+      "publishedAt": "2026-12-17T20:00:00+01:00",
+      "title": {
+        "nl": "'Gôol': dit dorp krijgt tweetalige plaatsnaamborden",
+        "en": "'Gôol': this village gets bilingual place-name signs",
+        "ru": "'Gôol': этот посёлок получит двуязычные указатели"
+      },
+      "teaser": {
+        "nl": "Goirle krijgt volgend jaar plaatsnaamborden met zowel 'Goirle' als 'Gôol'. Het is een overwinning voor liefhebbers van het Brabantse dialect.",
+        "en": "Goirle will get place-name signs next year with both 'Goirle' and 'Gôol'. It is a win for fans of the Brabant dialect.",
+        "ru": "В Гойрле в следующем году появятся указатели с 'Goirle' и 'Gôol'. Это победа любителей брабантского диалекта."
+      },
+      "langNote": "ui-translated",
+      "url": "https://www.omroepbrabant.nl/nieuws/6039397/gool-dit-dorp-krijgt-tweetalige-plaatsnaamborden",
+      "paywall": false,
+      "city": "Goirle",
+      "tags": ["dialect", "plaatsnamen"]
+    },
+    {
+      "id": "omroep-tilburg-2026-12-17-geen-vuurwerk",
+      "sourceId": "omroep-tilburg",
+      "sourceName": "Omroep Tilburg",
+      "category": "omroep",
+      "publishedAt": "2026-12-17T11:59:00+01:00",
+      "title": {
+        "nl": "Geen vuurwerk, toch feest? Zo luidt Tilburg het nieuwe jaar in",
+        "en": "No fireworks, still a party? This is how Tilburg rings in the new year",
+        "ru": "Без фейерверков, но с праздником? Так Тилбург встречает Новый год"
+      },
+      "teaser": {
+        "nl": "Onder het landelijke vuurwerkverbod organiseert Tilburg twee jaarwisselingsshows en tientallen buurtactiviteiten.",
+        "en": "Under the national fireworks ban, Tilburg organises two New Year's shows and dozens of neighbourhood activities.",
+        "ru": "При общенациональном запрете фейерверков Тилбург организует два шоу на Новый год и десятки районных мероприятий."
+      },
+      "langNote": "ui-translated",
+      "url": "https://www.omroeptilburg.nl/regio/tilburg/geen-vuurwerk-toch-feest-zo-luidt-tilburg-het-nieuwe-jaar-in/",
+      "paywall": false,
+      "city": "Tilburg",
+      "tags": ["jaarwisseling", "vuurwerk"]
+    },
+    {
+      "id": "gemeente-2026-12-16-dienstverlening",
+      "sourceId": "gemeente",
+      "sourceName": "Gemeente Tilburg",
+      "category": "gemeente",
+      "publishedAt": "2026-12-16T00:00:00+01:00",
+      "title": {
+        "nl": "Dienstverlening weer opgestart",
+        "en": "Services restarted",
+        "ru": "Услуги снова запущены"
+      },
+      "teaser": {
+        "nl": "Na een incident op 11 december is een deel van de gemeentelijke dienstverlening weer online sinds woensdag 16 december 07:30 uur.",
+        "en": "After an incident on 11 December, part of the municipal services came back online on Wednesday 16 December at 07:30.",
+        "ru": "После инцидента 11 декабря часть муниципальных услуг снова доступна с среды 16 декабря с 07:30."
+      },
+      "langNote": "ui-translated",
+      "url": "https://www.tilburg.nl/nieuws/item/diensverlening-weer-opgestart/",
+      "paywall": false,
+      "city": "Tilburg",
+      "tags": ["dienstverlening"]
+    },
+    {
+      "id": "omroep-tilburg-2026-12-16-cobra",
+      "sourceId": "omroep-tilburg",
+      "sourceName": "Omroep Tilburg",
+      "category": "incident",
+      "publishedAt": "2026-12-16T12:42:00+01:00",
+      "title": {
+        "nl": "Man (23) aangehouden na vondst van zeshonderd cobra’s in Tilburgse garagebox",
+        "en": "Man (23) arrested after discovery of six hundred cobras in Tilburg garage box",
+        "ru": "Мужчина (23) арестован после обнаружения шестисот кобр в гараже в Тилбурге"
+      },
+      "teaser": {
+        "nl": "Een 23-jarige man is aangehouden nadat politie 600 cobra’s vond in een garagebox aan de Bellinistraat. Zijn voorarrest is verlengd.",
+        "en": "A 23-year-old man was arrested after police found 600 cobras in a garage box on Bellinistraat. His pre-trial detention has been extended.",
+        "ru": "23-летний мужчина арестован после того, как полиция нашла 600 кобр в гараже на Bellinistraat. Его предварительное заключение продлено."
+      },
+      "langNote": "ui-translated",
+      "url": "https://www.omroeptilburg.nl/regio/tilburg/man-23-aangehouden-na-vondst-van-zeshonderd-cobras-in-tilburgse-garagebox/",
+      "paywall": false,
+      "city": "Tilburg",
+      "area": "Bellinistraat",
+      "tags": ["vuurwerk", "politie"]
+    },
+    {
+      "id": "gemeente-2026-12-15-maawmuur",
+      "sourceId": "gemeente",
+      "sourceName": "Gemeente Tilburg",
+      "category": "gemeente",
+      "publishedAt": "2026-12-15T00:00:00+01:00",
+      "title": {
+        "nl": "Maawmuur keert terug aan het Wilhelminakanaal",
+        "en": "Maawmuur returns to the Wilhelmina Canal",
+        "ru": "Maawmuur возвращается к каналу Вильгельмины"
+      },
+      "teaser": {
+        "nl": "Na vijf jaar afwezigheid keert het 44 meter lange kunstwerk Maawmuur van Miranda Poel terug aan het Wilhelminakanaal.",
+        "en": "After five years of absence, the 44-metre artwork Maawmuur by Miranda Poel returns to the Wilhelmina Canal.",
+        "ru": "После пяти лет отсутствия 44-метровая работа Maawmuur Миранды Пул возвращается к каналу Вильгельмины."
+      },
+      "langNote": "ui-translated",
+      "url": "https://www.tilburg.nl/nieuws/item/maawmuur-keert-terug-aan-het-wilhelminakanaal/",
+      "paywall": false,
+      "city": "Tilburg",
+      "area": "Wilhelminakanaal",
+      "tags": ["kunst", "openbare ruimte"]
+    },
+    {
+      "id": "gemeente-2026-12-15-telt-af",
+      "sourceId": "gemeente",
+      "sourceName": "Gemeente Tilburg",
+      "category": "gemeente",
+      "publishedAt": "2026-12-15T00:00:00+01:00",
+      "title": {
+        "nl": "Tilburg telt af met recordaantal activiteiten tijdens jaarwisseling",
+        "en": "Tilburg counts down with a record number of activities during New Year's",
+        "ru": "Тилбург встречает Новый год рекордным количеством мероприятий"
+      },
+      "teaser": {
+        "nl": "Met 28 buurtinitiatieven en twee shows maakt Tilburg zich op voor de jaarwisseling. Nooit eerder deden zoveel initiatiefnemers mee.",
+        "en": "With 28 neighbourhood initiatives and two shows, Tilburg prepares for New Year's. Never before have so many organisers participated.",
+        "ru": "С 28 районными инициативами и двумя шоу Тилбург готовится к Новому году. Никогда раньше не участвовало столько организаторов."
+      },
+      "langNote": "ui-translated",
+      "url": "https://www.tilburg.nl/nieuws/item/tilburg-telt-af-met-recordaantal-activiteiten-tijdens-jaarwisseling/",
+      "paywall": false,
+      "city": "Tilburg",
+      "tags": ["jaarwisseling", "evenementen"]
+    }
+  ]
+}
