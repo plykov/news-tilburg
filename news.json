@@ -1,38 +1,101 @@
 {
   "schema": "tilburg.news.v1",
-  "deliveryId": "beeceb5f-7a3c-476a-851b-606da4a7e27c",
-  "generatedAt": "2026-12-20T19:09:00+01:00",
+  "deliveryId": "3962d297-d189-42bc-a428-ff88d3464747",
+  "generatedAt": "2026-12-21T19:09:00+01:00",
   "timezone": "Europe/Amsterdam",
   "source": "Grok verified permalinks 19:09 Amsterdam",
   "headline": {
-    "nl": "Tilburg telt af zonder vuurwerk en start onderhoud aan Strandbad Rauwbraken",
-    "en": "Tilburg counts down without fireworks and starts maintenance at Strandbad Rauwbraken",
-    "ru": "Тильбург готовится к Новому году без фейерверков и начинает ремонт Strandbad Rauwbraken"
+    "nl": "Parkeertarieven wijzigen per 2027 en Maawmuur keert terug aan het Wilhelminakanaal",
+    "en": "Parking rates change from 2027 and Maawmuur returns to the Wilhelmina Canal",
+    "ru": "Тарифы на парковку изменятся с 2027 года, а Maawmuur возвращается к каналу Вильгельмины"
   },
   "headlineLangNote": "ui-translated",
   "itemCount": 9,
   "items": [
     {
-      "id": "omroep-tilburg-2026-12-18-auto-vlammen-udenhout",
-      "sourceId": "omroep-tilburg",
-      "sourceName": "Omroep Tilburg",
-      "category": "incident",
-      "publishedAt": "2026-12-18T00:00:00+01:00",
+      "id": "gemeente-2026-12-21-parkeertarieven",
+      "sourceId": "gemeente",
+      "sourceName": "Gemeente Tilburg",
+      "category": "gemeente",
+      "publishedAt": "2026-12-21T00:00:00+01:00",
       "title": {
-        "nl": "Auto gaat op in vlammen na uitval op N65 bij Udenhout",
-        "en": "Car goes up in flames after breakdown on N65 near Udenhout",
-        "ru": "Автомобиль загорелся после поломки на N65 у Уденхаута"
+        "nl": "Aantal parkeertarieven verandert per 1 januari 2027",
+        "en": "Several parking rates change from 1 January 2027",
+        "ru": "Несколько тарифов на парковку изменятся с 1 января 2027 года"
       },
       "teaser": {
-        "nl": "Een automobilist kwam vrijdagochtend met pech te staan in Udenhout. Kort daarna vatte de auto vlam; de bestuurder kwam er ongedeerd uit.",
-        "en": "A driver broke down Friday morning in Udenhout. Shortly after, the car caught fire; the driver escaped unharmed.",
-        "ru": "Водитель сломался в пятницу утром в Уденхауте. Вскоре машина загорелась; водитель выбрался невредимым."
+        "nl": "Op 1 januari 2027 veranderen verschillende parkeertarieven in Tilburg. De aanpassingen hangen samen met het groeiend aantal inwoners en de bouw van nieuwe parkeergarages.",
+        "en": "From 1 January 2027 several parking rates in Tilburg will change. The adjustments relate to the growing number of residents and the construction of new parking garages.",
+        "ru": "С 1 января 2027 года изменятся несколько тарифов на парковку в Тильбурге. Корректировки связаны с ростом числа жителей и строительством новых парковочных гаражей."
       },
       "langNote": "ui-translated",
-      "url": "https://www.omroeptilburg.nl/regio/tilburg/berkel-enschot-udenhout/udenhout/auto-gaat-op-in-vlammen-na-uitval-op-n65-bij-udenhout/",
+      "url": "https://www.tilburg.nl/nieuws/item/aantal-parkeertarieven-verandert-per-1-januari-2027/",
       "paywall": false,
-      "city": "Udenhout",
-      "tags": ["incident", "brand"]
+      "city": "Tilburg"
+    },
+    {
+      "id": "omroep-tilburg-2026-12-21-maawmuur-terug",
+      "sourceId": "omroep-tilburg",
+      "sourceName": "Omroep Tilburg",
+      "category": "cultuur",
+      "publishedAt": "2026-12-21T00:00:00+01:00",
+      "title": {
+        "nl": "Maawmuur keert na vijf jaar terug in Tilburg, nu aan het Wilhelminakanaal",
+        "en": "Maawmuur returns after five years in Tilburg, now at the Wilhelmina Canal",
+        "ru": "Maawmuur возвращается спустя пять лет в Тильбург, теперь к каналу Вильгельмины"
+      },
+      "teaser": {
+        "nl": "Het 44 meter lange kunstwerk Maawmuur van Miranda Poel krijgt een nieuwe plek aan het Wilhelminakanaal. De rode brievenbussen blijven, maar krijgen een symbolische functie.",
+        "en": "The 44-metre artwork Maawmuur by Miranda Poel gets a new location at the Wilhelmina Canal. The red letterboxes remain but take on a symbolic function.",
+        "ru": "44-метровое произведение Maawmuur Миранды Пул получает новое место у канала Вильгельмины. Красные почтовые ящики остаются, но приобретают символическую функцию."
+      },
+      "langNote": "ui-translated",
+      "url": "https://www.omroeptilburg.nl/regio/tilburg/maawmuur-keert-na-vijf-jaar-terug-in-tilburg-nu-aan-het-wilhelminakanaal/",
+      "paywall": false,
+      "city": "Tilburg"
+    },
+    {
+      "id": "omroep-brabant-2026-12-21-santa-tilburg",
+      "sourceId": "omroep-brabant",
+      "sourceName": "Omroep Brabant",
+      "category": "omroep",
+      "publishedAt": "2026-12-21T11:30:00+01:00",
+      "title": {
+        "nl": "'Iedereen danst meteen mee', Santa en z'n vrouw verrast door Tilburgers",
+        "en": "'Everyone joins the dance right away', Santa and his wife surprised by Tilburgers",
+        "ru": "«Все сразу танцуют», Санта и его жена удивлены тильбургцами"
+      },
+      "teaser": {
+        "nl": "Santa en Mrs. Claus liepen met een dixieband door de Heuvelstraat. Passanten, vooral kinderen, bleven staan voor foto’s en dansten mee.",
+        "en": "Santa and Mrs. Claus walked with a dixieland band through the Heuvelstraat. Passers-by, especially children, stopped for photos and joined the dance.",
+        "ru": "Санта и миссис Клаус прошли с диксилендом по Heuvelstraat. Прохожие, особенно дети, останавливались для фото и танцевали."
+      },
+      "langNote": "ui-translated",
+      "url": "https://www.omroepbrabant.nl/nieuws/6039954/iedereen-danst-meteen-mee-santa-en-zn-vrouw-verrast-door-tilburgers",
+      "paywall": false,
+      "city": "Tilburg"
+    },
+    {
+      "id": "omroep-tilburg-2026-12-20-trappers-overtime",
+      "sourceId": "omroep-tilburg",
+      "sourceName": "Omroep Tilburg",
+      "category": "omroep",
+      "publishedAt": "2026-12-20T00:00:00+01:00",
+      "title": {
+        "nl": "Tilburg Trappers rekent in overtime af met Scorpions: ‘Deze winst hadden we hard nodig’",
+        "en": "Tilburg Trappers settle with Scorpions in overtime: ‘We really needed this win’",
+        "ru": "Tilburg Trappers разбираются со Scorpions в овертайме: «Эта победа была нам очень нужна»"
+      },
+      "teaser": {
+        "nl": "Tilburg Trappers won in overtime met 4-3 van Hannover Scorpions in Stappegoor. Kobe Roth maakte het beslissende doelpunt.",
+        "en": "Tilburg Trappers beat Hannover Scorpions 4-3 in overtime at Stappegoor. Kobe Roth scored the decisive goal.",
+        "ru": "Tilburg Trappers победили Hannover Scorpions 4-3 в овертайме в Stappegoor. Решающий гол забил Kobe Roth."
+      },
+      "langNote": "ui-translated",
+      "url": "https://www.omroeptilburg.nl/sport/tilburg-trappers-rekent-in-overtime-af-met-scorpions-deze-winst-hadden-we-hard-nodig/",
+      "paywall": false,
+      "city": "Tilburg",
+      "tags": ["sport", "ijshockey"]
     },
     {
       "id": "gemeente-2026-12-18-strandbad-rauwbraken",
@@ -56,6 +119,49 @@
       "city": "Berkel-Enschot"
     },
     {
+      "id": "omroep-tilburg-2026-12-18-auto-vlammen-udenhout",
+      "sourceId": "omroep-tilburg",
+      "sourceName": "Omroep Tilburg",
+      "category": "incident",
+      "publishedAt": "2026-12-18T00:00:00+01:00",
+      "title": {
+        "nl": "Auto gaat op in vlammen na uitval op N65 bij Udenhout",
+        "en": "Car goes up in flames after breakdown on N65 near Udenhout",
+        "ru": "Автомобиль загорелся после поломки на N65 у Уденхаута"
+      },
+      "teaser": {
+        "nl": "Een automobilist kwam vrijdagochtend met pech te staan in Udenhout. Kort daarna vatte de auto vlam; de bestuurder kwam er ongedeerd uit.",
+        "en": "A driver broke down Friday morning in Udenhout. Shortly after, the car caught fire; the driver escaped unharmed.",
+        "ru": "Водитель сломался в пятницу утром в Уденхауте. Вскоре машина загорелась; водитель выбрался невредимым."
+      },
+      "langNote": "ui-translated",
+      "url": "https://www.omroeptilburg.nl/regio/tilburg/berkel-enschot-udenhout/udenhout/auto-gaat-op-in-vlammen-na-uitval-op-n65-bij-udenhout/",
+      "paywall": false,
+      "city": "Udenhout",
+      "tags": ["incident", "brand"]
+    },
+    {
+      "id": "gemeente-2026-12-16-dienstverlening-opgestart",
+      "sourceId": "gemeente",
+      "sourceName": "Gemeente Tilburg",
+      "category": "gemeente",
+      "publishedAt": "2026-12-16T00:00:00+01:00",
+      "title": {
+        "nl": "Dienstverlening weer opgestart",
+        "en": "Services restarted",
+        "ru": "Услуги снова запущены"
+      },
+      "teaser": {
+        "nl": "Na een incident op 11 december is de dienstverlening van de gemeente weer opgestart op 16 december om 07:30 uur.",
+        "en": "After an incident on 11 December, municipal services restarted on 16 December at 07:30.",
+        "ru": "После инцидента 11 декабря муниципальные услуги возобновлены 16 декабря в 07:30."
+      },
+      "langNote": "ui-translated",
+      "url": "https://www.tilburg.nl/nieuws/item/diensverlening-weer-opgestart/",
+      "paywall": false,
+      "city": "Tilburg"
+    },
+    {
       "id": "omroep-tilburg-2026-12-17-geen-vuurwerk-feest",
       "sourceId": "omroep-tilburg",
       "sourceName": "Omroep Tilburg",
@@ -76,114 +182,6 @@
       "paywall": false,
       "city": "Tilburg",
       "tags": ["jaarwisseling", "vuurwerk"]
-    },
-    {
-      "id": "omroep-brabant-2026-12-17-gool-plaatsnaamborden",
-      "sourceId": "omroep-brabant",
-      "sourceName": "Omroep Brabant",
-      "category": "omroep",
-      "publishedAt": "2026-12-17T00:00:00+01:00",
-      "title": {
-        "nl": "'Gôol': dit dorp krijgt tweetalige plaatsnaamborden",
-        "en": "'Gôol': this village will get bilingual place-name signs",
-        "ru": "'Gôol': эта деревня получит двуязычные указатели"
-      },
-      "teaser": {
-        "nl": "Goirle krijgt volgend jaar plaatsnaamborden met zowel 'Goirle' als het dialect 'Gôol'. Het voorstel kwam van lokale partij Gezond Verstand.",
-        "en": "Goirle will next year get place-name signs with both 'Goirle' and the dialect 'Gôol'. The proposal came from local party Gezond Verstand.",
-        "ru": "Goirle в следующем году получит указатели с 'Goirle' и диалектом 'Gôol'. Предложение от местной партии Gezond Verstand."
-      },
-      "langNote": "ui-translated",
-      "url": "https://www.omroepbrabant.nl/nieuws/6039397/gool-dit-dorp-krijgt-tweetalige-plaatsnaamborden",
-      "paywall": false,
-      "city": "Goirle"
-    },
-    {
-      "id": "omroep-tilburg-2026-12-17-kunstschaatser-julia-van-dijk",
-      "sourceId": "omroep-tilburg",
-      "sourceName": "Omroep Tilburg",
-      "category": "cultuur",
-      "publishedAt": "2026-12-17T00:00:00+01:00",
-      "title": {
-        "nl": "Tilburgse kunstschaatser Julia van Dijk schittert als special guest bij Holiday on Ice",
-        "en": "Tilburg figure skater Julia van Dijk shines as special guest at Holiday on Ice",
-        "ru": "Тильбургская фигуристка Julia van Dijk блистает как специальный гость на Holiday on Ice"
-      },
-      "teaser": {
-        "nl": "Na blessures staat de 20-jarige Julia van Dijk weer op het ijs en is zij op 18 december te zien als special guest bij Holiday on Ice in de Brabanthallen.",
-        "en": "After injuries, 20-year-old Julia van Dijk is back on the ice and appears as special guest at Holiday on Ice in the Brabanthallen on 18 December.",
-        "ru": "После травм 20-летняя Julia van Dijk снова на льду и выступает специальным гостем Holiday on Ice в Brabanthallen 18 декабря."
-      },
-      "langNote": "ui-translated",
-      "url": "https://www.omroeptilburg.nl/sport/tilburgse-kunstschaatser-julia-van-dijk-schittert-als-special-guest-bij-holiday-on-ice/",
-      "paywall": false,
-      "city": "Tilburg",
-      "tags": ["sport", "kunstschaatsen"]
-    },
-    {
-      "id": "omroep-tilburg-2026-12-16-cobra-garagebox",
-      "sourceId": "omroep-tilburg",
-      "sourceName": "Omroep Tilburg",
-      "category": "incident",
-      "publishedAt": "2026-12-16T00:00:00+01:00",
-      "title": {
-        "nl": "Man (23) aangehouden na vondst van zeshonderd cobra’s in Tilburgse garagebox",
-        "en": "Man (23) arrested after discovery of six hundred cobras in Tilburg garage box",
-        "ru": "Мужчина (23) арестован после обнаружения шестисот кобр в гараже в Тильбурге"
-      },
-      "teaser": {
-        "nl": "Bij een controle aan de Bellinistraat werden 600 illegale cobra’s gevonden in een auto in een garagebox. De verdachte is aangehouden.",
-        "en": "During a check on Bellinistraat, 600 illegal cobras were found in a car in a garage box. The suspect has been arrested.",
-        "ru": "При проверке на Bellinistraat в машине в гараже нашли 600 незаконных кобр. Подозреваемый арестован."
-      },
-      "langNote": "ui-translated",
-      "url": "https://www.omroeptilburg.nl/regio/tilburg/man-23-aangehouden-na-vondst-van-zeshonderd-cobras-in-tilburgse-garagebox/",
-      "paywall": false,
-      "city": "Tilburg",
-      "area": "Bellinistraat",
-      "tags": ["vuurwerk", "politie"]
-    },
-    {
-      "id": "gemeente-2026-12-16-dienstverlening-opgestart",
-      "sourceId": "gemeente",
-      "sourceName": "Gemeente Tilburg",
-      "category": "gemeente",
-      "publishedAt": "2026-12-16T00:00:00+01:00",
-      "title": {
-        "nl": "Dienstverlening weer opgestart",
-        "en": "Services restarted",
-        "ru": "Услуги снова запущены"
-      },
-      "teaser": {
-        "nl": "Na een incident op 11 december is de dienstverlening van de gemeente weer opgestart op 16 december om 07:30 uur. Er zijn geen aanwijzingen dat gegevens zijn geraakt.",
-        "en": "After an incident on 11 December, municipal services restarted on 16 December at 07:30. There are no indications that data was affected.",
-        "ru": "После инцидента 11 декабря муниципальные услуги возобновлены 16 декабря в 07:30. Нет признаков, что данные пострадали."
-      },
-      "langNote": "ui-translated",
-      "url": "https://www.tilburg.nl/nieuws/item/diensverlening-weer-opgestart/",
-      "paywall": false,
-      "city": "Tilburg"
-    },
-    {
-      "id": "gemeente-2026-12-15-maawmuur-terug",
-      "sourceId": "gemeente",
-      "sourceName": "Gemeente Tilburg",
-      "category": "cultuur",
-      "publishedAt": "2026-12-15T00:00:00+01:00",
-      "title": {
-        "nl": "Maawmuur keert terug aan het Wilhelminakanaal",
-        "en": "Maawmuur returns to the Wilhelmina Canal",
-        "ru": "Maawmuur возвращается к каналу Вильгельмины"
-      },
-      "teaser": {
-        "nl": "Na vijf jaar keert het 44 meter lange kunstwerk Maawmuur van Miranda Poel terug, nu aan het Wilhelminakanaal.",
-        "en": "After five years the 44-metre artwork Maawmuur by Miranda Poel returns, now at the Wilhelmina Canal.",
-        "ru": "Спустя пять лет 44-метровое произведение Maawmuur Миранды Пул возвращается, теперь к каналу Вильгельмины."
-      },
-      "langNote": "ui-translated",
-      "url": "https://www.tilburg.nl/nieuws/item/maawmuur-keert-terug-aan-het-wilhelminakanaal/",
-      "paywall": false,
-      "city": "Tilburg"
     },
     {
       "id": "gemeente-2026-12-15-tilburg-telt-af",
