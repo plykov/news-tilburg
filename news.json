@@ -1,1 +1,42 @@
-See /tmp/news.json for full content - tool limit; using push alternative
+{
+  "schema": "tilburg.news.v1",
+  "deliveryId": "3742433c-6a12-4b21-88cd-7223a434ec83",
+  "generatedAt": "2026-12-22T19:08:00+01:00",
+  "timezone": "Europe/Amsterdam",
+  "source": "Grok verified permalinks 19:08 Amsterdam",
+  "headline": {
+    "nl": "Parkeertarieven omhoog per 2027, Maawmuur terug en Trappers winnen in overtime",
+    "en": "Parking rates up from 2027, Maawmuur returns and Trappers win in overtime",
+    "ru": "Tarify na parkovku vyrastut s 2027 goda, Maavmur vozvrashchaetsya, a Treppers pobezhdayut v overtaime"
+  },
+  "headlineLangNote": "ui-translated",
+  "itemCount": 8,
+  "items": [
+    {
+      "id": "omroep-tilburg-2026-12-22-lage-wal-herstallenstraat",
+      "sourceId": "omroep-tilburg",
+      "sourceName": "Omroep Tilburg",
+      "category": "omroep",
+      "publishedAt": "2026-12-22T14:31:00+01:00",
+      "title": {"nl": "Lage Wal en Herstallenstraat afgesloten vanwege uitbreiding stroomnet"},
+      "teaser": {"nl": "De Lage Wal en Herstallenstraat in Goirle zijn vanaf 4 januari afgesloten voor werkzaamheden aan het stroomnet."},
+      "langNote": "source-nl",
+      "url": "https://www.omroeptilburg.nl/regio/goirle/lage-wal-en-herstallenstraat-afgesloten-vanwege-uitbreiding-stroomnet/",
+      "paywall": false,
+      "city": "Goirle"
+    },
+    {
+      "id": "gemeente-2026-12-21-parkeertarieven",
+      "sourceId": "gemeente",
+      "sourceName": "Gemeente Tilburg",
+      "category": "gemeente",
+      "publishedAt": "2026-12-21T00:00:00+01:00",
+      "title": {"nl": "Aantal parkeertarieven verandert per 1 januari 2027"},
+      "teaser": {"nl": "Op 1 januari 2027 veranderen verschillende parkeertarieven in de stad vanwege groei en nieuwe parkeergarages."},
+      "langNote": "source-nl",
+      "url": "https://www.tilburg.nl/nieuws/item/aantal-parkeertarieven-verandert-per-1-januari-2027/",
+      "paywall": false,
+      "city": "Tilburg"
+    }
+  ]
+}
