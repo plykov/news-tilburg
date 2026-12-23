@@ -1,42 +1,190 @@
 {
   "schema": "tilburg.news.v1",
-  "deliveryId": "3742433c-6a12-4b21-88cd-7223a434ec83",
-  "generatedAt": "2026-12-22T19:08:00+01:00",
+  "deliveryId": "08644435-2792-444f-8974-2b44d3a1d0a0",
+  "generatedAt": "2026-12-23T19:11:58+01:00",
   "timezone": "Europe/Amsterdam",
-  "source": "Grok verified permalinks 19:08 Amsterdam",
+  "source": "Grok verified permalinks 19:11 Amsterdam",
   "headline": {
-    "nl": "Parkeertarieven omhoog per 2027, Maawmuur terug en Trappers winnen in overtime",
-    "en": "Parking rates up from 2027, Maawmuur returns and Trappers win in overtime",
-    "ru": "Tarify na parkovku vyrastut s 2027 goda, Maavmur vozvrashchaetsya, a Treppers pobezhdayut v overtaime"
+    "nl": "Tilburgse hondenbelasting wordt duurste van Nederland; digitale diensten deels offline met feestdagen",
+    "en": "Tilburg dog tax becomes highest in the Netherlands; digital services partly offline during holidays",
+    "ru": "Налог на собак в Тилбурге станет самым высоким в Нидерландах; цифровые услуги частично отключены на праздники"
   },
   "headlineLangNote": "ui-translated",
-  "itemCount": 8,
+  "itemCount": 10,
   "items": [
     {
-      "id": "omroep-tilburg-2026-12-22-lage-wal-herstallenstraat",
+      "id": "omroep-tilburg-2026-12-23-hondenbelasting",
       "sourceId": "omroep-tilburg",
       "sourceName": "Omroep Tilburg",
       "category": "omroep",
-      "publishedAt": "2026-12-22T14:31:00+01:00",
-      "title": {"nl": "Lage Wal en Herstallenstraat afgesloten vanwege uitbreiding stroomnet"},
-      "teaser": {"nl": "De Lage Wal en Herstallenstraat in Goirle zijn vanaf 4 januari afgesloten voor werkzaamheden aan het stroomnet."},
+      "publishedAt": "2026-12-23T11:57:00+01:00",
+      "title": {
+        "nl": "Tilburgse hondenbelasting duurste van Nederland in 2027"
+      },
+      "teaser": {
+        "nl": "De hondenbelasting in Tilburg gaat in het nieuwe jaar omhoog. Hondenbezitters betalen vanaf 1 januari minimaal 133,70 euro per jaar. Tilburgers betalen daarmee de hoogste hondenbelasting van Nederland."
+      },
       "langNote": "source-nl",
-      "url": "https://www.omroeptilburg.nl/regio/goirle/lage-wal-en-herstallenstraat-afgesloten-vanwege-uitbreiding-stroomnet/",
+      "url": "https://www.omroeptilburg.nl/regio/tilburg/tilburgse-hondenbelasting-duurste-van-nederland-in-2027/",
+      "paywall": false,
+      "city": "Tilburg"
+    },
+    {
+      "id": "omroep-tilburg-2026-12-23-goirle-zwembad",
+      "sourceId": "omroep-tilburg",
+      "sourceName": "Omroep Tilburg",
+      "category": "omroep",
+      "publishedAt": "2026-12-23T13:20:00+01:00",
+      "title": {
+        "nl": "Goirle verliest hoogstwaarschijnlijk zwembad in 2028, buitenbad sluit per direct"
+      },
+      "teaser": {
+        "nl": "Het buitenbad van zwembad Waterspoor in Goirle gaat dicht. Het is waarschijnlijk het begin van het einde, want de gemeente houdt er rekening mee dat het gehele zwembadcomplex in 2028 sluit."
+      },
+      "langNote": "source-nl",
+      "url": "https://www.omroeptilburg.nl/regio/goirle/goirle-verliest-hoogstwaarschijnlijk-zwembad-in-2028-buitenbad-sluit-per-direct/",
       "paywall": false,
       "city": "Goirle"
     },
     {
-      "id": "gemeente-2026-12-21-parkeertarieven",
+      "id": "omroep-tilburg-2026-12-23-dwarsligger",
+      "sourceId": "omroep-tilburg",
+      "sourceName": "Omroep Tilburg",
+      "category": "cultuur",
+      "publishedAt": "2026-12-23T14:05:00+01:00",
+      "title": {
+        "nl": "Festival Dwarsligger presenteert complete line-up voor 2027"
+      },
+      "teaser": {
+        "nl": "Het gratis alternatieve muziekfestival Dwarsligger heeft diens volledige line-up bekend gemaakt. Onder andere King Hay, Mye_Taai en Fernweh treden zondag 24 januari op in de Tilburgse Spoorzone."
+      },
+      "langNote": "source-nl",
+      "url": "https://www.omroeptilburg.nl/cultuur/festival-dwarsligger-presenteert-complete-line-up-voor-2027/",
+      "paywall": false,
+      "city": "Tilburg",
+      "tags": ["muziek", "festival"]
+    },
+    {
+      "id": "gemeente-2026-12-22-digitale-offline-feestdagen",
+      "sourceId": "gemeente",
+      "sourceName": "Gemeente Tilburg",
+      "category": "gemeente",
+      "publishedAt": "2026-12-22T00:00:00+01:00",
+      "title": {
+        "nl": "Digitale dienstverlening deels offline tijdens feestdagen"
+      },
+      "teaser": {
+        "nl": "De gemeente Tilburg neemt tijdens de kerst- en nieuwjaarsperiode extra maatregelen om haar digitale systemen en gegevens te beschermen."
+      },
+      "langNote": "source-nl",
+      "url": "https://www.tilburg.nl/nieuws/item/digitale-dienstverlening-deels-offline-tijdens-feestdagen/",
+      "paywall": false,
+      "city": "Tilburg"
+    },
+    {
+      "id": "gemeente-2026-12-22-meedenken-laadplekken",
+      "sourceId": "gemeente",
+      "sourceName": "Gemeente Tilburg",
+      "category": "gemeente",
+      "publishedAt": "2026-12-22T00:00:00+01:00",
+      "title": {
+        "nl": "Meedenken over openbare laadplekken"
+      },
+      "teaser": {
+        "nl": "Steeds meer Tilburgers stappen over op elektrisch rijden. De gemeente en Vattenfall hebben een kaart gemaakt met voorgestelde plekken voor nieuwe openbare laadpalen. Inwoners kunnen reageren tot 31 december."
+      },
+      "langNote": "source-nl",
+      "url": "https://www.tilburg.nl/nieuws/item/meedenken-over-openbare-laadplekken/",
+      "paywall": false,
+      "city": "Tilburg"
+    },
+    {
+      "id": "gemeente-2026-12-21-parkeertarieven-2027",
       "sourceId": "gemeente",
       "sourceName": "Gemeente Tilburg",
       "category": "gemeente",
       "publishedAt": "2026-12-21T00:00:00+01:00",
-      "title": {"nl": "Aantal parkeertarieven verandert per 1 januari 2027"},
-      "teaser": {"nl": "Op 1 januari 2027 veranderen verschillende parkeertarieven in de stad vanwege groei en nieuwe parkeergarages."},
+      "title": {
+        "nl": "Aantal parkeertarieven verandert per 1 januari 2027"
+      },
+      "teaser": {
+        "nl": "Op 1 januari 2027 veranderen verschillende parkeertarieven in de stad. Parkeerloket P1 informeerde bewoners met een parkeervergunning of -abonnement over of er voor hen iets verandert."
+      },
       "langNote": "source-nl",
       "url": "https://www.tilburg.nl/nieuws/item/aantal-parkeertarieven-verandert-per-1-januari-2027/",
       "paywall": false,
       "city": "Tilburg"
+    },
+    {
+      "id": "omroep-tilburg-2026-12-21-maawmuur",
+      "sourceId": "omroep-tilburg",
+      "sourceName": "Omroep Tilburg",
+      "category": "omroep",
+      "publishedAt": "2026-12-21T10:37:00+01:00",
+      "title": {
+        "nl": "Maawmuur keert na vijf jaar terug in Tilburg, nu aan het Wilhelminakanaal"
+      },
+      "teaser": {
+        "nl": "De Maawmuur van kunstenares Miranda Poel keert terug in het Tilburgse straatbeeld. Het kunstwerk van 44 meter lang en 3 meter hoog krijgt een nieuwe plek aan het Wilhelminakanaal."
+      },
+      "langNote": "source-nl",
+      "url": "https://www.omroeptilburg.nl/regio/tilburg/maawmuur-keert-na-vijf-jaar-terug-in-tilburg-nu-aan-het-wilhelminakanaal/",
+      "paywall": false,
+      "city": "Tilburg"
+    },
+    {
+      "id": "omroep-tilburg-2026-12-20-trappers-scorpions",
+      "sourceId": "omroep-tilburg",
+      "sourceName": "Omroep Tilburg",
+      "category": "omroep",
+      "publishedAt": "2026-12-20T22:36:00+01:00",
+      "title": {
+        "nl": "Tilburg Trappers rekent in overtime af met Scorpions"
+      },
+      "teaser": {
+        "nl": "Tilburg Trappers wonnen in overtime met 4-3 van Hannover Scorpions. Kobe Roth maakte het verlossende doelpunt."
+      },
+      "langNote": "source-nl",
+      "url": "https://www.omroeptilburg.nl/sport/tilburg-trappers-rekent-in-overtime-af-met-scorpions-deze-winst-hadden-we-hard-nodig/",
+      "paywall": false,
+      "city": "Tilburg",
+      "tags": ["ijshockey", "sport"]
+    },
+    {
+      "id": "gemeente-2026-12-18-rauwbraken",
+      "sourceId": "gemeente",
+      "sourceName": "Gemeente Tilburg",
+      "category": "gemeente",
+      "publishedAt": "2026-12-18T00:00:00+01:00",
+      "title": {
+        "nl": "Vernieuwing en onderhoud Strandbad Rauwbraken"
+      },
+      "teaser": {
+        "nl": "Voor de start van het zwemseizoen 2027 krijgt Strandbad Rauwbraken in Berkel-Enschot een onderhoudsbeurt. Belangrijk onderdeel is de renovatie van de damwand."
+      },
+      "langNote": "source-nl",
+      "url": "https://www.tilburg.nl/nieuws/item/vernieuwing-en-onderhoud-strandbad-rauwbraken/",
+      "paywall": false,
+      "city": "Berkel-Enschot"
+    },
+    {
+      "id": "omroep-tilburg-2026-12-16-cobras",
+      "sourceId": "omroep-tilburg",
+      "sourceName": "Omroep Tilburg",
+      "category": "incident",
+      "publishedAt": "2026-12-16T12:42:00+01:00",
+      "title": {
+        "nl": "Man (23) aangehouden na vondst van zeshonderd cobra’s in Tilburgse garagebox"
+      },
+      "teaser": {
+        "nl": "Een 23-jarige man uit Tilburg is aangehouden na de vondst van 600 cobra’s in een garagebox aan de Bellinistraat in Tilburg."
+      },
+      "langNote": "source-nl",
+      "url": "https://www.omroeptilburg.nl/regio/tilburg/man-23-aangehouden-na-vondst-van-zeshonderd-cobras-in-tilburgse-garagebox/",
+      "paywall": false,
+      "city": "Tilburg",
+      "area": "Bellinistraat",
+      "tags": ["politie", "vuurwerk"]
     }
   ]
 }
