@@ -1,1 +1,189 @@
-PLACEHOLDER
+{
+  "schema": "tilburg.news.v1",
+  "deliveryId": "79b81924-6f48-48c8-8eb2-81fe876ef3c4",
+  "generatedAt": "2026-12-24T19:20:00+01:00",
+  "timezone": "Europe/Amsterdam",
+  "source": "Grok verified permalinks 19:20 Amsterdam",
+  "headline": {
+    "nl": "Politie en EOD onderzoeken vuurwerk in Tilburg-Noord; digitale diensten deels offline vanaf vanavond",
+    "en": "Police and EOD investigate fireworks in Tilburg-Noord; digital services partly offline from this evening",
+    "ru": "Полиция и EOD расследуют фейерверки в Тилбург-Норд; цифровые услуги частично отключены с вечера"
+  },
+  "headlineLangNote": "ui-translated",
+  "itemCount": 10,
+  "items": [
+    {
+      "id": "omroep-tilburg-2026-12-24-vuurwerk-tartinistraat",
+      "sourceId": "omroep-tilburg",
+      "sourceName": "Omroep Tilburg",
+      "category": "incident",
+      "publishedAt": "2026-12-24T15:03:00+01:00",
+      "title": {
+        "nl": "Politie en explosievenexperts onderzoeken woning in Tilburg vanwege mogelijk illegaal vuurwerk"
+      },
+      "teaser": {
+        "nl": "De politie doet sinds woensdagavond onderzoek in een woning aan de Tartinistraat in Tilburg. Mogelijk ligt er illegaal vuurwerk in het huis. Ook de Explosieven Opruimingsdienst Defensie (EOD) is ingeschakeld."
+      },
+      "langNote": "source-nl",
+      "url": "https://www.omroeptilburg.nl/regio/tilburg/politie-en-explosievenexperts-onderzoeken-woning-in-tilburg-vanwege-mogelijk-illegaal-vuurwerk/",
+      "paywall": false,
+      "city": "Tilburg",
+      "area": "Tartinistraat",
+      "tags": ["politie", "vuurwerk"]
+    },
+    {
+      "id": "omroep-brabant-2026-12-24-etz-elisabeth",
+      "sourceId": "omroep-brabant",
+      "sourceName": "Omroep Brabant",
+      "category": "omroep",
+      "publishedAt": "2026-12-24T13:59:00+01:00",
+      "title": {
+        "nl": "Eerste deel nieuwbouw ETZ Elisabeth in Tilburg opgeleverd"
+      },
+      "teaser": {
+        "nl": "Het Elisabeth-TweeSteden Ziekenhuis heeft het nieuwe acute centrum en de verpleegtoren bij ETZ Elisabeth opgeleverd gekregen. De gebouwen worden in april 2027 in gebruik genomen."
+      },
+      "langNote": "source-nl",
+      "url": "https://www.omroepbrabant.nl/nieuws/6040885/eerste-deel-nieuwbouw-etz-elisabeth-in-tilburg-opgeleverd",
+      "paywall": false,
+      "city": "Tilburg"
+    },
+    {
+      "id": "omroep-tilburg-2026-12-24-fatbikes-oisterwijk",
+      "sourceId": "omroep-tilburg",
+      "sourceName": "Omroep Tilburg",
+      "category": "incident",
+      "publishedAt": "2026-12-24T12:32:00+01:00",
+      "title": {
+        "nl": "Drie mannen op fatbikes gewond bij aanrijding in Oisterwijk"
+      },
+      "teaser": {
+        "nl": "Drie mannen op twee fatbikes zijn donderdagochtend gewond geraakt bij een aanrijding met een auto in Oisterwijk. Het ongeluk gebeurde op de oversteekplaats bij het Stroomdalpad en de Balbian Versterlaan."
+      },
+      "langNote": "source-nl",
+      "url": "https://www.omroeptilburg.nl/regio/oisterwijk/drie-mannen-op-fatbikes-gewond-bij-aanrijding-in-oisterwijk/",
+      "paywall": false,
+      "city": "Oisterwijk"
+    },
+    {
+      "id": "omroep-tilburg-2026-12-24-voedselbank",
+      "sourceId": "omroep-tilburg",
+      "sourceName": "Omroep Tilburg",
+      "category": "omroep",
+      "publishedAt": "2026-12-24T12:00:00+01:00",
+      "title": {
+        "nl": "Extra drukte bij Voedselbank Tilburg: ‘Dit is onze drukste periode’"
+      },
+      "teaser": {
+        "nl": "Bij Voedselbank Tilburg draait alles op volle toeren in de aanloop naar kerst. Er komen extra donaties binnen en ook het aantal mensen dat gebruikmaakt van de voedselbank neemt toe. Ieder huishouden krijgt een kerstpakket."
+      },
+      "langNote": "source-nl",
+      "url": "https://www.omroeptilburg.nl/regio/tilburg/extra-drukte-bij-voedselbank-tilburg-dit-is-onze-drukste-periode/",
+      "paywall": false,
+      "city": "Tilburg"
+    },
+    {
+      "id": "omroep-tilburg-2026-12-24-wijkevoort",
+      "sourceId": "omroep-tilburg",
+      "sourceName": "Omroep Tilburg",
+      "category": "omroep",
+      "publishedAt": "2026-12-24T12:11:00+01:00",
+      "title": {
+        "nl": "Wijkevoort kan voorbeeld worden voor andere bedrijventerreinen"
+      },
+      "teaser": {
+        "nl": "Wijkevoort, het beoogde bedrijventerrein aan de westkant van Tilburg, houdt rekening met water, natuur en de landschappelijke inrichting. Daarmee kan het terrein een voorbeeld worden voor andere bedrijventerreinen."
+      },
+      "langNote": "source-nl",
+      "url": "https://www.omroeptilburg.nl/regio/tilburg/wijkevoort-kan-voorbeeld-worden-voor-andere-bedrijventerreinen/",
+      "paywall": false,
+      "city": "Tilburg"
+    },
+    {
+      "id": "omroep-tilburg-2026-12-23-dwarsligger",
+      "sourceId": "omroep-tilburg",
+      "sourceName": "Omroep Tilburg",
+      "category": "cultuur",
+      "publishedAt": "2026-12-23T14:05:00+01:00",
+      "title": {
+        "nl": "Festival Dwarsligger presenteert complete line-up voor 2027"
+      },
+      "teaser": {
+        "nl": "Het gratis alternatieve muziekfestival Dwarsligger heeft diens volledige line-up bekend gemaakt. Onder andere King Hay, Mye_Taai en Fernweh treden zondag 24 januari op in de Tilburgse Spoorzone."
+      },
+      "langNote": "source-nl",
+      "url": "https://www.omroeptilburg.nl/cultuur/festival-dwarsligger-presenteert-complete-line-up-voor-2027/",
+      "paywall": false,
+      "city": "Tilburg",
+      "tags": ["muziek", "festival"]
+    },
+    {
+      "id": "gemeente-2026-12-22-digitale-offline-feestdagen",
+      "sourceId": "gemeente",
+      "sourceName": "Gemeente Tilburg",
+      "category": "gemeente",
+      "publishedAt": "2026-12-22T00:00:00+01:00",
+      "title": {
+        "nl": "Digitale dienstverlening deels offline tijdens feestdagen"
+      },
+      "teaser": {
+        "nl": "De gemeente Tilburg haalt preventief een deel van de digitale dienstverlening offline van donderdag 24 december 18:00 uur tot maandag 28 december 07:00 uur vanwege verhoogd risico op cyberaanvallen."
+      },
+      "langNote": "source-nl",
+      "url": "https://www.tilburg.nl/nieuws/item/digitale-dienstverlening-deels-offline-tijdens-feestdagen/",
+      "paywall": false,
+      "city": "Tilburg"
+    },
+    {
+      "id": "gemeente-2026-12-22-meedenken-laadplekken",
+      "sourceId": "gemeente",
+      "sourceName": "Gemeente Tilburg",
+      "category": "gemeente",
+      "publishedAt": "2026-12-22T00:00:00+01:00",
+      "title": {
+        "nl": "Meedenken over openbare laadplekken"
+      },
+      "teaser": {
+        "nl": "De gemeente en Vattenfall hebben een kaart gemaakt met voorgestelde plekken voor nieuwe openbare laadpalen. Inwoners kunnen reageren tot en met 31 december 2026."
+      },
+      "langNote": "source-nl",
+      "url": "https://www.tilburg.nl/nieuws/item/meedenken-over-openbare-laadplekken/",
+      "paywall": false,
+      "city": "Tilburg"
+    },
+    {
+      "id": "gemeente-2026-12-21-parkeertarieven-2027",
+      "sourceId": "gemeente",
+      "sourceName": "Gemeente Tilburg",
+      "category": "gemeente",
+      "publishedAt": "2026-12-21T00:00:00+01:00",
+      "title": {
+        "nl": "Aantal parkeertarieven verandert per 1 januari 2027"
+      },
+      "teaser": {
+        "nl": "Op 1 januari 2027 veranderen verschillende parkeertarieven in de stad. Parkeerloket P1 informeerde bewoners met een parkeervergunning of -abonnement."
+      },
+      "langNote": "source-nl",
+      "url": "https://www.tilburg.nl/nieuws/item/aantal-parkeertarieven-verandert-per-1-januari-2027/",
+      "paywall": false,
+      "city": "Tilburg"
+    },
+    {
+      "id": "gemeente-2026-12-18-rauwbraken",
+      "sourceId": "gemeente",
+      "sourceName": "Gemeente Tilburg",
+      "category": "gemeente",
+      "publishedAt": "2026-12-18T00:00:00+01:00",
+      "title": {
+        "nl": "Vernieuwing en onderhoud Strandbad Rauwbraken"
+      },
+      "teaser": {
+        "nl": "Voor de start van het zwemseizoen 2027 krijgt Strandbad Rauwbraken in Berkel-Enschot een onderhoudsbeurt. Belangrijk onderdeel is de renovatie van de damwand."
+      },
+      "langNote": "source-nl",
+      "url": "https://www.tilburg.nl/nieuws/item/vernieuwing-en-onderhoud-strandbad-rauwbraken/",
+      "paywall": false,
+      "city": "Berkel-Enschot"
+    }
+  ]
+}
