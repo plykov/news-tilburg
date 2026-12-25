@@ -1,17 +1,72 @@
 {
   "schema": "tilburg.news.v1",
-  "deliveryId": "79b81924-6f48-48c8-8eb2-81fe876ef3c4",
-  "generatedAt": "2026-12-24T19:20:00+01:00",
+  "deliveryId": "863e0135-610c-4cc0-88c6-5bba1f36d414",
+  "generatedAt": "2026-12-25T19:10:00+01:00",
   "timezone": "Europe/Amsterdam",
-  "source": "Grok verified permalinks 19:20 Amsterdam",
+  "source": "Grok verified permalinks 19:10 Amsterdam",
   "headline": {
-    "nl": "Politie en EOD onderzoeken vuurwerk in Tilburg-Noord; digitale diensten deels offline vanaf vanavond",
-    "en": "Police and EOD investigate fireworks in Tilburg-Noord; digital services partly offline from this evening",
-    "ru": "Полиция и EOD расследуют фейерверки в Тилбург-Норд; цифровые услуги частично отключены с вечера"
+    "nl": "Eerste kerstdag: ongeval op A58 en digitale diensten deels offline",
+    "en": "First Christmas Day: A58 accident and digital services partly offline",
+    "ru": "Первый день Рождества: авария на A58 и частично отключены цифровые услуги"
   },
   "headlineLangNote": "ui-translated",
-  "itemCount": 10,
+  "itemCount": 9,
   "items": [
+    {
+      "id": "omroep-tilburg-2026-12-25-a58-ongeval",
+      "sourceId": "omroep-tilburg",
+      "sourceName": "Omroep Tilburg",
+      "category": "incident",
+      "publishedAt": "2026-12-25T08:00:00+01:00",
+      "title": {
+        "nl": "A58 tussen Gilze en Goirle afgesloten na ongeval met drie auto’s"
+      },
+      "teaser": {
+        "nl": "De A58 tussen Gilze en Goirle is vrijdagochtend tijdelijk afgesloten geweest na een ongeval met drie auto’s. Eén persoon raakte gewond. Vermoedelijk speelde alcohol een rol."
+      },
+      "langNote": "source-nl",
+      "url": "https://www.omroeptilburg.nl/headline/a58-tussen-gilze-en-goirle-afgesloten-na-ongeval-met-drie-autos/",
+      "paywall": false,
+      "city": "Regio",
+      "area": "A58 Gilze-Goirle",
+      "tags": ["verkeer", "ongeval"]
+    },
+    {
+      "id": "omroep-tilburg-2026-12-25-muzikale-winterwandeling",
+      "sourceId": "omroep-tilburg",
+      "sourceName": "Omroep Tilburg",
+      "category": "cultuur",
+      "publishedAt": "2026-12-25T00:00:00+01:00",
+      "title": {
+        "nl": "Muzikale winterwandeling door Oud-Noord: “Een beetje licht in de duisternis”"
+      },
+      "teaser": {
+        "nl": "Op zondag 27 december is er een gratis muzikale wandeling langs drie locaties in Oud-Noord, met chocolademelk, glühwein en soep."
+      },
+      "langNote": "source-nl",
+      "url": "https://www.omroeptilburg.nl/regio/tilburg/muzikale-winterwandeling-door-oud-noord-een-beetje-licht-in-de-duisternis/",
+      "paywall": false,
+      "city": "Tilburg",
+      "area": "Oud-Noord",
+      "tags": ["muziek", "evenement"]
+    },
+    {
+      "id": "omroep-tilburg-2026-12-25-bistrot-c",
+      "sourceId": "omroep-tilburg",
+      "sourceName": "Omroep Tilburg",
+      "category": "omroep",
+      "publishedAt": "2026-12-25T00:00:00+01:00",
+      "title": {
+        "nl": "Très bien! Bistrot C. in Oisterwijk maakt kans op landelijke titel"
+      },
+      "teaser": {
+        "nl": "Bistrot C. in Oisterwijk is genomineerd voor de titel ‘Het Fijnste Franse Restaurant van Nederland 2027’. Vaste gasten meldden het restaurant aan."
+      },
+      "langNote": "source-nl",
+      "url": "https://www.omroeptilburg.nl/regio/oisterwijk/tres-bien-bistrot-c-in-oisterwijk-maakt-kans-op-landelijke-titel/",
+      "paywall": false,
+      "city": "Oisterwijk"
+    },
     {
       "id": "omroep-tilburg-2026-12-24-vuurwerk-tartinistraat",
       "sourceId": "omroep-tilburg",
@@ -22,7 +77,7 @@
         "nl": "Politie en explosievenexperts onderzoeken woning in Tilburg vanwege mogelijk illegaal vuurwerk"
       },
       "teaser": {
-        "nl": "De politie doet sinds woensdagavond onderzoek in een woning aan de Tartinistraat in Tilburg. Mogelijk ligt er illegaal vuurwerk in het huis. Ook de Explosieven Opruimingsdienst Defensie (EOD) is ingeschakeld."
+        "nl": "De politie doet sinds woensdagavond onderzoek in een woning aan de Tartinistraat in Tilburg. Mogelijk ligt er illegaal vuurwerk in het huis. Ook de EOD is ingeschakeld."
       },
       "langNote": "source-nl",
       "url": "https://www.omroeptilburg.nl/regio/tilburg/politie-en-explosievenexperts-onderzoeken-woning-in-tilburg-vanwege-mogelijk-illegaal-vuurwerk/",
@@ -30,92 +85,6 @@
       "city": "Tilburg",
       "area": "Tartinistraat",
       "tags": ["politie", "vuurwerk"]
-    },
-    {
-      "id": "omroep-brabant-2026-12-24-etz-elisabeth",
-      "sourceId": "omroep-brabant",
-      "sourceName": "Omroep Brabant",
-      "category": "omroep",
-      "publishedAt": "2026-12-24T13:59:00+01:00",
-      "title": {
-        "nl": "Eerste deel nieuwbouw ETZ Elisabeth in Tilburg opgeleverd"
-      },
-      "teaser": {
-        "nl": "Het Elisabeth-TweeSteden Ziekenhuis heeft het nieuwe acute centrum en de verpleegtoren bij ETZ Elisabeth opgeleverd gekregen. De gebouwen worden in april 2027 in gebruik genomen."
-      },
-      "langNote": "source-nl",
-      "url": "https://www.omroepbrabant.nl/nieuws/6040885/eerste-deel-nieuwbouw-etz-elisabeth-in-tilburg-opgeleverd",
-      "paywall": false,
-      "city": "Tilburg"
-    },
-    {
-      "id": "omroep-tilburg-2026-12-24-fatbikes-oisterwijk",
-      "sourceId": "omroep-tilburg",
-      "sourceName": "Omroep Tilburg",
-      "category": "incident",
-      "publishedAt": "2026-12-24T12:32:00+01:00",
-      "title": {
-        "nl": "Drie mannen op fatbikes gewond bij aanrijding in Oisterwijk"
-      },
-      "teaser": {
-        "nl": "Drie mannen op twee fatbikes zijn donderdagochtend gewond geraakt bij een aanrijding met een auto in Oisterwijk. Het ongeluk gebeurde op de oversteekplaats bij het Stroomdalpad en de Balbian Versterlaan."
-      },
-      "langNote": "source-nl",
-      "url": "https://www.omroeptilburg.nl/regio/oisterwijk/drie-mannen-op-fatbikes-gewond-bij-aanrijding-in-oisterwijk/",
-      "paywall": false,
-      "city": "Oisterwijk"
-    },
-    {
-      "id": "omroep-tilburg-2026-12-24-voedselbank",
-      "sourceId": "omroep-tilburg",
-      "sourceName": "Omroep Tilburg",
-      "category": "omroep",
-      "publishedAt": "2026-12-24T12:00:00+01:00",
-      "title": {
-        "nl": "Extra drukte bij Voedselbank Tilburg: ‘Dit is onze drukste periode’"
-      },
-      "teaser": {
-        "nl": "Bij Voedselbank Tilburg draait alles op volle toeren in de aanloop naar kerst. Er komen extra donaties binnen en ook het aantal mensen dat gebruikmaakt van de voedselbank neemt toe. Ieder huishouden krijgt een kerstpakket."
-      },
-      "langNote": "source-nl",
-      "url": "https://www.omroeptilburg.nl/regio/tilburg/extra-drukte-bij-voedselbank-tilburg-dit-is-onze-drukste-periode/",
-      "paywall": false,
-      "city": "Tilburg"
-    },
-    {
-      "id": "omroep-tilburg-2026-12-24-wijkevoort",
-      "sourceId": "omroep-tilburg",
-      "sourceName": "Omroep Tilburg",
-      "category": "omroep",
-      "publishedAt": "2026-12-24T12:11:00+01:00",
-      "title": {
-        "nl": "Wijkevoort kan voorbeeld worden voor andere bedrijventerreinen"
-      },
-      "teaser": {
-        "nl": "Wijkevoort, het beoogde bedrijventerrein aan de westkant van Tilburg, houdt rekening met water, natuur en de landschappelijke inrichting. Daarmee kan het terrein een voorbeeld worden voor andere bedrijventerreinen."
-      },
-      "langNote": "source-nl",
-      "url": "https://www.omroeptilburg.nl/regio/tilburg/wijkevoort-kan-voorbeeld-worden-voor-andere-bedrijventerreinen/",
-      "paywall": false,
-      "city": "Tilburg"
-    },
-    {
-      "id": "omroep-tilburg-2026-12-23-dwarsligger",
-      "sourceId": "omroep-tilburg",
-      "sourceName": "Omroep Tilburg",
-      "category": "cultuur",
-      "publishedAt": "2026-12-23T14:05:00+01:00",
-      "title": {
-        "nl": "Festival Dwarsligger presenteert complete line-up voor 2027"
-      },
-      "teaser": {
-        "nl": "Het gratis alternatieve muziekfestival Dwarsligger heeft diens volledige line-up bekend gemaakt. Onder andere King Hay, Mye_Taai en Fernweh treden zondag 24 januari op in de Tilburgse Spoorzone."
-      },
-      "langNote": "source-nl",
-      "url": "https://www.omroeptilburg.nl/cultuur/festival-dwarsligger-presenteert-complete-line-up-voor-2027/",
-      "paywall": false,
-      "city": "Tilburg",
-      "tags": ["muziek", "festival"]
     },
     {
       "id": "gemeente-2026-12-22-digitale-offline-feestdagen",
@@ -184,6 +153,23 @@
       "url": "https://www.tilburg.nl/nieuws/item/vernieuwing-en-onderhoud-strandbad-rauwbraken/",
       "paywall": false,
       "city": "Berkel-Enschot"
+    },
+    {
+      "id": "gemeente-2026-12-15-maawmuur",
+      "sourceId": "gemeente",
+      "sourceName": "Gemeente Tilburg",
+      "category": "cultuur",
+      "publishedAt": "2026-12-15T00:00:00+01:00",
+      "title": {
+        "nl": "Maawmuur keert terug aan het Wilhelminakanaal"
+      },
+      "teaser": {
+        "nl": "Na vijf jaar afwezigheid keert de Maawmuur van kunstenares Miranda Poel terug. Het kunstwerk van 44 meter krijgt een nieuwe plek aan het Wilhelminakanaal."
+      },
+      "langNote": "source-nl",
+      "url": "https://www.tilburg.nl/nieuws/item/maawmuur-keert-terug-aan-het-wilhelminakanaal/",
+      "paywall": false,
+      "city": "Tilburg"
     }
   ]
 }
