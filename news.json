@@ -1,0 +1,175 @@
+{
+  "schema": "tilburg.news.v1",
+  "deliveryId": "863e0135-610c-4cc0-88c6-5bba1f36d414",
+  "generatedAt": "2026-12-25T19:10:00+01:00",
+  "timezone": "Europe/Amsterdam",
+  "source": "Grok verified permalinks 19:10 Amsterdam",
+  "headline": {
+    "nl": "Eerste kerstdag: ongeval op A58 en digitale diensten deels offline",
+    "en": "First Christmas Day: A58 accident and digital services partly offline",
+    "ru": "Первый день Рождества: авария на A58 и частично отключены цифровые услуги"
+  },
+  "headlineLangNote": "ui-translated",
+  "itemCount": 9,
+  "items": [
+    {
+      "id": "omroep-tilburg-2026-12-25-a58-ongeval",
+      "sourceId": "omroep-tilburg",
+      "sourceName": "Omroep Tilburg",
+      "category": "incident",
+      "publishedAt": "2026-12-25T08:00:00+01:00",
+      "title": {
+        "nl": "A58 tussen Gilze en Goirle afgesloten na ongeval met drie auto’s"
+      },
+      "teaser": {
+        "nl": "De A58 tussen Gilze en Goirle is vrijdagochtend tijdelijk afgesloten geweest na een ongeval met drie auto’s. Eén persoon raakte gewond. Vermoedelijk speelde alcohol een rol."
+      },
+      "langNote": "source-nl",
+      "url": "https://www.omroeptilburg.nl/headline/a58-tussen-gilze-en-goirle-afgesloten-na-ongeval-met-drie-autos/",
+      "paywall": false,
+      "city": "Regio",
+      "area": "A58 Gilze-Goirle",
+      "tags": ["verkeer", "ongeval"]
+    },
+    {
+      "id": "omroep-tilburg-2026-12-25-muzikale-winterwandeling",
+      "sourceId": "omroep-tilburg",
+      "sourceName": "Omroep Tilburg",
+      "category": "cultuur",
+      "publishedAt": "2026-12-25T00:00:00+01:00",
+      "title": {
+        "nl": "Muzikale winterwandeling door Oud-Noord: “Een beetje licht in de duisternis”"
+      },
+      "teaser": {
+        "nl": "Op zondag 27 december is er een gratis muzikale wandeling langs drie locaties in Oud-Noord, met chocolademelk, glühwein en soep."
+      },
+      "langNote": "source-nl",
+      "url": "https://www.omroeptilburg.nl/regio/tilburg/muzikale-winterwandeling-door-oud-noord-een-beetje-licht-in-de-duisternis/",
+      "paywall": false,
+      "city": "Tilburg",
+      "area": "Oud-Noord",
+      "tags": ["muziek", "evenement"]
+    },
+    {
+      "id": "omroep-tilburg-2026-12-25-bistrot-c",
+      "sourceId": "omroep-tilburg",
+      "sourceName": "Omroep Tilburg",
+      "category": "omroep",
+      "publishedAt": "2026-12-25T00:00:00+01:00",
+      "title": {
+        "nl": "Très bien! Bistrot C. in Oisterwijk maakt kans op landelijke titel"
+      },
+      "teaser": {
+        "nl": "Bistrot C. in Oisterwijk is genomineerd voor de titel ‘Het Fijnste Franse Restaurant van Nederland 2027’. Vaste gasten meldden het restaurant aan."
+      },
+      "langNote": "source-nl",
+      "url": "https://www.omroeptilburg.nl/regio/oisterwijk/tres-bien-bistrot-c-in-oisterwijk-maakt-kans-op-landelijke-titel/",
+      "paywall": false,
+      "city": "Oisterwijk"
+    },
+    {
+      "id": "omroep-tilburg-2026-12-24-vuurwerk-tartinistraat",
+      "sourceId": "omroep-tilburg",
+      "sourceName": "Omroep Tilburg",
+      "category": "incident",
+      "publishedAt": "2026-12-24T15:03:00+01:00",
+      "title": {
+        "nl": "Politie en explosievenexperts onderzoeken woning in Tilburg vanwege mogelijk illegaal vuurwerk"
+      },
+      "teaser": {
+        "nl": "De politie doet sinds woensdagavond onderzoek in een woning aan de Tartinistraat in Tilburg. Mogelijk ligt er illegaal vuurwerk in het huis. Ook de EOD is ingeschakeld."
+      },
+      "langNote": "source-nl",
+      "url": "https://www.omroeptilburg.nl/regio/tilburg/politie-en-explosievenexperts-onderzoeken-woning-in-tilburg-vanwege-mogelijk-illegaal-vuurwerk/",
+      "paywall": false,
+      "city": "Tilburg",
+      "area": "Tartinistraat",
+      "tags": ["politie", "vuurwerk"]
+    },
+    {
+      "id": "gemeente-2026-12-22-digitale-offline-feestdagen",
+      "sourceId": "gemeente",
+      "sourceName": "Gemeente Tilburg",
+      "category": "gemeente",
+      "publishedAt": "2026-12-22T00:00:00+01:00",
+      "title": {
+        "nl": "Digitale dienstverlening deels offline tijdens feestdagen"
+      },
+      "teaser": {
+        "nl": "De gemeente Tilburg haalt preventief een deel van de digitale dienstverlening offline van donderdag 24 december 18:00 uur tot maandag 28 december 07:00 uur vanwege verhoogd risico op cyberaanvallen."
+      },
+      "langNote": "source-nl",
+      "url": "https://www.tilburg.nl/nieuws/item/digitale-dienstverlening-deels-offline-tijdens-feestdagen/",
+      "paywall": false,
+      "city": "Tilburg"
+    },
+    {
+      "id": "gemeente-2026-12-22-meedenken-laadplekken",
+      "sourceId": "gemeente",
+      "sourceName": "Gemeente Tilburg",
+      "category": "gemeente",
+      "publishedAt": "2026-12-22T00:00:00+01:00",
+      "title": {
+        "nl": "Meedenken over openbare laadplekken"
+      },
+      "teaser": {
+        "nl": "De gemeente en Vattenfall hebben een kaart gemaakt met voorgestelde plekken voor nieuwe openbare laadpalen. Inwoners kunnen reageren tot en met 31 december 2026."
+      },
+      "langNote": "source-nl",
+      "url": "https://www.tilburg.nl/nieuws/item/meedenken-over-openbare-laadplekken/",
+      "paywall": false,
+      "city": "Tilburg"
+    },
+    {
+      "id": "gemeente-2026-12-21-parkeertarieven-2027",
+      "sourceId": "gemeente",
+      "sourceName": "Gemeente Tilburg",
+      "category": "gemeente",
+      "publishedAt": "2026-12-21T00:00:00+01:00",
+      "title": {
+        "nl": "Aantal parkeertarieven verandert per 1 januari 2027"
+      },
+      "teaser": {
+        "nl": "Op 1 januari 2027 veranderen verschillende parkeertarieven in de stad. Parkeerloket P1 informeerde bewoners met een parkeervergunning of -abonnement."
+      },
+      "langNote": "source-nl",
+      "url": "https://www.tilburg.nl/nieuws/item/aantal-parkeertarieven-verandert-per-1-januari-2027/",
+      "paywall": false,
+      "city": "Tilburg"
+    },
+    {
+      "id": "gemeente-2026-12-18-rauwbraken",
+      "sourceId": "gemeente",
+      "sourceName": "Gemeente Tilburg",
+      "category": "gemeente",
+      "publishedAt": "2026-12-18T00:00:00+01:00",
+      "title": {
+        "nl": "Vernieuwing en onderhoud Strandbad Rauwbraken"
+      },
+      "teaser": {
+        "nl": "Voor de start van het zwemseizoen 2027 krijgt Strandbad Rauwbraken in Berkel-Enschot een onderhoudsbeurt. Belangrijk onderdeel is de renovatie van de damwand."
+      },
+      "langNote": "source-nl",
+      "url": "https://www.tilburg.nl/nieuws/item/vernieuwing-en-onderhoud-strandbad-rauwbraken/",
+      "paywall": false,
+      "city": "Berkel-Enschot"
+    },
+    {
+      "id": "gemeente-2026-12-15-maawmuur",
+      "sourceId": "gemeente",
+      "sourceName": "Gemeente Tilburg",
+      "category": "cultuur",
+      "publishedAt": "2026-12-15T00:00:00+01:00",
+      "title": {
+        "nl": "Maawmuur keert terug aan het Wilhelminakanaal"
+      },
+      "teaser": {
+        "nl": "Na vijf jaar afwezigheid keert de Maawmuur van kunstenares Miranda Poel terug. Het kunstwerk van 44 meter krijgt een nieuwe plek aan het Wilhelminakanaal."
+      },
+      "langNote": "source-nl",
+      "url": "https://www.tilburg.nl/nieuws/item/maawmuur-keert-terug-aan-het-wilhelminakanaal/",
+      "paywall": false,
+      "city": "Tilburg"
+    }
+  ]
+}
