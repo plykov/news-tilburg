@@ -11,5 +11,28 @@
   },
   "headlineLangNote": "ui-translated",
   "itemCount": 10,
-  "items": []
+  "items": [
+    {
+      "id": "omroep-tilburg-2026-12-25-a58-ongeval",
+      "sourceId": "omroep-tilburg",
+      "sourceName": "Omroep Tilburg",
+      "category": "incident",
+      "publishedAt": "2026-12-25T08:00:00+01:00",
+      "title": {
+        "nl": "A58 tussen Gilze en Goirle afgesloten na ongeval met drie auto’s",
+        "en": "A58 between Gilze and Goirle closed after accident with three cars",
+        "ru": "A58 между Гилзе и Горле закрыта после аварии с тремя автомобилями"
+      },
+      "teaser": {
+        "nl": "Op eerste kerstdag was de A58 tijdelijk afgesloten na een ongeval met drie auto’s. Eén persoon raakte gewond en is naar het ziekenhuis gebracht.",
+        "en": "On Christmas Day the A58 was temporarily closed after an accident involving three cars. One person was injured and taken to hospital.",
+        "ru": "В первый день Рождества A58 была временно закрыта после аварии с участием трех автомобилей. Один человек пострадал и доставлен в больницу."
+      },
+      "langNote": "ui-translated",
+      "url": "https://www.omroeptilburg.nl/headline/a58-tussen-gilze-en-goirle-afgesloten-na-ongeval-met-drie-autos/",
+      "paywall": false,
+      "city": "Regio",
+      "tags": ["verkeer", "ongeval"]
+    }
+  ]
 }
