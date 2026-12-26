@@ -1,1 +1,15 @@
-PLACEHOLDER
+{
+  "schema": "tilburg.news.v1",
+  "deliveryId": "90d4190e-4f88-4d33-8892-12e48ad9fe8a",
+  "generatedAt": "2026-12-26T19:10:39+01:00",
+  "timezone": "Europe/Amsterdam",
+  "source": "Grok verified permalinks 19:10 Amsterdam",
+  "headline": {
+    "nl": "Tilburg 26 december: digitale diensten deels offline en winterse activiteiten",
+    "en": "Tilburg 26 December: digital services partly offline and winter activities",
+    "ru": "Тильбург 26 декабря: цифровые услуги частично отключены и зимние мероприятия"
+  },
+  "headlineLangNote": "ui-translated",
+  "itemCount": 10,
+  "items": []
+}
