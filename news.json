@@ -1,1 +1,183 @@
-PLACEHOLDER
+{
+  "schema": "tilburg.news.v1",
+  "deliveryId": "62b91b99-cada-4293-b307-bcdeb78f3393",
+  "generatedAt": "2026-12-29T19:09:53+01:00",
+  "timezone": "Europe/Amsterdam",
+  "source": "Grok verified permalinks 19:09 Amsterdam",
+  "headline": {
+    "nl": "Vuurwerkvondst, ongeluk op Ringbaan Zuid en Trappers-winst in Tilburg",
+    "en": "Fireworks find, accident on Ringbaan Zuid and Trappers win in Tilburg",
+    "ru": "Находка фейерверков, авария на Рингбаан-Зейд и победа Trappers в Тилбурге"
+  },
+  "headlineLangNote": "ui-translated",
+  "itemCount": 9,
+  "items": [
+    {
+      "id": "omroep-brabant-2026-12-29-vuurwerk-wittenbollenplein",
+      "sourceId": "omroep-brabant",
+      "sourceName": "Omroep Brabant",
+      "category": "incident",
+      "publishedAt": "2026-12-29T18:10:00+01:00",
+      "title": {
+        "nl": "165 kilo vuurwerk gevonden in huis in Tilburg"
+      },
+      "teaser": {
+        "nl": "In een huis aan het Wittenbollenplein is dinsdagmiddag 165 kilo vuurwerk gevonden. De politie nam alles in beslag en startte een onderzoek; om 18 uur was nog niemand aangehouden."
+      },
+      "langNote": "source-nl",
+      "url": "https://www.omroepbrabant.nl/nieuws/6041386/165-kilo-vuurwerk-gevonden-in-huis-in-tilburg",
+      "paywall": false,
+      "city": "Tilburg",
+      "area": "Wittenbollenplein",
+      "tags": ["vuurwerk", "politie"]
+    },
+    {
+      "id": "omroep-tilburg-2026-12-29-ringbaan-zuid-ongeluk",
+      "sourceId": "omroep-tilburg",
+      "sourceName": "Omroep Tilburg",
+      "category": "incident",
+      "publishedAt": "2026-12-29T13:09:00+01:00",
+      "title": {
+        "nl": "Twee bestuurders gewond bij flinke aanrijding op Ringbaan Zuid in Tilburg"
+      },
+      "teaser": {
+        "nl": "Twee auto’s botsten op de Ringbaan Zuid, vermoedelijk door gladheid. Beide bestuurders raakten gewond en werden ter plaatse behandeld; een auto was minder dan een maand oud."
+      },
+      "langNote": "source-nl",
+      "url": "https://www.omroeptilburg.nl/regio/tilburg/twee-bestuurders-gewond-bij-flinke-aanrijding-op-ringbaan-zuid-in-tilburg/",
+      "paywall": false,
+      "city": "Tilburg",
+      "area": "Ringbaan Zuid",
+      "tags": ["ongeval", "verkeer"]
+    },
+    {
+      "id": "omroep-tilburg-2026-12-29-nieuwjaarsduiken",
+      "sourceId": "omroep-tilburg",
+      "sourceName": "Omroep Tilburg",
+      "category": "omroep",
+      "publishedAt": "2026-12-29T12:23:00+01:00",
+      "title": {
+        "nl": "Plons het nieuwe jaar in: hier vind je gratis nieuwjaarsduiken in Tilburg en omgeving"
+      },
+      "teaser": {
+        "nl": "Gratis nieuwjaarsduik in het Spoorpark op 3 januari en bij Landal Klein Oisterwijk op nieuwjaarsdag zelf."
+      },
+      "langNote": "source-nl",
+      "url": "https://www.omroeptilburg.nl/regio/tilburg/plons-het-nieuwe-jaar-in-hier-vind-je-gratis-nieuwjaarsduiken-in-tilburg-en-omgeving/",
+      "paywall": false,
+      "city": "Tilburg",
+      "tags": ["jaarwisseling", "gratis"]
+    },
+    {
+      "id": "omroep-brabant-2026-12-29-trappers-6-0",
+      "sourceId": "omroep-brabant",
+      "sourceName": "Omroep Brabant",
+      "category": "omroep",
+      "publishedAt": "2026-12-29T11:32:00+01:00",
+      "title": {
+        "nl": "Tilburg Trappers wint met 6-0 van Rostock Piranhas"
+      },
+      "teaser": {
+        "nl": "De Trappers wonnen thuis met 6-0 voor 2.779 toeschouwers. Jakob Stridsberg scoorde en gaf drie assists; Danylo Douma hield de nul."
+      },
+      "langNote": "source-nl",
+      "url": "https://www.omroepbrabant.nl/nieuws/6041323/tilburg-trappers-wint-met-6-0-van-rostock-piranhas",
+      "paywall": false,
+      "city": "Tilburg",
+      "area": "Stappegoor",
+      "tags": ["sport", "ijshockey"]
+    },
+    {
+      "id": "omroep-tilburg-2026-12-29-winteropvang",
+      "sourceId": "omroep-tilburg",
+      "sourceName": "Omroep Tilburg",
+      "category": "omroep",
+      "publishedAt": "2026-12-29T10:38:00+01:00",
+      "title": {
+        "nl": "Ook tijdens de jaarwisseling een warme plek voor dak- en thuislozen: winteropvang Tilburg langer open"
+      },
+      "teaser": {
+        "nl": "SMO Traverse houdt de winteropvang langer open rond oud en nieuw zodat dak- en thuislozen langer op een warme, veilige plek kunnen verblijven."
+      },
+      "langNote": "source-nl",
+      "url": "https://www.omroeptilburg.nl/regio/tilburg/ook-tijdens-de-jaarwisseling-een-warme-plek-voor-dak-en-thuislozen-winteropvang-tilburg-langer-open/",
+      "paywall": false,
+      "city": "Tilburg",
+      "tags": ["opvang", "jaarwisseling"]
+    },
+    {
+      "id": "omroep-tilburg-2026-12-29-bmw-biezenmortel",
+      "sourceId": "omroep-tilburg",
+      "sourceName": "Omroep Tilburg",
+      "category": "incident",
+      "publishedAt": "2026-12-29T09:57:00+01:00",
+      "title": {
+        "nl": "BMW volledig uitgebrand op N65 bij Biezenmortel"
+      },
+      "teaser": {
+        "nl": "In de nacht van maandag op dinsdag brandde een BMW volledig uit op de N65 bij Biezenmortel. De twee inzittenden stapten op tijd uit; niemand raakte gewond."
+      },
+      "langNote": "source-nl",
+      "url": "https://www.omroeptilburg.nl/regio/tilburg/berkel-enschot-udenhout/biezenmortel/bmw-volledig-uitgebrand-op-n65-bij-biezenmortel/",
+      "paywall": false,
+      "city": "Biezenmortel",
+      "area": "N65",
+      "tags": ["brand", "verkeer"]
+    },
+    {
+      "id": "omroep-brabant-2026-12-29-parkring-oost",
+      "sourceId": "omroep-brabant",
+      "sourceName": "Omroep Brabant",
+      "category": "omroep",
+      "publishedAt": "2026-12-29T09:56:00+01:00",
+      "title": {
+        "nl": "Verkeersmaatregelen voor fase twee van Parkring Oost in Tilburg"
+      },
+      "teaser": {
+        "nl": "Het college stelde tijdelijke verkeersmaatregelen vast voor fase twee van Parkring Oost (week 1-4 2027). Fietsverkeer op Heuvelring en Heuvel wordt omgeleid."
+      },
+      "langNote": "source-nl",
+      "url": "https://www.omroepbrabant.nl/nieuws/6041276/verkeersmaatregelen-voor-fase-twee-van-parkring-oost-in-tilburg",
+      "paywall": false,
+      "city": "Tilburg",
+      "area": "Parkring Oost",
+      "tags": ["verkeer", "werkzaamheden"]
+    },
+    {
+      "id": "013-2026-12-29-40up-big-bang",
+      "sourceId": "013",
+      "sourceName": "013 Poppodium",
+      "category": "cultuur",
+      "publishedAt": "2026-12-29T20:00:00+01:00",
+      "title": {
+        "nl": "40UP - Big Bang vanavond in 013"
+      },
+      "teaser": {
+        "nl": "40UP komt terug naar 013 met de Big Bang-tour: 90s-hits, 80s guilty pleasures en classic videoclips tot in de nacht."
+      },
+      "langNote": "source-nl",
+      "url": "https://www.013.nl/programma/161850/40up-big-bang",
+      "paywall": false,
+      "city": "Tilburg",
+      "tags": ["muziek", "live"]
+    },
+    {
+      "id": "gemeente-2026-12-22-digitale-dienstverlening",
+      "sourceId": "gemeente",
+      "sourceName": "Gemeente Tilburg",
+      "category": "gemeente",
+      "publishedAt": "2026-12-22T00:00:00+01:00",
+      "title": {
+        "nl": "Digitale dienstverlening deels offline tijdens feestdagen"
+      },
+      "teaser": {
+        "nl": "De gemeente neemt extra maatregelen en haalt delen van de digitale systemen offline tijdens de kerst- en nieuwjaarsperiode om gegevens te beschermen."
+      },
+      "langNote": "source-nl",
+      "url": "https://www.tilburg.nl/nieuws/item/digitale-dienstverlening-deels-offline-tijdens-feestdagen/",
+      "paywall": false,
+      "city": "Tilburg",
+      "tags": ["dienstverlening"]
+    }
+  ]
+}
