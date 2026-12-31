@@ -1,1 +1,38 @@
-PLACEHOLDER
+{
+  "schema": "tilburg.news.v1",
+  "deliveryId": "94d1ade3-5dae-476e-9563-962ace0c6393",
+  "generatedAt": "2026-12-31T19:09:00+01:00",
+  "timezone": "Europe/Amsterdam",
+  "source": "Grok verified permalinks 19:09 Amsterdam",
+  "headline": {
+    "nl": "Tilburg telt af met recordactiviteiten en start binnenstadprojecten",
+    "en": "Tilburg counts down with record activities and starts city center projects",
+    "ru": "Тильбург отсчитывает с рекордными мероприятиями и начинает проекты в центре"
+  },
+  "headlineLangNote": "ui-translated",
+  "itemCount": 8,
+  "items": [
+    {
+      "id": "omroep-tilburg-2026-12-31-youtubevideos-favorieten",
+      "sourceId": "omroep-tilburg",
+      "sourceName": "Omroep Tilburg",
+      "category": "omroep",
+      "publishedAt": "2026-12-31T00:00:00+01:00",
+      "title": {
+        "nl": "Deze YouTubevideo’s van 2026 zijn jullie favorieten",
+        "en": "These YouTube videos of 2026 are your favorites",
+        "ru": "Эти видео YouTube 2026 года — ваши любимые"
+      },
+      "teaser": {
+        "nl": "Dit zijn de best bekeken YouTubevideo's van Omroep Tilburg in 2026. Van Brabantse gezelligheid tijdens de filmpremière van 'Carnaval' tot de terugkeer van Hyves.",
+        "en": "These are the most viewed YouTube videos of Omroep Tilburg in 2026. From Brabant conviviality at the film premiere of 'Carnaval' to the return of Hyves.",
+        "ru": "Это самые просматриваемые видео YouTube Omroep Tilburg в 2026 году. От брабантского уюта на премьере фильма 'Carnaval' до возвращения Hyves."
+      },
+      "langNote": "ui-translated",
+      "url": "https://www.omroeptilburg.nl/regio/tilburg/deze-videos-van-2026-zijn-jullie-favorieten/",
+      "paywall": false,
+      "city": "Tilburg",
+      "tags": ["jaaroverzicht", "video"]
+    }
+  ]
+}
