@@ -1,1 +1,193 @@
-PLACEHOLDER
+{
+  "schema": "tilburg.news.v1",
+  "deliveryId": "9dfdb9ff-1637-4cab-9a73-6a6e897d564d",
+  "generatedAt": "2027-01-01T19:15:00+01:00",
+  "timezone": "Europe/Amsterdam",
+  "source": "Grok verified permalinks 19:15 Amsterdam",
+  "headline": {
+    "nl": "Nieuwjaar Tilburg: ME bij Verdiplein, Uilennest open en nieuwe regels vanaf 1 januari",
+    "en": "New Year Tilburg: riot police at Verdiplein, Uilennest stays open and new rules from 1 January",
+    "ru": "Новый год в Тилбурге: ОМОН на Verdiplein, Uilennest остается открытым и новые правила с 1 января"
+  },
+  "headlineLangNote": "ui-translated",
+  "itemCount": 8,
+  "items": [
+    {
+      "id": "omroep-tilburg-2027-01-01-me-verdiplein",
+      "sourceId": "omroep-tilburg",
+      "sourceName": "Omroep Tilburg",
+      "category": "incident",
+      "publishedAt": "2027-01-01T15:08:00+01:00",
+      "title": {
+        "nl": "ME grijpt in bij Verdiplein en andere ongeregeldheden tijdens jaarwisseling in Tilburg",
+        "en": "Riot police intervene at Verdiplein and other disturbances during New Year's Eve in Tilburg",
+        "ru": "ОМОН вмешался на Verdiplein и другие беспорядки в новогоднюю ночь в Тилбурге"
+      },
+      "teaser": {
+        "nl": "De politie heeft vier mensen aangehouden. Bij het Verdiplein is de ME ingezet tegen zwaar vuurwerk; ook in het Westerpark gooiden jongeren vuurwerk naar de politie.",
+        "en": "Police arrested four people. Riot police were deployed at Verdiplein against heavy fireworks; youths also threw fireworks at police in Westerpark.",
+        "ru": "Полиция задержала четырех человек. ОМОН был задействован на Verdiplein против тяжелой пиротехники; в Westerpark молодежь также бросала фейерверки в полицию."
+      },
+      "langNote": "ui-translated",
+      "url": "https://www.omroeptilburg.nl/regio/tilburg/me-grijpt-in-bij-verdiplein-en-andere-ongeregeldheiden-tijdens-jaarwisseling-in-tilburg/",
+      "paywall": false,
+      "city": "Tilburg",
+      "tags": ["jaarwisseling", "politie", "vuurwerk"]
+    },
+    {
+      "id": "omroep-brabant-2027-01-01-arrestaties-jaarwisseling",
+      "sourceId": "omroep-brabant",
+      "sourceName": "Omroep Brabant",
+      "category": "incident",
+      "publishedAt": "2027-01-01T14:45:00+01:00",
+      "title": {
+        "nl": "Oud en nieuw: tientallen arrestaties in West- en Midden-Brabant, ME ingezet",
+        "en": "New Year's Eve: dozens of arrests in West and Central Brabant, riot police deployed",
+        "ru": "Новый год: десятки арестов на западе и в центре Брабанта, задействован ОМОН"
+      },
+      "teaser": {
+        "nl": "Tijdens de jaarwisseling zijn dertig mensen opgepakt in het westen en midden van de provincie. In Tilburg vier aanhoudingen en ME bij Verdiplein en Westerpark.",
+        "en": "Thirty people were arrested in the west and centre of the province during New Year's Eve. In Tilburg four arrests and riot police at Verdiplein and Westerpark.",
+        "ru": "Во время новогодней ночи на западе и в центре провинции задержаны тридцать человек. В Тилбурге четыре ареста и ОМОН на Verdiplein и Westerpark."
+      },
+      "langNote": "ui-translated",
+      "url": "https://www.omroepbrabant.nl/nieuws/6041838/oud-en-nieuw-tientallen-arrestaties-in-west-en-midden-brabant-me-ingezet",
+      "paywall": false,
+      "city": "Tilburg",
+      "tags": ["jaarwisseling", "politie"]
+    },
+    {
+      "id": "omroep-tilburg-2027-01-01-uilennest",
+      "sourceId": "omroep-tilburg",
+      "sourceName": "Omroep Tilburg",
+      "category": "omroep",
+      "publishedAt": "2027-01-01T13:07:00+01:00",
+      "title": {
+        "nl": "Mooi begin van het jaar voor ’t Uilennest: café mag toch openblijven",
+        "en": "Good start to the year for ’t Uilennest: café allowed to stay open for now",
+        "ru": "Хорошее начало года для ’t Uilennest: кафе пока может оставаться открытым"
+      },
+      "teaser": {
+        "nl": "Café ’t Uilennest mag voorlopig openblijven. De Raad van State oordeelde op de laatste dag van het jaar dat sluiting te grote persoonlijke en financiële gevolgen heeft.",
+        "en": "Café ’t Uilennest may stay open for the time being. The Council of State ruled on the last day of the year that closure would have too great personal and financial consequences.",
+        "ru": "Кафе ’t Uilennest пока может оставаться открытым. Государственный совет постановил в последний день года, что закрытие имело бы слишком большие личные и финансовые последствия."
+      },
+      "langNote": "ui-translated",
+      "url": "https://www.omroeptilburg.nl/regio/tilburg/mooi-begin-van-het-jaar-voor-t-uilennest-cafe-mag-toch-openblijven/",
+      "paywall": false,
+      "city": "Tilburg",
+      "tags": ["horeca", "rechtspraak"]
+    },
+    {
+      "id": "omroep-tilburg-2027-01-01-willem-ii-schema",
+      "sourceId": "omroep-tilburg",
+      "sourceName": "Omroep Tilburg",
+      "category": "omroep",
+      "publishedAt": "2027-01-01T12:02:00+01:00",
+      "title": {
+        "nl": "Dit is het speelschema van Willem II in 2027",
+        "en": "This is the match schedule of Willem II in 2027",
+        "ru": "Расписание матчей Willem II на 2027 год"
+      },
+      "teaser": {
+        "nl": "Willem II start het nieuwe kalenderjaar met een uitwedstrijd tegen Ajax op 9 januari. De club staat achttiende na zeventien wedstrijden met acht punten.",
+        "en": "Willem II starts the new calendar year with an away match against Ajax on 9 January. The club is in eighteenth place after seventeen matches with eight points.",
+        "ru": "Willem II начинает новый календарный год выездным матчем против Ajax 9 января. Клуб занимает восемнадцатое место после семнадцати матчей с восьмью очками."
+      },
+      "langNote": "ui-translated",
+      "url": "https://www.omroeptilburg.nl/sport/dit-is-het-speelschema-van-willem-ii-in-2027/",
+      "paywall": false,
+      "city": "Tilburg",
+      "tags": ["sport", "willem-ii"]
+    },
+    {
+      "id": "omroep-tilburg-2027-01-01-verandert-1-januari",
+      "sourceId": "omroep-tilburg",
+      "sourceName": "Omroep Tilburg",
+      "category": "omroep",
+      "publishedAt": "2027-01-01T10:19:00+01:00",
+      "title": {
+        "nl": "Dit verandert per 1 januari in regio Tilburg",
+        "en": "This changes from 1 January in the Tilburg region",
+        "ru": "Что меняется с 1 января в регионе Тилбург"
+      },
+      "teaser": {
+        "nl": "Parkeertarieven stijgen, er komt een nieuw busabonnement voor lage inkomens, de hondenbelasting is de hoogste van Nederland en de zero-emissiezone is aangescherpt.",
+        "en": "Parking fees rise, a new bus subscription for low incomes is introduced, dog tax is the highest in the Netherlands and the zero-emission zone is tightened.",
+        "ru": "Тарифы на парковку растут, вводится новый абонемент на автобус для низких доходов, налог на собак самый высокий в Нидерландах, а зона нулевых выбросов ужесточена."
+      },
+      "langNote": "ui-translated",
+      "url": "https://www.omroeptilburg.nl/regio/tilburg/dit-verandert-per-1-januari-in-regio-tilburg/",
+      "paywall": false,
+      "city": "Tilburg",
+      "tags": ["parkeren", "vervoer", "belastingen"]
+    },
+    {
+      "id": "gemeente-2026-12-30-drie-projecten-binnenstad",
+      "sourceId": "gemeente",
+      "sourceName": "Gemeente Tilburg",
+      "category": "gemeente",
+      "publishedAt": "2026-12-30T00:00:00+01:00",
+      "title": {
+        "nl": "Drie projecten van start in de Binnenstad",
+        "en": "Three projects start in the city centre",
+        "ru": "Три проекта стартуют в центре города"
+      },
+      "teaser": {
+        "nl": "Vanaf maandag 4 januari starten werkzaamheden: vernieuwing plein voor Factorium, vergroening van Heuvelstraat, Nieuwlandstraat en Tuinstraat, en start ombouw Heuvelring naar Parkring.",
+        "en": "From Monday 4 January works start: renovation of the square in front of Factorium, greening of Heuvelstraat, Nieuwlandstraat and Tuinstraat, and start of conversion of Heuvelring into Parkring.",
+        "ru": "С понедельника 4 января начинаются работы: обновление площади перед Factorium, озеленение Heuvelstraat, Nieuwlandstraat и Tuinstraat, и начало преобразования Heuvelring в Parkring."
+      },
+      "langNote": "ui-translated",
+      "url": "https://www.tilburg.nl/nieuws/item/drie-projecten-van-start-in-de-binnenstad/",
+      "paywall": false,
+      "city": "Tilburg",
+      "area": "Binnenstad",
+      "tags": ["werkzaamheden", "binnenstad", "parkring"]
+    },
+    {
+      "id": "gemeente-2026-12-23-telt-af-jaarwisseling",
+      "sourceId": "gemeente",
+      "sourceName": "Gemeente Tilburg",
+      "category": "gemeente",
+      "publishedAt": "2026-12-23T00:00:00+01:00",
+      "title": {
+        "nl": "Tilburg telt af tijdens jaarwisseling",
+        "en": "Tilburg counts down during New Year's Eve",
+        "ru": "Тилбург отсчитывает Новый год"
+      },
+      "teaser": {
+        "nl": "Met 28 buurtinitiatieven, twee jaarwisselingsshows en activiteiten door de hele gemeente maakt Tilburg zich op voor de jaarwisseling. Dit is de laatste editie in de huidige vorm.",
+        "en": "With 28 neighbourhood initiatives, two New Year's shows and activities across the municipality, Tilburg prepares for the turn of the year. This is the last edition in its current form.",
+        "ru": "С 28 районными инициативами, двумя новогодними шоу и мероприятиями по всей общине Тилбург готовится к смене года. Это последняя редакция в текущем формате."
+      },
+      "langNote": "ui-translated",
+      "url": "https://www.tilburg.nl/nieuws/item/tilburg-telt-af-met-recordaantal-activiteiten-tijdens-jaarwisseling/",
+      "paywall": false,
+      "city": "Tilburg",
+      "tags": ["jaarwisseling", "evenementen"]
+    },
+    {
+      "id": "gemeente-2026-12-21-parkeertarieven",
+      "sourceId": "gemeente",
+      "sourceName": "Gemeente Tilburg",
+      "category": "gemeente",
+      "publishedAt": "2026-12-21T00:00:00+01:00",
+      "title": {
+        "nl": "Aantal parkeertarieven verandert per 1 januari 2027",
+        "en": "Several parking rates change from 1 January 2027",
+        "ru": "Несколько тарифов на парковку меняются с 1 января 2027 года"
+      },
+      "teaser": {
+        "nl": "Op 1 januari 2027 veranderen tarieven voor abonnementen, vergunningen op straat en parkeren in gemeentelijke garages. Dit hangt samen met de groei van de stad en nieuwe parkeergarages.",
+        "en": "On 1 January 2027 rates change for subscriptions, street permits and parking in municipal garages. This is linked to the growth of the city and new parking garages.",
+        "ru": "1 января 2027 года меняются тарифы на абонементы, уличные разрешения и парковку в муниципальных гаражах. Это связано с ростом города и новыми парковками."
+      },
+      "langNote": "ui-translated",
+      "url": "https://www.tilburg.nl/nieuws/item/aantal-parkeertarieven-verandert-per-1-januari-2027/",
+      "paywall": false,
+      "city": "Tilburg",
+      "tags": ["parkeren", "tarieven"]
+    }
+  ]
+}
